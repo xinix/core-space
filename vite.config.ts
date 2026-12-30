@@ -5,6 +5,11 @@ import { VitePWA } from 'vite-plugin-pwa'
 import fs from 'fs'
 import { createHtmlPlugin } from 'vite-plugin-html'
 
+// The certificate is not in git: without it, use plain http on localhost
+const CERT_KEY = './.cert/key.pem'
+const CERT_FILE = './.cert/cert.pem'
+const hasCert = fs.existsSync(CERT_KEY) && fs.existsSync(CERT_FILE)
+
 export default defineConfig({
     define: {
         __VUE_I18N_FULL_INSTALL__: true,
@@ -12,15 +17,17 @@ export default defineConfig({
         __INTLIFY_PROD_DEVTOOLS__: false,
         __APP_VERSION__: JSON.stringify(process.env.npm_package_version),
     },
-    server: {
-        host: 'core-space.dev',
-        open: true,
-        port: 8765,
-        https: {
-            key: fs.readFileSync('./.cert/key.pem'),
-            cert: fs.readFileSync('./.cert/cert.pem'),
-        },
-    },
+    server: hasCert
+        ? {
+              host: 'core-space.dev',
+              open: true,
+              port: 8765,
+              https: {
+                  key: fs.readFileSync(CERT_KEY),
+                  cert: fs.readFileSync(CERT_FILE),
+              },
+          }
+        : { host: 'localhost', open: true, port: 8765 },
     base: '/core-space/',
     build: {
         // Keep supporting the same browsers as before Vite 7 raised its default
