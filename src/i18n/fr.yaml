@@ -3,7 +3,7 @@ preferences: Préférences
 filter: Filtres
 apply: Appliquer les filtres
 theme: Thème
-about: A propos
+about: À propos
 light_mode: Mode jour
 dark_mode: Mode nuit
 owned_products: Ma collection Core Space
@@ -97,7 +97,7 @@ flip: >-
   pas être "utilisés". Dans ce cas, retourner le pion se fait en principe en tant
   qu'action Sans Effort, ce qui enclenche l'effet alternatif au dos du pion.
 discard: >-
-  <strong>Défaussez</strong> cet objet lorsqu'il utilisé et remettez-le dans
+  <strong>Défaussez</strong> cet objet lorsqu'il est utilisé et remettez-le dans
   la réserve.
 mine: >-
   Ce symbole désigne un objet permettant de faire une action <strong>Miner</strong>.
@@ -172,7 +172,7 @@ grenade: >-
   utilisé(s) sur la cible<br><br><strong>{1} Dé(s) de Combat</strong> utilisé(s)
   sur n'importe quel personnage dans les huit cases adjacentes à la 
   cible<br><br><strong>{2} Dé(s) de Combat</strong> utilisé(s) sur n'importe 
-  quel personnage sur les 16 cases situés à deux cases de la cible.
+  quel personnage sur les 16 cases situées à deux cases de la cible.
 explode: >-
   <strong>Les armes à explosion</strong> affectent une cible et tous ceux qui se 
   trouvent dans les cases environnantes.<br><br>Elles n'ont pas besoin de cibler 
@@ -258,10 +258,10 @@ dyson: >-
   La première Touche de chaque attaque à distance d'un Premier Né effectuée contre le
   porteur d'un de ces objets est annulée et un pion Énergie est placé sur chacun des
   objets du porteur présentant ce symbole.<br><br>Cet objet<strong> peut contenir jusqu'à {0}
-  pion(s) d'Énergie(s)</strong>.
+  pion(s) d'Énergie</strong>.
   Si ce seuil est dépassé, l'objet entre en surcharge : il est détruit et son porteur
   subit une attaque avec {0} Dé(s) de Combat.<br><br>Un tel objet n'a pas d'effet si son
-  porteur utilise ou béneficie d'une armure de type Bouclier.<br><br><strong>Quand cet
+  porteur utilise ou bénéficie d'une armure de type Bouclier.<br><br><strong>Quand cet
   objet est vendu, sa valeur en UA augmente</strong> en fonction du nombre de pions
   Énergie qu'il contient.
 dyson-throw: >-
@@ -319,7 +319,7 @@ fade-to-black-3:
   Déplacez-vous vers ce Couvert.</li><li><strong>Réaction :</strong> Utilisée après avoir
   été ciblé par une attaque à distance si vous vous trouvez à 4 cases ou moins d'un Couvert.
   Déplacez-vous vers ce Couvert et ignorez toutes les Touches obtenues par cette attaque.
-  </li><li><strong>Réaction :</strong>Utilisée n'importe quand. Dans l'ordre de votre choix,
+  </li><li><strong>Réaction :</strong> Utilisée n'importe quand. Dans l'ordre de votre choix,
   effectuez une action Avancer vers un Couvert en ignorant toutes les attaques d'opportunité
   et effectuez une action de Combat à Distance. Vous ne pouvez pas être ciblé pour le reste
   du round.</li></ol>
@@ -346,9 +346,9 @@ manipulate-3: >-
   4 dés.</li></ol>
 artifact: >-
   Les objets avec ce symbole sont <strong>les diverses parties d'un plus grand
-  objet</strong> et valent plus chers quand ils sont vendus ensemble. Le prix par objet
+  objet</strong> et valent plus cher quand ils sont vendus ensemble. Le prix par objet
   est indiqué au verso du pion, en fonction du nombre d'objets du même type avec 
-  lesquels il est vendu.<br><br>Les Fragments d'artefact trouvé pendant une campagne
+  lesquels il est vendu.<br><br>Les Fragments d'artefact trouvés pendant une campagne
   ne peuvent pas être vendus. Gardez-les en votre possession. Vous ne savez pas pourquoi,
   mais vous avez le sentiment qu'ils sont plus importants que leur simple apparence de
   rocher le laisse penser.
@@ -358,8 +358,8 @@ infra-lens: >-
   décors</strong> et jusqu'à la Portée indiquée par le symbole.
 scramble: >-
   <strong>Ruée :</strong> Ce symbole permet à un personnage d'ignorer certains décors
-  lors de ces déplacements. Il est optionnel et sert surtout lors des parties à plusieurs
-  étages.<br><br>le nombre du haut ({0}) est la hauteur ou largeur maximale (en pouces)
+  lors de ses déplacements. Il est optionnel et sert surtout lors des parties à plusieurs
+  étages.<br><br>Le nombre du haut ({0}) est la hauteur ou largeur maximale (en pouces)
   de décor et/ou objets qu'un personnage peut traverser lors d'une action Avancer sans
   avoir à les contourner. Le personnage franchit ces obstacles sans malus, mais ne peut
   pas achever son déplacement dans l'espace qu'ils occupent.<br><br>Le chiffre du bas
@@ -407,7 +407,7 @@ sell-with-crystal: >-
 effortless-reload: >-
   Cette arme peut être <strong>Rechargée avec une action Sans Effort</strong>.
 search: >-
-  <strong>Les Lunettes de Détection</strong> transforme l'action Fouiller en action 
+  <strong>Les Lunettes de Détection</strong> transforment l'action Fouiller en action 
   Sans Effort.
 stim-heal: >-
   <strong>Médi-Stim :</strong> Restaure {0} épingle(s) de Santé sans dépasser la 
@@ -542,7 +542,7 @@ data: >-
   Sauf indication contraire, chaque pion Données peut être vendu pour 2 UA.
 gear: Ce Marchand peut <strong>Désenrayer une arme</strong> en tant qu'action Sans Effort.
 fuel: >-
-  Cet objet a un <strong>nombre limité d'utilisation</strong>, dans ce cas {0} utilisation(s). 
+  Cet objet a un <strong>nombre limité d'utilisations</strong>, dans ce cas {0} utilisation(s). 
   Comptabilisez-les en utilisant des épingles noires sur la piste de Munitions sous ce 
   symbole. Une épingle doit être retirée à chaque fois que l'objet est utilisé. Lorsqu'il 
   n'y a plus d'épingle, l'objet ne peut plus être utilisé pour le reste de la mission.
@@ -600,7 +600,7 @@ supply-drop: >-
   un Largage est demandé, prenez au hasard 2 pions standards et 4 nano-pions. Le joueur 
   demandant le Largage de ravitaillement choisit un point de largage sur le plateau. 
   Effectuez une dispersion depuis ce point pour déterminer où le largage a effectivement 
-  lieu. Tout personnages dans la case désignée est repoussé vers la case libre la plus 
+  lieu. Tout personnage dans la case désignée est repoussé vers la case libre la plus 
   proche et mis Au Sol.
 blue-armour: >-
   Ajoutez <strong>{0} épingle(s) bleue(s)</strong> au Support de Combat au début de chaque
@@ -614,8 +614,8 @@ blue-armour-regen: >-
   de chaque mission.<br><br>Dans n'importe quel tour où vous dépensez des épingles de 
   Bouclier, placez le pion correspondant face barrée visible. Le bouclier ne peut pas être 
   restauré tant qu'il est en place. Dans n'importe quel tour où le bouclier n'est pas 
-  utilisé, le pion peut être retourné. Lors des Phases d'Évaluation où le pion n'est pas 
-  barré face visible, restaurez une épingle de bouclier bleue au Support de Combat sans 
+  utilisé, le pion peut être retourné. Lors des Phases d'Évaluation où le pion n'a pas 
+  sa face barrée visible, restaurez une épingle de bouclier bleue au Support de Combat sans 
   dépasser la valeur maximale.
 interrupt: >-
   Une fois par tour, un Marchand avec cet objet peut <strong>interrompre le tour d'un

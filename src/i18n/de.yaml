@@ -3,7 +3,7 @@ preferences: Einstellungen
 filter: Filter
 apply: Filter anwenden
 theme: Darstellung
-about: About
+about: Über
 light_mode: Heller Modus
 dark_mode: Dunkler Modus
 owned_products: Meine Core Space Sammlung
@@ -148,7 +148,7 @@ throw: >-
   Falls ein Gegenstand weiter geworfen werden kann, wird die Reichweite durch ein M oder L auf dem Token gekennzeichnet.
   <br><br>Das Werfen einer Nahkampfwaffe wird wie ein <strong>Fernkampfangriff</strong> behandelt, indem <strong>{0} Kampfwürfel geworfen werden</strong>. 
   Deckung, Panzerung und andere Modifikatoren werden wie bei jedem anderen Fernkampfangriff angewandt.
-  Der geworfenen Gegenstand wird aus dem Charakterboard entfernt und neben dem Ziel auf dem Spielfeld abgelegt. Anschließend kann es - wie jeder andere Token - wieder aufgenommen werden. 
+  Der geworfene Gegenstand wird aus dem Charakterboard entfernt und neben dem Ziel auf dem Spielfeld abgelegt. Anschließend kann er - wie jeder andere Token - wieder aufgenommen werden. 
   <br><br>Nicht vergessen: Ein geworfener Gegenstand kann, wie jede andere Waffe, bei <strong>(2) Fehlschuss-Würfelergebnissen (misfire) zerbrechen</strong>.  
   In diesem Fall wird der Gegenstand als Erinnerung auf die Rückseite gedreht.
 grenade: >-
@@ -210,14 +210,14 @@ short: >-
   Munitionspin.<br><br>Nach der ersten Fernkampfangriff-Aktion eines Traders in jeder Runde,
   füge den Munitionspin der Bedrohungsanzeige (hostility tracker) hinzu.
 medium: >-
-  <strong>Angriff auf mittlere Reichweite (medium ranged)</strong> Wirf {0} Kampfwürfel
+  <strong>Angriff auf mittlere Reichweite (medium ranged):</strong> Wirf {0} Kampfwürfel
   für einen mittleren Fernkampfangriff. Entferne einen Munitionspin.<br><br><strong>Wenn
-  auf sich im Nahkampf verwickelte Charaktere auf mittlere Reichweite gefeuert
+  auf sich im Nahkampf verwickelte Charaktere auf mittlerer Reichweite gefeuert
   wird</strong>, muss nach würfeln des Kampfwürfels per Knowledge-Würfel ermittelt werden,
   welcher der Nahkämpfer getroffen wird. Modifikatoren wie Deckung und Panzerung werden
   auf Basis des eigentlichen Ziels bestimmt.
 long: >-
-  <strong>Angriff auf lange Reichweite (long ranged)</strong> Wirf {0} Kampfwürfel für
+  <strong>Angriff auf lange Reichweite (long ranged):</strong> Wirf {0} Kampfwürfel für
   einen langen Fernkampfangriff. Entferne einen Munitionspin.<br><br><strong>Wenn auf sich
   im Nahkampf verwickelte Charaktere auf langer Reichweite gefeuert wird</strong>, muss
   nach würfeln des Kampfwürfels per Knowledge-Würfel ermittelt werden, welcher der
@@ -338,7 +338,7 @@ artifact: >-
   abhängig von der Anzahl gleicher gleichzeitig verkaufter Gegenstände.<br><br>Beim
   spielen einer Kampagne dürfen gefundene Artefaktfragmente nicht während der Kampagne
   verkauft werden - behalte sie in deinem Besitz. Du bist dir nicht sicher warum, aber du
-  hast das Gefühl das sie mächtiger sind als ein einfaches Steinfragment den Anschein
+  hast das Gefühl, dass sie mächtiger sind als ein einfaches Steinfragment den Anschein
   macht.
 infra-lens: >-
   Bei Nutzung erlaubt dieser Gegenstand den Nutzer eine Fernkampfangriff-Aktion
@@ -363,7 +363,7 @@ mineral: >-
   Spielen in den Vorratsbeutel zurückgelegt werden. Falls du ein Mineral zum Herstellen
   nutzen möchtest, aber den Gegenstand jetzt noch nicht herstellen willst, notiere es dir
   zusammen mit deinen UA für eine spätere Nutzung. Das gleiche gilt für Mineral-Token mit
-  zwei unterschiedlichen Mineralien und den Fall das du nur eines nutzt.
+  zwei unterschiedlichen Mineralien und den Fall, dass du nur eines nutzt.
 free-close: >-
   Wenn ein Charakter sich in Kontakt mit einem Feind bewegt erhält er eine
   sofortige <strong>freie Nahkampf-Aktion</strong>.
@@ -444,8 +444,8 @@ mines: >-
   Crewmitglied einen Zünder hat werden nur eigene Minen ausgelöst. Nutze verschieden
   farbige Marker um die Minen zu markieren die jedes Crewmitglied auslösen kann.
 swap: >-
-  Jeden Zug darf der Charakter die angegebene Anzahl an Aktionen aufwenden um einem
-  anderen Charakter eine entsprechende Anzahl an Aktionen für dessen nächsten Zug zu 
+  Jeden Zug darf der Charakter bis zu der angegebenen Anzahl an Aktionen aufwenden um einem
+  anderen Charakter, der einen Gegenstand mit diesem Symbol trägt, eine entsprechende Anzahl an Aktionen für dessen nächsten Zug zu 
   übertragen.
 ammo: >-
   Lade 7 Standard <strong>Munitions-Pins</strong> nach, die alle anderen Pins im 
@@ -473,7 +473,7 @@ grenade-launcher: >-
   abzufeuern</strong>, anstelle von kurzer Reichweite.
 timewarp: >-
   <strong>Reaktion:</strong> Nutze die Zeitgranate direkt nach der Aktivierung eines
-  Charakter in kurzer Reichweite und Sichtlinie. Würfel einen Kampfwürfel. Bei einem
+  Charakters in kurzer Reichweite und Sichtlinie. Wirf einen Kampfwürfel. Bei einem
   Treffer ziehe die letzten zwei Aktionen des Ziels zurück. Das Ziel ist trotzdem als
   bereits aktiviert markiert. Bei keinem Treffer oder Fehlschuss wird nur die letzte
   Aktion zurückgezogen. Markiere deinen Charakter nach der Nutzung mit einem 
@@ -604,7 +604,7 @@ blue-armour-regen: >-
 interrupt: >-
   Einmal pro Runde kann ein Trader mit diesem Gegenstand, vor oder nach einer
   Aktion oder während einer Bewegungs-Aktion, einen <strong>Zug eines Feindes
-  unterbrechen</strong> um diesen mit dieser Waffe per <strong>Fernkampfangriff</strong>
+  unterbrechen</strong> um diesen mit dieser Waffe per <strong>kostenlosem Fernkampfangriff</strong>
   anzugreifen. Bei einem Utility-Gegenstand wird die freie Aktion verwendet, die
   der Gegenstand gewährt, die darf also in dieser Runde noch nicht verwendet worden
   sein.
@@ -697,7 +697,7 @@ tech-pack: >-
   <strong>Technikpaket:</strong> Dies erlaubt einem Tech- oder Maschinen-Charakter einen
   Würfel zu einem Reparatur-Wurf hinzuzufügen.<br><br>Alle Gegenstände die repariert
   werden können benötigen das Ausgeben einer bestimmten Anzahl an Reparaturpunkten. Für
-  Missionsziele wird dies auf im Mission-Briefing angegeben, für andere Fälle nutze das
+  Missionsziele wird dies im Missions-Briefing angegeben, für andere Fälle nutze das
   Folgende:<ul><li><strong>Ausrüstungs-Token:</strong> 1
   Reparaturpunkt</li><li><strong>Konsolen:</strong> 3 Reparaturpunkte
   </li><li><strong>Besiegte Maschinen-Charaktere:</strong> 5 Reparaturpunkte (stelle sie
@@ -809,7 +809,7 @@ violet: Violett
 green: Grün
 lime: Hellgrün
 brown: Braun
-white: Weiss
+white: Weiß
 teal: Türkis
 grapple: >-
   Die <strong>Greifhaken-Pistole</strong> kann durch ablegen eines
@@ -850,7 +850,7 @@ flame-fuel: >-
   benötigt Brennstoff-Token. Eines dieser Token muss immer gedreht werden wenn die Waffe
   abgefeuert wird. Sie benutzt keine Munitions-Pins, aber es muss trotzdem ein Pin der
   Bedrohungsanzeige (hostility tracker) hinzugefügt werden, falls es sich um den ersten
-  abgegebene Schuss der Runde handelt.
+  abgegebenen Schuss der Runde handelt.
 armour-re-roll: >-
   Der Charakter darf einen Gegner dazu zwingen einen Würfel eines Angriffs gegen ihn zu wiederholen, außer
   der Angriff ignoriert Panzerung.
