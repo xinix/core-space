@@ -23,10 +23,12 @@ export default defineConfig({
     },
     base: '/core-space/',
     build: {
+        // Keep supporting the same browsers as before Vite 7 raised its default
+        target: ['es2020', 'edge88', 'firefox78', 'chrome87', 'safari14'],
         rollupOptions: {
             input: {
-                main: resolve(__dirname, 'index.html'),
-                notFound: resolve(__dirname, '404.html'),
+                main: resolve(import.meta.dirname, 'index.html'),
+                notFound: resolve(import.meta.dirname, '404.html'),
             },
         },
     },
@@ -89,7 +91,7 @@ export default defineConfig({
         alias: [
             {
                 find: '@',
-                replacement: resolve(__dirname, 'src'),
+                replacement: resolve(import.meta.dirname, 'src'),
             },
         ],
     },
