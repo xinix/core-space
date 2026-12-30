@@ -5,7 +5,8 @@ import { VitePWA } from 'vite-plugin-pwa'
 import fs from 'fs'
 import { createHtmlPlugin } from 'vite-plugin-html'
 
-// The certificate is not in git: without it, use plain http on localhost
+// The certificate is not in git: without it, use plain http, which
+// Laravel Herd can proxy as https://core-space.test
 const CERT_KEY = './.cert/key.pem'
 const CERT_FILE = './.cert/cert.pem'
 const hasCert = fs.existsSync(CERT_KEY) && fs.existsSync(CERT_FILE)
@@ -27,7 +28,13 @@ export default defineConfig({
                   cert: fs.readFileSync(CERT_FILE),
               },
           }
-        : { host: 'localhost', open: true, port: 8765 },
+        : {
+              host: '127.0.0.1',
+              open: true,
+              port: 8765,
+              strictPort: true,
+              allowedHosts: ['core-space.test'],
+          },
     base: '/core-space/',
     build: {
         // Keep supporting the same browsers as before Vite 7 raised its default
