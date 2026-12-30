@@ -3,7 +3,7 @@ preferences: Einstellungen
 filter: Filter
 apply: Filter anwenden
 theme: Darstellung
-about: About
+about: Über
 light_mode: Heller Modus
 dark_mode: Dunkler Modus
 owned_products: Meine Core Space Sammlung
@@ -42,17 +42,20 @@ en: English
 nl: Nederlands
 fr: Français
 de: Deutsch
+it: Italiano
+es: Español
 translated-by: Übersetzt von
 about-me: >-
-  Hi! Mein Name is Nico und ich liebe Core Space! Nachdem ich das Spiel das erste Mal hier 
-  <a href="https://www.orderofgamers.com/games/core-space/" target="_blank">the Esoteric Order 
-  of Gamers</a> gesehen habe, hat es mich gefesselt. Ich kaufte das Grundspiel und alle Erweiterungen. 
-  2020 unterstützte ich den First Born Kickstarter mit allen Erweiterungen 😋.<br><br>Im Jahr 
-  2022 bewarb ich mich als freiwilliger Helfer und Erklärer für First Born auf der Spiel in Essen, 
-  Deutschland und hatte das Glück ausgewählt zu werden. Ich habe das Spiel zwei Tage lang vorgeführt
-  und durfte mit Colin, Steward und Simon zusammenarbeiten. Nach Essen hatte ich die Idee, eine App
-  für Core Space zu entwickeln, in der die Spieler die Gegenstandsplättchen, die sie im Spiel finden,
-  nachschlagen und eine detaillierte Erklärung zu den Symbolen erhalten können.
+  Hi! Mein Name ist Nico und ich liebe Core Space! Nachdem ich das Spiel das erste Mal
+  hier <a href="https://www.orderofgamers.com/games/core-space/" target="_blank">the
+  Esoteric Order of Gamers</a> gesehen habe, hat es mich gefesselt. Ich kaufte das
+  Grundspiel und alle Erweiterungen. 2020 unterstützte ich den First Born Kickstarter mit
+  allen Erweiterungen 😋.<br><br>Im Jahr 2022 bewarb ich mich als freiwilliger Helfer und
+  Erklärer für First Born auf der Spiel in Essen, Deutschland und hatte das Glück
+  ausgewählt zu werden. Ich habe das Spiel zwei Tage lang vorgeführt und durfte mit Colin,
+  Steward und Simon zusammenarbeiten. Nach Essen hatte ich die Idee, eine App für Core
+  Space zu entwickeln, in der die Spieler die Gegenstandsplättchen, die sie im Spiel
+  finden, nachschlagen und eine detaillierte Erklärung zu den Symbolen erhalten können.
 s: Kurz / Short
 m: Mittel / Medium
 l: Weit / Long
@@ -64,25 +67,25 @@ physical_armour: >-
   wird einer dieser Treffer <strong>abgelenkt / absorbiert</strong>. Dies geschieht 
   jedes Mal, wenn der Charakter angegriffen wird.
 shield: >-
-  <strong>Schildpanzerung / Shield armour</strong> ist energiebetrieben und wird,
-  wenn sie überwunden wird, für den Rest des Spiels deaktiviert.
-  <br><br>Falls ein Charakter mit Schildpanzerung weniger oder gleich <strong>{0} Treffer erhält,
-  erleidet der Charakter keinen Schaden.</strong>.<br><br>Falls der Angriff mehr
-  als {0} Treffer erzielt, ist das Schild <strong>überladen</strong> und wird für
-  den Rest des Spiels deaktiviert - der Token wird auf die Rückseite gedreht. 
-  Das Schild blockiert beim Überladen weiterhin {0} Treffer, alle übrigen Treffer erzielen 
-  jeweils entsprechenden Schaden beim Charakter.
-  <br><br>Der überladene Schild wird zwischen den Missionen einer Kampagne wieder aufgeladen.
+  <strong>Schildpanzerung / Shield armour</strong> ist energiebetrieben und wird, wenn sie
+  überwunden wird, für den Rest des Spiels deaktiviert. <br><br>Falls ein Charakter mit
+  Schildpanzerung weniger oder gleich <strong>{0} Treffer erhält, erleidet der Charakter
+  keinen Schaden</strong>.<br><br>Falls der Angriff mehr als {0} Treffer erzielt, ist das
+  Schild <strong>überladen</strong> und wird für den Rest des Spiels deaktiviert - der
+  Token wird auf die Rückseite gedreht. Das Schild blockiert beim Überladen weiterhin {0}
+  Treffer, alle übrigen Treffer erzielen jeweils entsprechenden Schaden beim Charakter.
+  <br><br>Der überladene Schild wird zwischen den Missionen einer Kampagne wieder
+  aufgeladen.
 temp-armour: >-
   Bei Nutzung dieses Gegenstandes erhält der Charakter den angegebenen Wert als Körperpanzerung für die
   angegebene, begrenzte Anzahl an Spielrunden (inklusive der laufenden Runde). Der Token wird auf dem
   Feld für Panzerungen auf der Charakterkarte platziert und nach Ablauf der angegebenen Spielrunden in
   der Spielrunden-Abschluss-Phase (Assessment Phase) wieder entfernt.
 armour: >-
-  <strong>Körperpanzerung / Physical armour</strong> hat eine dauerhafte Wirkung
-  während sie getragen wird, indem sie die <strong>Anzahl der Treffer reduziert</strong>,
-  die bei einem Angriff gegen den Träger erzielt werden.
-  Dies geschieht jedes Mal, wenn der Charakter angegriffen wird.
+  <strong>Körperpanzerung / Physical armour</strong> hat eine dauerhafte Wirkung während
+  sie getragen wird, indem sie die <strong>Anzahl der Treffer reduziert</strong>, die bei
+  einem Angriff gegen den Träger erzielt werden, <strong>um {0}</strong>. Dies geschieht
+  jedes Mal, wenn der Charakter angegriffen wird.
 rare: >-
   Dieser Gegenstand ist <strong>selten</strong> und kann nicht gekauft werden. 
   Der Gegenstand kann nur durch eine Suchen-Aktion während einer Mission gefunden werden.
@@ -104,18 +107,22 @@ trophy: >-
   Dieser Gegenstand ist eine <strong>Trophäe</strong> und fungiert als Jagdbeute für einen Jäger (Game
   Hunter). Falls sie von einem Charakter erbeutet wird, kann sie für den angegebenen Wert verkauft werden.
 scatter: >-
-  Dieser Gegenstand <strong>zwingt das Ziel sich ohne eigene Kontrolle zu bewegen</strong>.
-  Die Zahl auf dem Plättchen gibt die Anzahl der Bewegungen des Ziels an. Wenn keine Zahl angegeben ist, 
-  muss das Ziel zwei Bewegungen ausführen. Es werden keine <strong>Gelegenheitsangriffe (attack of opportunity)</strong> ausgeführt.
-  Wirf zuerst den blauen Kampfwürfel - bei einem Doppeltreffer kannst du die Richtung der Bewegung bestimmen.
-  Ansonsten wird die Richtung durch den <strong>Knowledge-Würfel</strong> festgelegt.
-  Das Ziel kann bei der Bewegung durch Wände und Geländestücke bewegt werden, es kann seine Bewegung aber nicht auf einer Wand oder
-  einem Geländestück beenden.
-  <br>Ziele können durch die erzwungene Bewegung nicht vom Spielfeld bewegt werden.</br>
-  Falls jedoch mit mehrstöckigem Gelände gespielt wird, können Ziele zu Bewegungen über die Kante der Geländestücke, und somit zum Herunterfallen, gezwungen werden.
-  Falls sich Ziele innerhalb von (1) bzw. (2) Feldern Entfernung befinden, wird für jedes Ziel ein Kampfwürfel (falls vorhanden) geworfen.
-  Bei einem Treffer werden die Ziele ebenfalls zu einer Bewegung durch den <strong>Knowledge-Würfel</strong> gezwungen.
-  Dieser Effekt kann auch auf befreundete Spielercharaktere und sogar auf den Nutzer des Gegenstandes selbst angewandt werden.
+  Dieser Gegenstand <strong>zwingt das Ziel sich ohne eigene Kontrolle zu
+  bewegen</strong>. Die Zahl auf dem Plättchen gibt die Anzahl der Bewegungen des Ziels
+  an. Wenn keine Zahl angegeben ist, muss das Ziel zwei Bewegungen ausführen. Es werden
+  keine <strong>Gelegenheitsangriffe (attack of opportunity)</strong> ausgeführt. Wirf
+  zuerst den blauen Kampfwürfel - bei einem Doppeltreffer kannst du die Richtung der
+  Bewegung bestimmen. Ansonsten wird die Richtung durch den
+  <strong>Knowledge-Würfel</strong> festgelegt. Das Ziel kann bei der Bewegung durch Wände
+  und Geländestücke bewegt werden, es kann seine Bewegung aber nicht auf einer Wand oder
+  einem Geländestück beenden. <br>Ziele können durch die erzwungene Bewegung nicht vom
+  Spielfeld bewegt werden. Falls jedoch mit mehrstöckigem Gelände gespielt wird, können
+  Ziele zu Bewegungen über die Kante der Geländestücke, und somit zum Herunterfallen,
+  gezwungen werden. Falls sich Ziele innerhalb von (1) bzw. (2) Feldern Entfernung
+  befinden, wird für jedes Ziel ein Kampfwürfel (falls vorhanden) geworfen. Bei einem
+  Treffer werden die Ziele ebenfalls zu einer Bewegung durch den
+  <strong>Knowledge-Würfel</strong> gezwungen. Dieser Effekt kann auch auf befreundete
+  Spielercharaktere und sogar auf den Nutzer des Gegenstandes selbst angewandt werden.
 rotating: >-
   Einige Gegenstände haben <strong>zeitliche oder Mehrfach-Effekte</strong>. Diese Effekte werden an den verschiedenen Kanten des Token dargestellt.
   Bei Platzierung des Token in der Gegenstands-Ablage ist darauf zu achten, dass die Schrift auf der Rückseite aufrecht steht.
@@ -128,9 +135,11 @@ phase: >-
   Feld(er) / Inch(es) ausführen</strong>.
   Die Bewegung kann durch Wände und andere Geländestücke ausgeführt, aber nicht auf einer Wand oder einem Geländestück beendet werden.
 re-roll: >-
-  Der Charakter kann bei jedem Angriff mit dieser Waffe <strong>einen geworfenen Würfel neu werfen</strong>.
-  Falls das Symbol nicht auf einer Waffe abgelbildet ist (z.B. ein Ziellaser), kann der Effekt für eine der Waffen, die der Charakter mit sich führt, genutzt werden.
-  Um dies kenntlich zu machen, werden die beiden entsprechenden Token auf dem Charakterboard nebeneinander platziert.
+  Der Charakter kann bei jedem Angriff mit dieser Waffe <strong>einen geworfenen Würfel
+  neu werfen</strong>. Falls das Symbol nicht auf einer Waffe abgebildet ist (z.B. ein
+  Ziellaser), kann der Effekt für eine der Waffen, die der Charakter mit sich führt,
+  genutzt werden. Um dies kenntlich zu machen, werden die beiden entsprechenden Token auf
+  dem Charakterboard nebeneinander platziert.
 re-roll-ranged: >-
   Der Charakter kann bei jedem Distanzangriff <strong>einen geworfenen Würfel neu werfen</strong>.
 throw: >-
@@ -139,7 +148,7 @@ throw: >-
   Falls ein Gegenstand weiter geworfen werden kann, wird die Reichweite durch ein M oder L auf dem Token gekennzeichnet.
   <br><br>Das Werfen einer Nahkampfwaffe wird wie ein <strong>Fernkampfangriff</strong> behandelt, indem <strong>{0} Kampfwürfel geworfen werden</strong>. 
   Deckung, Panzerung und andere Modifikatoren werden wie bei jedem anderen Fernkampfangriff angewandt.
-  Der geworfenen Gegenstand wird aus dem Charakterboard entfernt und neben dem Ziel auf dem Spielfeld abgelegt. Anschließend kann es - wie jeder andere Token - wieder aufgenommen werden. 
+  Der geworfene Gegenstand wird aus dem Charakterboard entfernt und neben dem Ziel auf dem Spielfeld abgelegt. Anschließend kann er - wie jeder andere Token - wieder aufgenommen werden. 
   <br><br>Nicht vergessen: Ein geworfener Gegenstand kann, wie jede andere Waffe, bei <strong>(2) Fehlschuss-Würfelergebnissen (misfire) zerbrechen</strong>.  
   In diesem Fall wird der Gegenstand als Erinnerung auf die Rückseite gedreht.
 grenade: >-
@@ -154,13 +163,15 @@ grenade: >-
   <br><br><strong>{1} Kampfwürfel</strong> für Ziele in den angrenzenden 8 Feldern, ein Feld entfernt vom Ursprung.
   <br><br><strong>{2} Kampfwürfel</strong> für Ziele in den angrenzenden 16 Feldern, zwei Felder entfernt vom Ursprung.
 explode: >-
-  <strong>Explosivwaffen</strong> betreffen nicht nur das Ziel, sondern auch jeden Charakter in den angrenzenden Feldern. 
-  <br><br>Sie müssen auch keinen Charakter direkt anvisieren - ihre Angriffe werden auch ausgeführt, wenn ein leeres Feld auf dem Spielfeld anvisiert wird.
-  Es werden Kampfwürfel für jeden Charakter gewürfelt, der vom von der Explosion getroffen wird.
-  Für jeden Charakter, der von der Explosion getroffen wird, werden entsprechend Kampfwürfel geworfen.
-  <br><br><strong>{0} Kampfwürfel</strong> für Ziele im Explosionsursprung.
-  <br><br><strong>{1} Kampfwürfel</strong> für Ziele in den angrenzenden 8 Feldern, ein Feld entfernt vom Ursprung.
-  <br><br><strong>{2} Kampfwürfel</strong> für Ziele in den angrenzenden 16 Feldern, zwei Felder entfernt vom Ursprung.
+  <strong>Explosivwaffen</strong> betreffen nicht nur das Ziel, sondern auch jeden
+  Charakter in den angrenzenden Feldern.<br><br>Sie müssen auch keinen Charakter direkt
+  anvisieren - ihre Angriffe werden auch ausgeführt, wenn ein leeres Feld auf dem
+  Spielfeld anvisiert wird. Für jeden Charakter, der von der Explosion getroffen wird,
+  werden entsprechend Kampfwürfel geworfen.<br><br><strong>{0} Kampfwürfel</strong> für
+  Ziele im Explosionsursprung.<br><br><strong>{1} Kampfwürfel</strong> für Ziele in den
+  angrenzenden 8 Feldern, ein Feld entfernt vom Ursprung.<br><br><strong>{2}
+  Kampfwürfel</strong> für Ziele in den angrenzenden 16 Feldern, zwei Felder entfernt vom
+  Ursprung.
 burst-1: >-
   <strong>Feuerstoß +1:</strong> Du kannst bei einem Angriff einen zusätzlichen Kampfwürfel werfen und musst im Gegenzug einen zusätzlichen Munitionspin aufwenden.
 burst-2: >-
@@ -171,8 +182,10 @@ full-charge: >-
   <ul><li>4-5 Munitionspins besitzt, wird der Angriff um zwei Kampfwürfel verstärkt.
   </li><li>6-7 Munitionspins besitzt, wird der Angriff um drei Kampfwürfel verstärkt.</li></ul>
 infinite: >-
-  <strong>Unendlich Munition:</strong> Diese Waffe verbraucht keine Muntionspins (und kann auch abgefeuert werden, falls du keine mehr hast).
-  Es wird beim Abfeuern trotzdem ein Munitionspin auf der Bedrohungsanzeige (hostility tracker) aus dem Vorrat platziert, um das Bedrohungslevel zu erhöhen.
+  <strong>Unendlich Munition:</strong> Diese Waffe verbraucht keine Munitionspins (und
+  kann auch abgefeuert werden, falls du keine mehr hast). Es wird beim Abfeuern trotzdem
+  ein Munitionspin auf der Bedrohungsanzeige (hostility tracker) aus dem Vorrat platziert,
+  um das Bedrohungslevel zu erhöhen.
 reliable: >-
   <strong>Zuverlässig:</strong> Diese Waffe ignoriert Fehlschuss-Symbole (misfire) auf Kampfwürfeln, ausser beim Einsatz von Brandmunition (accelerant ammo).
 super-reliable: >-
@@ -197,32 +210,31 @@ short: >-
   Munitionspin.<br><br>Nach der ersten Fernkampfangriff-Aktion eines Traders in jeder Runde,
   füge den Munitionspin der Bedrohungsanzeige (hostility tracker) hinzu.
 medium: >-
-  <strong>Angriff auf mittlere Reichweite (medium ranged)</strong>
-  Wirf {0} Kampfwürfel für einen mittleren Fernkampfangriff. Entferne einen
-  Munitionspin.<br><br><strong>Wenn auf sich im Nahmapf verwickelte Charaktere
-  auf mittlere Reichweite gefeuert wird</strong>, muss nach würfeln des Kampfwürfels
-  per Knowledge-Würfel ermittelt werden, welcher der Nahkämpfer getroffen wird.
-  Modifikatoren wie Deckung und Panzerung werden auf Basis des eigentlichen Ziels bestimmt.
+  <strong>Angriff auf mittlere Reichweite (medium ranged):</strong> Wirf {0} Kampfwürfel
+  für einen mittleren Fernkampfangriff. Entferne einen Munitionspin.<br><br><strong>Wenn
+  auf sich im Nahkampf verwickelte Charaktere auf mittlerer Reichweite gefeuert
+  wird</strong>, muss nach würfeln des Kampfwürfels per Knowledge-Würfel ermittelt werden,
+  welcher der Nahkämpfer getroffen wird. Modifikatoren wie Deckung und Panzerung werden
+  auf Basis des eigentlichen Ziels bestimmt.
 long: >-
-  <strong>Angriff auf lange Reichweite (long ranged)</strong>
-  Wirf {0} Kampfwürfel für einen langen Fernkampfangriff. Entferne einen
-  Munitionspin.<br><br><strong>Wenn auf sich im Nahmapf verwickelte Charaktere
-  auf langer Reichweite gefeuert wird</strong>, muss nach würfeln des Kampfwürfels
-  per Knowledge-Würfel ermittelt werden, welcher der Nahkämpfer getroffen wird.
-  Modifikatoren wie Deckung und Panzerung werden auf Basis des eigentlichen Ziels bestimmt.
+  <strong>Angriff auf lange Reichweite (long ranged):</strong> Wirf {0} Kampfwürfel für
+  einen langen Fernkampfangriff. Entferne einen Munitionspin.<br><br><strong>Wenn auf sich
+  im Nahkampf verwickelte Charaktere auf langer Reichweite gefeuert wird</strong>, muss
+  nach würfeln des Kampfwürfels per Knowledge-Würfel ermittelt werden, welcher der
+  Nahkämpfer getroffen wird. Modifikatoren wie Deckung und Panzerung werden auf Basis des
+  eigentlichen Ziels bestimmt.
 close: >-
-  <strong>Nahkampf:</strong> Wenn der Trader mit einem Feind im Nahmkampf verwickelt
-  ist, kann mit einer Nahkampfwaffe (close assault weapon) angegriffen werden.
+  <strong>Nahkampf:</strong> Wenn der Trader mit einem Feind im Nahkampf verwickelt ist,
+  kann mit einer Nahkampfwaffe (close assault weapon) angegriffen werden.
   <br><br><strong>Wirf {0} Kampfwürfel</strong> für einen Standardangriff.
   <br><br>Standardtreffer ignorieren Fehlschuss-Ergebnisse (misfire results).
 heavy: >-
-  <strong>Schwerer Nahkampf:</strong> Wenn der Trader mit einem Feind im Nahmkampf
+  <strong>Schwerer Nahkampf:</strong> Wenn der Trader mit einem Feind im Nahkampf
   verwickelt ist, kann mit einer schweren Nahkampfwaffe (heavy close assault weapon)
-  angegriffen werden. <br><br><strong>Wirf {0} Kampfwürfel</strong>.
-  <br><br>Wenn zwei oder mehr Fehlschüsse (misfire) gewürfelt wurden zerbricht
-  die Waffe. Drehe das Token auf die Rückseite. Falls unbewaffnet gekämpft wird
-  oder die Waffe ein Zuverlässig-Symbol hat, haben Fehlschüsse (misfire) keinen
-  Effekt.
+  angegriffen werden. <br><br><strong>Wirf {0} Kampfwürfel</strong>. <br><br>Wenn zwei
+  oder mehr Fehlschüsse (misfire) gewürfelt wurden zerbricht die Waffe. Drehe das Token
+  auf die Rückseite. Falls unbewaffnet gekämpft wird oder die Waffe ein Zuverlässig-Symbol
+  hat, haben Fehlschüsse (misfire) keinen Effekt.
 dyson: >-
   Dieser Gegenstand entzieht und speichert <strong>First Born Energie</strong>.
   Der erste Treffer jedes First Born Fernkampfangriffs auf den Träger dieses
@@ -256,34 +268,33 @@ larva: >-
 repair: >-
   <strong>Reparaturfasern:</strong> Der Gegenstand kann genutzt werden wenn eine
   <strong>Reparatur-Aktion</strong> durchgeführt wird, um anstelle eines Würfelwurfs
-  automatisch die angegebene Zahl an Reparaturpunkten zu erzielen. Jegliche Zahl
-  an ungenutzten Punkten verfällt.<br><br>Sie können auch in der <strong>Wartungsphase
-  (Maintenance Phase)</strong> nach dem Spiel genutzt werden. Anstelle eines
-  Würfelwurfs auf Kosten für Schiffsteile kann dann eine Zahl an Reparaturen bis zum
-  gezeigten Wert durchgeführt werden. Im gleichen oder in verschiedenen Systemen, zu
-  <strong>Kosten von 2 UA für die Arbeitskräfte.</strong>. Jegliche Zahl an 
-  ungenutzten Punkten verfällt.
+  automatisch die angegebene Zahl an Reparaturpunkten zu erzielen. Jegliche Zahl an
+  ungenutzten Punkten verfällt.<br><br>Sie können auch in der <strong>Wartungsphase
+  (Maintenance Phase)</strong> nach dem Spiel genutzt werden. Anstelle eines Würfelwurfs
+  auf Kosten für Schiffsteile kann dann eine Zahl an Reparaturen bis zum gezeigten Wert
+  durchgeführt werden. Im gleichen oder in verschiedenen Systemen, zu <strong>Kosten von 2
+  UA für die Arbeitskräfte</strong>. Jegliche Zahl an ungenutzten Punkten verfällt.
 necro-flask: >-
-  <strong>Nekro-Flasche:</strong> Diese Flasche enthält eine belebende Flüssigkeit,
-  jedoch sind dessen Effekte schnell verfallend. Der Gegenstand <strong>kann auf
-  einen Trader geworfen werden, auch wenn dieser besiegt wurde</strong>, oder er
-  kann auf dem Nutzer selbst zerschlagen werden. 
-  Es <strong>fügt vier Lebenspunkt-Pins</strong> zum Charakterboard hinzu (wiederbelebt
-  besiegte Trader), die sie über ihr Startlevel bringen können solange Platz auf dem
-  Charakterboard ist.<br><br>Platziere das Gegenstandstoken auf dem Charakterboard.
-  Es wird <strong>automatisch ein Lebenpunkt-Pin in jeder Spielrunden-Abschluss-Phase
-  (Assessment Phase) abgezogen</strong>, bis der Trader besiegt ist.
+  <strong>Nekro-Flasche:</strong> Diese Flasche enthält eine belebende Flüssigkeit, jedoch
+  sind dessen Effekte schnell verfallend. Der Gegenstand <strong>kann auf einen Trader
+  geworfen werden, auch wenn dieser besiegt wurde</strong>, oder er kann auf dem Nutzer
+  selbst zerschlagen werden. Es <strong>fügt vier Lebenspunkt-Pins</strong> zum
+  Charakterboard hinzu (wiederbelebt besiegte Trader), die sie über ihr Startlevel bringen
+  können solange Platz auf dem Charakterboard ist.<br><br>Platziere das Gegenstandstoken
+  auf dem Charakterboard. Es wird <strong>automatisch ein Lebenspunkt-Pin in jeder
+  Spielrunden-Abschluss-Phase (Assessment Phase) abgezogen</strong>, bis der Trader
+  besiegt ist.
 event: >-
   Bei Nutzung des Gegenstands darfst du unter die nächste oder die nächsten zwei
   Eventkarten schauen, abhängig vom Gegenstand und sie dann in gleicher Reihenfolge
   wieder auf den Stapel zurücklegen.
 deflect: >-
-  Dieser Gegenstand <strong>lenkt First Born Energie ab</strong>. First Born 
-  Fernkampfangriffe gegen den Träger werden zum Angreifer zurück geschleudert,
-  bieten Deckung als wenn der Träger angegriffen hätte, aber nutzen trotzdem den
-  Knowledge-Würfel und andere Effekte, falls möglich.<br><br>Diese Gegenstände 
-  haben eine begrenzte Anzahl an Nutzungen, daher werden sie nach jedem Angriff
-  gedreht bis sie auf die Rückseite umgedreht oder abgeworfen werden.
+  Dieser Gegenstand <strong>lenkt First Born Energie ab</strong>. First Born
+  Fernkampfangriffe gegen den Träger werden zum Angreifer zurück geschleudert, wobei
+  Deckung gilt, als ob der Träger angegriffen hätte, aber nutzen trotzdem den
+  Knowledge-Würfel und andere Effekte, falls möglich.<br><br>Diese Gegenstände haben eine
+  begrenzte Anzahl an Nutzungen, daher werden sie nach jedem Angriff gedreht bis sie auf
+  die Rückseite umgedreht oder abgeworfen werden.
 fade-to-black-3: >-
   Dieser Charakter kann die <strong>Fade to Black (bis zu Stufe 3)</strong>
   Fähigkeit einmal pro Mission einsetzen. Statt Ablegen eines Fähigkeitspins
@@ -307,28 +318,28 @@ blast-2: >-
   zu befördern. Führe zwei Bewegungs-Aktionen durch und ignoriere dabei jegliches 
   behindernde Gelände (keine Wände) sowie Charaktere.</li></ol>
 manipulate-3: >-
-  Dieser Charakter kann die <strong>Manipulate (bis zu Stufe 3)</strong> Fähigkeit
-  einmal pro Mission einsetzen. Statt Ablegen eines Fähigkeitspins drehe das
-  Token auf die Rückseite.<br><br><em>Manipulate</em><ol><li>Du störst den Verstand
-  des Feindes. Ziele auf einen Feind in Sichtlinie. Er überspringt seinen nächsten
-  Zug.</li><li>Du störst die Ausrüstung eines Feindes. Ziele auf einen getragenen
-  Gegenstand eines Feindes in Sichtlinie. Dieser Gegenstand geht sofort kaputt.
-  </li><li>Du veränderst die Umgebung um dich herum. Führe eines der folgenden Dinge
-  aus: Bewege ein kleines Geländestück deiner Wahl (z.B. eine Lade) oder freiliegendes
-  Gegenstands-Token in Sichtlinie bis zu kurzer Reichweite zum aktuellen Ort.
-  <br>ODER<br>Schleudert ein kleines bis mittleres Geländestück (z.B. eine Lade oder
-  eine Stasis-Kapsel) das sich in mittlerer Reichweite und in Sichlinie befindet, bis
-  zu kurzer Entfernung von seinem aktuellen Standort. Wenn es einen Charakter trifft,
-  unterbricht dies die Bewegung und ein Angriff mit 4 Kampfwürfeln wird ausgeführt.</li></ol>
+  Dieser Charakter kann die <strong>Manipulate (bis zu Stufe 3)</strong> Fähigkeit einmal
+  pro Mission einsetzen. Statt Ablegen eines Fähigkeitspins drehe das Token auf die
+  Rückseite.<br><br><em>Manipulate</em><ol><li>Du störst den Verstand des Feindes. Ziele
+  auf einen Feind in Sichtlinie. Er überspringt seinen nächsten Zug.</li><li>Du störst die
+  Ausrüstung eines Feindes. Ziele auf einen getragenen Gegenstand eines Feindes in
+  Sichtlinie. Dieser Gegenstand geht sofort kaputt. </li><li>Du veränderst die Umgebung um
+  dich herum. Führe eines der folgenden Dinge aus: Bewege ein kleines Geländestück deiner
+  Wahl (z.B. eine Lade) oder freiliegendes Gegenstands-Token in Sichtlinie bis zu kurzer
+  Reichweite zum aktuellen Ort. <br>ODER<br>Schleudere ein kleines bis mittleres
+  Geländestück (z.B. eine Lade oder eine Stasis-Kapsel) das sich in mittlerer Reichweite
+  und in Sichtlinie befindet, bis zu kurzer Entfernung von seinem aktuellen Standort. Wenn
+  es einen Charakter trifft, unterbricht dies die Bewegung und ein Angriff mit 4
+  Kampfwürfeln wird ausgeführt.</li></ol>
 artifact: >-
-  Gegenstände mit diesem Symbol sind <strong>Teil eines größeren Gegenstands
-  bestehend aus mehreren Token</strong> und sind mehr Wert wenn sie zusammen
-  mit ihren entsprechenden Gegenstücken verkauft werden. Der Preis pro Gegenstand
-  wird auf der Rückseite angegeben, abhängig von der Anzahl gleicher gleichzeitig
-  verkaufter Gegenstände.<br><br>Beim spielen einer Kampangne dürfen gefundene 
-  Artefaktfragmente nicht während der Kampagne verkauft werden - behalte sie in
-  deinem Besitz. Du bist dir nicht sicher warum, aber du hast das Gefühl das sie
-  mächtiger sind als ein einfaches Steinfragment den Anschein macht.
+  Gegenstände mit diesem Symbol sind <strong>Teil eines größeren Gegenstands bestehend aus
+  mehreren Token</strong> und sind mehr wert wenn sie zusammen mit ihren entsprechenden
+  Gegenstücken verkauft werden. Der Preis pro Gegenstand wird auf der Rückseite angegeben,
+  abhängig von der Anzahl gleicher gleichzeitig verkaufter Gegenstände.<br><br>Beim
+  spielen einer Kampagne dürfen gefundene Artefaktfragmente nicht während der Kampagne
+  verkauft werden - behalte sie in deinem Besitz. Du bist dir nicht sicher warum, aber du
+  hast das Gefühl, dass sie mächtiger sind als ein einfaches Steinfragment den Anschein
+  macht.
 infra-lens: >-
   Bei Nutzung erlaubt dieser Gegenstand den Nutzer eine Fernkampfangriff-Aktion
   mit einer seiner Waffen, bis zur angezeigten Reichweite, durchzuführen, die 
@@ -345,15 +356,14 @@ move: >-
   sich <strong>zusätzliche {0} Feld(er) bewegen</strong>. Er ist weiterhin auf
   das 11-Felder Maximum begrenzt.
 mineral: >-
-  <strong>Mineralien</strong> haben keinen Nutzung im Spiel, aber sie können 
-  während der Handelsphase (Trade Phase) verkauft oder miteinander
-  kombiniert werden, um mächtige neue Waffen kombiniert aus First Born und 
-  galaktischer Technologie zu erschaffen.<br><br><strong>Wichtig!</strong>
-  Alle Mineralien-Token müssen zwischen den Spielen in den Vorratsbeutel 
-  zurückgelegt werden. Falls du ein Mineral zum Herstellen nutzen möchtest,
-  aber den Gegenstand jetzt noch nicht herstellen willst, notiere es dir zusammen
-  mit deinen UA für eine spätere Nutzung. Das gleiche gilt für Mineral-Token
-  mit zwei unterschiedlichen Mineralien und den Fall das du nur eines nutzt.
+  <strong>Mineralien</strong> haben keinen Nutzen im Spiel, aber sie können während der
+  Handelsphase (Trade Phase) verkauft oder miteinander kombiniert werden, um mächtige neue
+  Waffen kombiniert aus First Born und galaktischer Technologie zu
+  erschaffen.<br><br><strong>Wichtig!</strong> Alle Mineralien-Token müssen zwischen den
+  Spielen in den Vorratsbeutel zurückgelegt werden. Falls du ein Mineral zum Herstellen
+  nutzen möchtest, aber den Gegenstand jetzt noch nicht herstellen willst, notiere es dir
+  zusammen mit deinen UA für eine spätere Nutzung. Das gleiche gilt für Mineral-Token mit
+  zwei unterschiedlichen Mineralien und den Fall, dass du nur eines nutzt.
 free-close: >-
   Wenn ein Charakter sich in Kontakt mit einem Feind bewegt erhält er eine
   sofortige <strong>freie Nahkampf-Aktion</strong>.
@@ -361,39 +371,38 @@ na: >-
   Dieser Gegenstand <strong>kann nicht in der selben Mission genutzt werden</strong>
   in der er gefunden wurde - drehe es auf die Rückseite um dich selbst daran zu erinnern.
 mech: >-
-  <strong>Exclusiver Gegenstand:</strong> Diese Waffe oder Gegenstand ist exklusiv
-  für Charaktere der MECH-Klasse.
+  <strong>Exklusiver Gegenstand:</strong> Diese Waffe oder Gegenstand ist exklusiv für
+  Charaktere der MECH-Klasse.
 aug: >-
-  <strong>Exclusiver Gegenstand:</strong> Diese Waffe oder Gegenstand ist exklusiv
-  für Charaktere der AUGMENTED-Klasse.
+  <strong>Exklusiver Gegenstand:</strong> Diese Waffe oder Gegenstand ist exklusiv für
+  Charaktere der AUGMENTED-Klasse.
 chit: >-
-  <strong>Exclusiver Gegenstand:</strong> Diese Waffe oder Gegenstand ist exklusiv
-  für Charaktere der CHIT-Klasse.
+  <strong>Exklusiver Gegenstand:</strong> Diese Waffe oder Gegenstand ist exklusiv für
+  Charaktere der CHIT-Klasse.
 merg: >-
-  <strong>Exclusiver Gegenstand:</strong> Diese Waffe oder Gegenstand ist exklusiv
-  für Charaktere der MERG-Klasse.
+  <strong>Exklusiver Gegenstand:</strong> Diese Waffe oder Gegenstand ist exklusiv für
+  Charaktere der MERG-Klasse.
 buy-with-crystal: >-
-  Dieser Gegenstand kann hergestellt werden, indem man Mineralien in Höhe des
-  Kaufwerts ausgibt, zusätzlich zu UA Kosten.
-  <br><br>Um dies herzustellen<strong>{0}</strong> benötigst du
-  <strong>{1}UA</strong> und <strong>{2} Mineralien(s):</strong>
+  Dieser Gegenstand kann hergestellt werden, indem man Mineralien in Höhe des Kaufwerts
+  ausgibt, zusätzlich zu UA Kosten. <br><br>Um <strong>{0}</strong> herzustellen,
+  benötigst du <strong>{1}UA</strong> und <strong>{2} Mineral(ien):</strong>
 sell-with-crystal: >-
   Dieser Gegenstand kann für Mineralien zusätzlich zu einem UA-Wert verkauft werden.
-  <br><br>Wenn du dies verkaufst <strong>{0}</strong> bekommst du <strong>{1}UA</strong>
-  und <strong>{2} Kristall(e):</strong>
+  <br><br>Wenn du <strong>{0}</strong> verkaufst, bekommst du <strong>{1}UA</strong> und
+  <strong>{2} Kristall(e):</strong>
 effortless-reload: Diese Waffe erlaubt dir das <strong>Nachladen als eine kostenlose (effortless)</strong> Aktion.
 search: <strong>Sensorbrille</strong> erlaubt das kostenlose (effortless) Suchen.
 stim-heal: >-
-  <strong>Medi-Stim:</strong> Wiederherstelle {0} Lebenpunkt-Pins bis zu einem
-  Maximum der Start-Lebenspunkte des Charakters.
+  <strong>Medi-Stim:</strong> Stelle {0} Lebenspunkt-Pins bis zu einem Maximum der
+  Start-Lebenspunkte des Charakters wieder her.
 stim-heal-plus: >-
-  <strong>Medi-Stim:</strong> Wiederherstelle {0} Lebenpunkt-Pins. Dies kann den
+  <strong>Medi-Stim:</strong> Stelle {0} Lebenspunkt-Pins wieder her. Dies kann den
   Lebenspunkt-Startwert des Charakters übertreffen.
 stim-skill: >-
-  <strong>Fähigkeits-Stim:</strong> Wiederherstelle {0} Fähigkeiten-Pins bis zu einem
-  Maximum der Start-Fähigkeitspunkte des Charakters.
+  <strong>Fähigkeits-Stim:</strong> Stelle {0} Fähigkeiten-Pins bis zu einem Maximum der
+  Start-Fähigkeitspunkte des Charakters wieder her.
 stim-skill-plus: >-
-  <strong>Fähigkeit-Stim:</strong> Wiederherstelle {0} Fähigkeiten-Pins. Dies kann den
+  <strong>Fähigkeit-Stim:</strong> Stelle {0} Fähigkeiten-Pins wieder her. Dies kann den
   Fähigkeitspunkte-Startwert des Charakters übertreffen.
 stim-combat: '<strong>Combat Stim:</strong> Führe {0} zusätzliche Aktionen diesen Zug aus.'
 action-2: '<strong>Combat Stim:</strong> Führe 2 zusätzliche Aktionen diesen Zug aus.'
@@ -435,14 +444,14 @@ mines: >-
   Crewmitglied einen Zünder hat werden nur eigene Minen ausgelöst. Nutze verschieden
   farbige Marker um die Minen zu markieren die jedes Crewmitglied auslösen kann.
 swap: >-
-  Jeden Zug darf der Charakter die angegebene Anzahl an Aktionen aufwenden um einem
-  anderen Charakter eine entsprechende Anzahl an Aktionen für dessen nächsten Zug zu 
+  Jeden Zug darf der Charakter bis zu der angegebenen Anzahl an Aktionen aufwenden um einem
+  anderen Charakter, der einen Gegenstand mit diesem Symbol trägt, eine entsprechende Anzahl an Aktionen für dessen nächsten Zug zu 
   übertragen.
 ammo: >-
   Lade 7 Standard <strong>Munitions-Pins</strong> nach, die alle anderen Pins im 
   Charakterboard ersetzen.
 super-ammo: >-
-  Lade 7 <strong>Brandmunitions-Pins</strong>nach, die alle anderen Pins im 
+  Lade 7 <strong>Brandmunitions-Pins</strong> nach, die alle anderen Pins im
   Charakterboard ersetzen.
 objective: >-
   <strong>Ziel-Token:</strong> Wenn deine Ziele darin bestehen, Gegenstände zu finden,
@@ -459,12 +468,12 @@ breach: >-
   <strong>Laserschneider:</strong> Bei Nutzung der Regeln für Türen erlaubt dies
   einen Charakter das Aufschließen und Öffnen einer verschlossenen Tür in Basenkontakt.
 grenade-launcher: >-
-  Anstelle normal zu feuern kann ein Fernkampfangriff mit dieser Waffe ausgeführt werden,
-  welcher <strong>ein Feuergranaten-Token, nutzt um auf bis zu mittlerer Reichweite</strong>
-  anstelle von kurzer Reichweite anzugreifen.
+  Anstatt normal zu feuern, kann eine Fernkampfangriff-Aktion mit dieser Waffe genutzt
+  werden, um <strong>ein Granaten-Token auf bis zu mittlere Reichweite
+  abzufeuern</strong>, anstelle von kurzer Reichweite.
 timewarp: >-
   <strong>Reaktion:</strong> Nutze die Zeitgranate direkt nach der Aktivierung eines
-  Charakter in kurzer Reichweite und Sichtlinie. Würfel einen Kampfwürfel. Bei einem
+  Charakters in kurzer Reichweite und Sichtlinie. Wirf einen Kampfwürfel. Bei einem
   Treffer ziehe die letzten zwei Aktionen des Ziels zurück. Das Ziel ist trotzdem als
   bereits aktiviert markiert. Bei keinem Treffer oder Fehlschuss wird nur die letzte
   Aktion zurückgezogen. Markiere deinen Charakter nach der Nutzung mit einem 
@@ -481,14 +490,14 @@ caaligorn: >-
   <strong>Caaligorn's Gewehr:</strong> Dieser Gegenstand kann nur durch Entwaffnen
   von Caaligorn erbeutet werden.
 fire: >-
-  Nachdem ein Angriff mit dieser Waffe durchgeführt wurde, lege <strong> Feuer-
-  Token</strong> gleich der Anzahl an erzielten Treffern (unabhängig vom zugefügten
-  Schaden) neben das Charakterboard des Ziels. In jeder Spielrunden-Abschluss-Phase
-  (Assessment Phase) entferne ein Feuer-Token und einen Lebenpunkt.<br><br>Ein 
-  Charakter kann nicht mehr als drei Feuer-Token haben. Er kann liegend eine Aktion
-  aufwenden um ein Feuer-Token abzulegen.<br><br>Purge und Maschinen entfernen 
-  automatisch ein Feuer-Token jedes mal wenn sie <strong>irgendeine</strong> Aktion
-  ausführen.
+  Nachdem ein Angriff mit dieser Waffe durchgeführt wurde, lege
+  <strong>Feuer-Token</strong> gleich der Anzahl an erzielten Treffern (unabhängig vom
+  zugefügten Schaden) neben das Charakterboard des Ziels. In jeder
+  Spielrunden-Abschluss-Phase (Assessment Phase) entferne ein Feuer-Token und einen
+  Lebenspunkt.<br><br>Ein Charakter kann nicht mehr als drei Feuer-Token haben. Er kann
+  liegend eine Aktion aufwenden um ein Feuer-Token abzulegen.<br><br>Purge und Maschinen
+  entfernen automatisch ein Feuer-Token jedes mal wenn sie <strong>irgendeine</strong>
+  Aktion ausführen.
 bomb: >-
   Gegenstände mit diesem Symbol können auf das Spielfeld abgelegt werden und <strong>durch
   ausführen einer Aktion scharf geschaltet werden</strong>. Platziere so viele 
@@ -500,14 +509,14 @@ bomb: >-
   durch eine kostenlose (effortless) Aktion auslösen oder durch ausgeben eines
   Fähigkeiten-Pins</strong> außerhalb seines Zuges.
 toxic: >-
-  Nach einem Angriff mit dieser Waffe abgehandelt wurde, platziere <strong>Gift-
-  Token</strong> in Höhe der Zahl an erzielten Treffern (unabhängig vom verursachten
-  Schaden) neben dem Ziel oder auf dessen Dashboard. In jeder Spielrunden-
-  Abschluss-Phase (Assessment Phase) entfernt das Ziel ein Gift-Token und verliert
-  einen Lebenspunkt. Ein Charakter kann nicht mehr als 3 Gift-Token haben.
-  <br><br>Auf Purge und Maschinen können keine Gift-Token platziert werden.
-  <br><br>Jeder Gegenstand der Lebenspunkte regeneriert kann genutzt werden 
-  um stattdessen Gift-Token zu entfernen.
+  Nachdem ein Angriff mit dieser Waffe abgehandelt wurde, platziere
+  <strong>Gift-Token</strong> in Höhe der Zahl an erzielten Treffern (unabhängig vom
+  verursachten Schaden) neben dem Ziel oder auf dessen Dashboard. In jeder
+  Spielrunden-Abschluss-Phase (Assessment Phase) entfernt das Ziel ein Gift-Token und
+  verliert einen Lebenspunkt. Ein Charakter kann nicht mehr als 3 Gift-Token haben.
+  <br><br>Auf Purge und Maschinen können keine Gift-Token platziert werden. <br><br>Jeder
+  Gegenstand der Lebenspunkte regeneriert kann genutzt werden um stattdessen Gift-Token zu
+  entfernen.
 scythe: >-
   Diese Waffe kann genutzt werden um Nahkampfangriffe gegen Charaktere in 
   <strong>diagonal angrenzenden Feldern</strong> oder innerhalb 1 Zoll bei
@@ -540,20 +549,20 @@ triple-charge: >-
   oder feindlich) in gerader Linie, ausgehend vom Schützen, unter Beachtung der
   entsprechenden Reichweite, ausgeführt. Blockierendes Gelände unterbricht den Angriff.
 symbiote: >-
-  Charaktere mit diesem Symbol sind <strong>symbiotisch verbunden</strong>. 
-  Wenn ein Charakter mit diesem Symbol Schaden erleidet oder besiegt wird, wird
-  der Effekt auch allen anderen Charakteren im Spiel mit diesem Symbol zugefügt.
+  Charaktere mit diesem Symbol sind <strong>symbiotisch verbunden</strong>. Wenn ein
+  Charakter mit diesem Symbol seinen Schadenseinleger (damage insert) wechselt oder
+  besiegt wird, gilt der gleiche Effekt auch für alle anderen Charaktere im Spiel mit
+  diesem Symbol.
 fear: >-
-  Falls diese Waffe trifft erhält das Ziel einen<strong>Angst-Marker.</strong>
-  <br><br>Wenn ein Charakter mit einem Angst-Marker aktiviert wird, wird er 
-  seine Aktionen nicht normal ausführen. Stattdessen <strong>muss er all seine
-  Aktionen nutzen</strong> um sich soweit wie möglich von jeglichen Feinden 
-  wegzubewegen und ggf. Gelegenheitsangriffe provozieren.
-  <br><br>Trader können bei ihrer Aktivierung einen Fähigkeiten-Pin ausgeben um
-  einen Angst-Marker abzulegen und ihren Zug normal auszuführen.<br><br>Captains
-  sind abgehärtet und beruhigen ihre Kameraden. Ein Captain kann eine Aktion nutzen
-  um einen Angst-Marker von sich oder einem Teammitglied innerhalb kurzer Reichweite
-  und Sichtlinie abzulegen.
+  Falls diese Waffe trifft erhält das Ziel einen <strong>Angst-Marker.</strong>
+  <br><br>Wenn ein Charakter mit einem Angst-Marker aktiviert wird, wird er seine Aktionen
+  nicht normal ausführen. Stattdessen <strong>muss er all seine Aktionen nutzen</strong>
+  um sich soweit wie möglich von jeglichen Feinden wegzubewegen und ggf.
+  Gelegenheitsangriffe provozieren. <br><br>Trader können bei ihrer Aktivierung einen
+  Fähigkeiten-Pin ausgeben um einen Angst-Marker abzulegen und ihren Zug normal
+  auszuführen.<br><br>Captains sind abgehärtet und beruhigen ihre Kameraden. Ein Captain
+  kann eine Aktion nutzen um einen Angst-Marker von sich oder einem Teammitglied innerhalb
+  kurzer Reichweite und Sichtlinie abzulegen.
 ignore-knowledge: >-
   Charaktere die einen Gegenstand mit diesem Symbol angelegt haben <strong>ignorieren
   die Effekte des Knowledge-Würfels</strong> die von First Born Attacken ausgehen.
@@ -564,20 +573,19 @@ effortless-armour: >-
   Aktion auszuführen um sie anzulegen.
 hover: >-
   Dieser Charakter kann über den Boden schweben und erhält die folgenden Vorteile:
-  <ul><li>Er kann sich bewegen als wenn er die Scamble-Fähigkeit hätte.</li><li>Er
-  ignoriert den ersten Gelegenheitsangriff gegen sich.</li></ul><br><br>Er kann
-  nicht niedergestreckt (knocked prone) werden. Er ist jedoch weiterhin Ziel 
-  jeden Teils einer Regel die normalerweise niederstrecken würde.
+  <ul><li>Er kann sich bewegen als wenn er die Scramble-Fähigkeit hätte.</li><li>Er
+  ignoriert den ersten Treffer jedes Gelegenheitsangriffs gegen sich.</li></ul><br><br>Er
+  kann nicht niedergestreckt (knocked prone) werden. Er ist jedoch weiterhin Ziel jeden
+  Teils einer Regel die normalerweise niederstrecken würde.
 supply-drop: >-
-  Weiße Token können als <strong>Vorratsabwürfe</strong> angefordert werden.
-  Sie können von Event-Karten ins Spiel kommen oder durch Überzeugen von NPCs
-  mit diesem Symbol.<br><br>Vorratsabwürfe können nur einmal pro Gefahrenbereich
-  angefordert werden und erst ab der Stufe "Wake Protocols" oder höher.
-  <br><br>Wenn ein Vorratsabwurf angefordert wurde wähle zufällig 2 Standard-Token
-  und 4 Nano-Token aus. Der Spieler der den Vorratsabwurf angefordert hat wählt dann
-  einen Punkt auf dem Spielfeld um den Abwurf zu rufen. Würfel dann um die Abweichung
-  der Landung von diesem Punkt zu ermitteln. Jeder Charakter in diesem Feld wird zur
-  Seite geschoben und niedergesteckt (knocked prone).
+  Weiße Token können als <strong>Vorratsabwürfe</strong> angefordert werden. Sie können
+  von Event-Karten ins Spiel kommen oder durch Überzeugen von NPCs mit diesem
+  Symbol.<br><br>Vorratsabwürfe können nur einmal pro Gefahrenbereich angefordert werden
+  und erst ab der Stufe "Wake Protocols" oder höher. <br><br>Wenn ein Vorratsabwurf
+  angefordert wurde wähle zufällig 2 Standard-Token und 4 Nano-Token aus. Der Spieler der
+  den Vorratsabwurf angefordert hat wählt dann einen Punkt auf dem Spielfeld um den Abwurf
+  zu rufen. Würfel dann um die Abweichung der Landung von diesem Punkt zu ermitteln. Jeder
+  Charakter in diesem Feld wird zur Seite geschoben und niedergestreckt (knocked prone).
 blue-armour: >-
   Füge <strong>{0} blaue Pins</strong> zum Kampf-Dashboard beim Start jeder Mission
   hinzu. Diese zeigen Energieschilde auf, die die Kraft von feindlichen Angriffen
@@ -596,7 +604,7 @@ blue-armour-regen: >-
 interrupt: >-
   Einmal pro Runde kann ein Trader mit diesem Gegenstand, vor oder nach einer
   Aktion oder während einer Bewegungs-Aktion, einen <strong>Zug eines Feindes
-  unterbrechen</strong> um diesen mit dieser Waffe per <strong>Fernkampfangriff</strong>
+  unterbrechen</strong> um diesen mit dieser Waffe per <strong>kostenlosem Fernkampfangriff</strong>
   anzugreifen. Bei einem Utility-Gegenstand wird die freie Aktion verwendet, die
   der Gegenstand gewährt, die darf also in dieser Runde noch nicht verwendet worden
   sein.
@@ -609,27 +617,29 @@ joined: >-
   Wenn Waffenstatistiken mit einer Linie verbunden sind, werden beide Munitions-Tracks
   als eine <strong>einzelne Reihe mit 10 Munition</strong> betrachtet.
 backpack-all: >-
-  <strong>Rucksäcke:</strong> Aufbewahrungs-Gegenstände mit diesem Symbol können <strong>jeden
-  Gegenstand</strong> der normalerweise in deinem Ausrüstungs-Tray getragen wird
-  aufnehmen.<br><br>Diese Gegenstände können nicht genutzt werden während sie dort
+  <strong>Rucksäcke:</strong> Aufbewahrungs-Gegenstände mit diesem Symbol können
+  <strong>jeden Gegenstand</strong> der normalerweise in deinem Ausrüstungs-Tray getragen
+  wird aufnehmen.<br><br>Diese Gegenstände können nicht genutzt werden während sie dort
   drin sind - sie müssen zuvor herausgenommen werden. Andere Effekte werden trotzdem
-  angewandt, z.B. Purge Spiders werden explodieren während sie in deinem Rucksack sind!
-  <br><br>Beim Suchen können Gegenstände als Teil der selben Aktion frei in den 
-  Aufbewahrungs-Gegenstand gelegt oder herausgenommen werden.
-backpack-nano: >-
-  <strong>Bandelier:</strong> Aufbewahrungs-Gegenstände mit diesem Symbol sind
-  dazu ausgelegt einfachen Zugang zu Gegenständen wie Munition, Granaten oder Stims
-  zu geben. Sie können zusätzlich zu anderen Utility-Gegenständen genutzt werden,
-  aber nur kleine 'nano'-Gegenstände können in ihnen platziert werden.
-  <br><br>Trader können eine Aktion ausgeben um eine beliebige Anzahl an Gegenständen
-  zwischen dem Aufbewahrungs-Gegenstand und ihrem Austrüstungs-Tray zu tauschen,
-  welche hinzuzufügen oder zu entfernen.<br><br>Beim Suchen können Gegenstände als
+  angewandt, z.B. Purge Spiders werden explodieren während sie in deinem Rucksack
+  sind!<br><br>Trader können eine Aktion ausgeben, um eine beliebige Anzahl an
+  Gegenständen zwischen ihrem Ausrüstungs-Tray und dem Aufbewahrungs-Gegenstand
+  hinzuzufügen, zu entfernen oder zu tauschen.<br><br>Beim Suchen können Gegenstände als
   Teil der selben Aktion frei in den Aufbewahrungs-Gegenstand gelegt oder herausgenommen
   werden.
+backpack-nano: >-
+  <strong>Bandelier:</strong> Aufbewahrungs-Gegenstände mit diesem Symbol sind dazu
+  ausgelegt einfachen Zugang zu Gegenständen wie Munition, Granaten oder Stims zu geben.
+  Sie können zusätzlich zu anderen Utility-Gegenständen genutzt werden, aber nur kleine
+  'nano'-Gegenstände können in ihnen platziert werden. <br><br>Trader können eine Aktion
+  ausgeben um eine beliebige Anzahl an Gegenständen zwischen dem Aufbewahrungs-Gegenstand
+  und ihrem Ausrüstungs-Tray zu tauschen, welche hinzuzufügen oder zu
+  entfernen.<br><br>Beim Suchen können Gegenstände als Teil der selben Aktion frei in den
+  Aufbewahrungs-Gegenstand gelegt oder herausgenommen werden.
 belt: >-
-  Jeder Trader kann nur einen jeden Typs von Dashboard haben. Kleine Aufbewahrungs-
-  Ausrüstungen haben dieses Symbol und zeigen an, dass <strong>diese nicht zu diesem
-  Limit hinzuzählen</strong> und in Verbindung mit anderen Utility-Ausrüstungen 
+  Jeder Trader kann nur einen jeden Typs von Dashboard haben. Kleine
+  Aufbewahrungs-Ausrüstungen haben dieses Symbol und zeigen an, dass <strong>diese nicht
+  zu diesem Limit hinzuzählen</strong> und in Verbindung mit anderen Utility-Ausrüstungen
   genutzt werden können.
 weapon-mount: >-
   <strong>Waffenhalterung:</strong> Aufbewahrungs-Gegenstände mit diesem Symbol
@@ -642,19 +652,19 @@ weapon-mount: >-
   so zu benutzen, als wäre sie für alle weiteren Aktionen innerhalb dieses
   Zuges in deren Ausrüstungs-Tray.
 ammo-box: >-
-  <strong>Munitionskiste:</strong> Dieser Gegenstand beinhaltet 2 Chargen Munition.
-  Beim ersten Benutzen wird das Token gedreht und beim zweiten Benutzen abgelegt.
-  Falls das Token bis zum Ende der Mission nicht abgelegt wurde, wird es automatisch
-  nachgeladen und mit der Frontseite nach oben für die nächste Missiom bereit gelegt.
+  <strong>Munitionskiste:</strong> Dieser Gegenstand beinhaltet 2 Chargen Munition. Beim
+  ersten Benutzen wird das Token gedreht und beim zweiten Benutzen abgelegt. Falls das
+  Token bis zum Ende der Mission nicht abgelegt wurde, wird es automatisch nachgeladen und
+  mit der Frontseite nach oben für die nächste Mission bereit gelegt.
 ammo-7: >-
   <strong>Munitions-Token:</strong> Nachladen kann nur ausgeführt werden, wenn ein
   Charakter ein Munitions-Token bereit hält und sich nicht im Nahkampf mit einem 
   Feind befindet.<br><br>Wenn du nachlädst, füge die auf dem Token angegebene Anzahl
   an Munitions-Pins deinem Dashboard hinzu, jedoch nur bis zum Maximum.
 ammo-d6: >-
-  <strong>Lose Munition:</strong> Die Bezeichnung 'D6' deutet auf einen 6-seitigen
-  Würfel hin.<strong>Wirf den Chance-Würfel</strong> um zu sehen wie viel Munition
-  du mit diesem Token nachlädst.
+  <strong>Lose Munition:</strong> Die Bezeichnung 'D6' deutet auf einen 6-seitigen Würfel
+  hin. <strong>Wirf den Chance-Würfel</strong> um zu sehen wie viel Munition du mit diesem
+  Token nachlädst.
 credits: >-
   <strong>Daten-Credits:</strong> 'Nicht-Im-Kampf'-Ausrüstung die nicht während der
   Mission eingesetzt wird, aber sehr nützlich sein kann um zu handeln und dein
@@ -667,89 +677,88 @@ raw-blue: >-
   <strong>Rohes Blau:</strong> ist die einzigartige Energiequelle, die die Purge antreibt.
   Normalerweise löst diese sich auf sobald ein Purge stirbt, aber sie kann in einem
   Energiefläschchen aufgefangen werden das auf dem Schwarzmarkt verkauft werden kann.
-  <br><br>Der Verkaufspreis ist aufgelistet als 'SP' - spezial. Um den Wert zu ermitteln, 
-  wirf einen Chance-Würfel:<ul><li><strong>1-2</strong> Du machst einen schnellen Handel 
-  und erhälst 2UA.</li><li><strong>3-5</strong> Du findest einen vertraunswürdigen Händler
-  und erhälst 5UA.</li><li><strong>6</strong> Du findest jemanden, der verzweifelt versucht,
-  es in die Hände zu bekommen und erhälst ordentliche 9UA.</li></ul>Du musst das Rohe Blau
-  nicht nach dem Würfelwurf verkaufen - du kannst stattdessen dich dafür entscheiden es zu
-  behalten und in der nächster Handelsphase (Trade Phase) einen besseren Deal zu bekommen.
-  Bedenke aber, dass es wertvollen Platz belegt und du Geld schneller gebrauchen könntest
-  als du denkst!
+  <br><br>Der Verkaufspreis ist aufgelistet als 'SP' - spezial. Um den Wert zu ermitteln,
+  wirf einen Chance-Würfel:<ul><li><strong>1-2</strong> Du machst einen schnellen Handel
+  und erhältst 2UA.</li><li><strong>3-5</strong> Du findest einen vertrauenswürdigen
+  Händler und erhältst 5UA.</li><li><strong>6</strong> Du findest jemanden, der
+  verzweifelt versucht, es in die Hände zu bekommen und erhältst ordentliche
+  9UA.</li></ul>Du musst das Rohe Blau nicht nach dem Würfelwurf verkaufen - du kannst
+  stattdessen dich dafür entscheiden es zu behalten und in der nächster Handelsphase
+  (Trade Phase) einen besseren Deal zu bekommen. Bedenke aber, dass es wertvollen Platz
+  belegt und du Geld schneller gebrauchen könntest als du denkst!
 dangerous: >-
-  <strong>Gefährlich:</strong> Nachdem der Schuss abgefeuert wurde, erleidet der Nutzer 
-  einen Angiff mit einer Menge an Angriffswürfeln in Höhe der Zahl auf dem Symbol.
+  <strong>Gefährlich:</strong> Nachdem der Schuss abgefeuert wurde, erleidet der Nutzer
+  einen Angriff mit einer Menge an Angriffswürfeln in Höhe der Zahl auf dem Symbol.
 ship-parts: >-
   <strong>Schiffsteile:</strong> Schiffsteile können in der Instandhaltungs-Phase 
   (Maintenance Phase) ausgegeben werden um Reparaturen am gleichen oder verschiedenen
   Systemen, in Höhe der angegebenen Zahl auf dem Token, durchzuführen. 
 tech-pack: >-
-  <strong>Technikpaket:</strong> Dies erlaubt einem Tech- oder Maschinen-Charakter 
-  einen Würfel zu einem Reparatur-Wurf hinzuzufügen.<br><br>Alle Gegenstände die 
-  repariert werden können benötigen das Ausgeben einer bestimmten Anzahl an
-  Reparaturpunkten. Für Missionsziele wird dies auf im Mission-Briefing angegeben,
-  für andere Fälle nutze das Folgende:<ul><li><strong>Ausrüstungs-Token:</strong>
-  1 Reparaturpunkt</li><li><strong>Konsolen:</strong> 3 Reparaturpunkte
-  </li><li><strong>Besiegte Maschinen-Charaktere:</strong> 5 Reparaturpunkte
-  (stelle sie mit 1 Lebenspunkt wieder auf)</li><li><strong>Beschädigte
-  Maschinen-Charaktere:</strong> 1 Reparaturpunkt pro Lebenspunkt
-  </li></ul>Um eine Reparatur-Aktion durchzuführen muss dein Charakter in Kontakt
-  mit der Sache sein, die die Reparatur erhalten soll und dabei nicht in Kontakt
-  mit Feinden. Für Gegenstände muss der Charakter diese halten oder in Kontakt mit
-  dem Charakter stehen der diese hält.<br><br>Wird einen Kampfwürfel. Jeder Treffer
-  wird einen Reparaturpunkt hinzufügen. Falls dies nicht ausreicht um die Ausrüstung
-  vollständig zu reparieren, platziere einen Erinnerungs-Zähler darauf um die
+  <strong>Technikpaket:</strong> Dies erlaubt einem Tech- oder Maschinen-Charakter einen
+  Würfel zu einem Reparatur-Wurf hinzuzufügen.<br><br>Alle Gegenstände die repariert
+  werden können benötigen das Ausgeben einer bestimmten Anzahl an Reparaturpunkten. Für
+  Missionsziele wird dies im Missions-Briefing angegeben, für andere Fälle nutze das
+  Folgende:<ul><li><strong>Ausrüstungs-Token:</strong> 1
+  Reparaturpunkt</li><li><strong>Konsolen:</strong> 3 Reparaturpunkte
+  </li><li><strong>Besiegte Maschinen-Charaktere:</strong> 5 Reparaturpunkte (stelle sie
+  mit 1 Lebenspunkt wieder auf)</li><li><strong>Beschädigte Maschinen-Charaktere:</strong>
+  1 Reparaturpunkt pro Lebenspunkt </li></ul>Um eine Reparatur-Aktion durchzuführen muss
+  dein Charakter in Kontakt mit der Sache sein, die die Reparatur erhalten soll und dabei
+  nicht in Kontakt mit Feinden. Für Gegenstände muss der Charakter diese halten oder in
+  Kontakt mit dem Charakter stehen der diese hält.<br><br>Wirf einen Kampfwürfel. Jeder
+  Treffer wird einen Reparaturpunkt hinzufügen. Falls dies nicht ausreicht um die
+  Ausrüstung vollständig zu reparieren, platziere einen Erinnerungs-Zähler darauf um die
   Reparaturpunkte nachzuhalten.<br><br>Wenn nicht anders angegeben kann ein
   Maschinen-Charakter keine Reparaturen an sich selbst durchführen.
 scatter-core: >-
-  Diese Waffe <strong>schleudert das Ziel weg</strong>, ohne Gelegenheitsangriffe.
-  Kein Würfelwurf wird benötigt. Das Ziel kann durch Wände oder Geländestücke geschleudert
-  werden, darf aber die Bewegung nicht darauf beenden.<br><br>Es kann auch nicht
-  über die Spielfeldgrenze hinaus geschleudert werden, jedoch in den freien Raum bewegt
-  werden falls multi-level Gelände genutzt wird, was dazu führt, dass das Ziel herunterfallen
-  wird.<br><br>Wirf {0} Würfel für jeden Charakter innerhalb eines Feldes und
-  {1} Würfel für jeden Charakter innerhalb 2 Felder, wie angezeigt. Jegliche
-  Treffer werden diese ebenfalls wegschleudern. Bedenke das dies auch auf freundliche
-  Charaktere zutrifft.<br><br>Um einen Gegenstand oder Charakter wegzuschleudern, wirf
-  den <strong>Chance-Würfel</strong>.Der Gegenstand oder Charakter wird die Anzahl
-  an Feldern und Richtung bewegt, wir auf dem Würfelergebnis angezeigt.
+  Diese Waffe <strong>schleudert das Ziel weg</strong>, ohne Gelegenheitsangriffe. Kein
+  Würfelwurf wird benötigt. Das Ziel kann durch Wände oder Geländestücke geschleudert
+  werden, darf aber die Bewegung nicht darauf beenden.<br><br>Es kann auch nicht über die
+  Spielfeldgrenze hinaus geschleudert werden, jedoch in den freien Raum bewegt werden
+  falls multi-level Gelände genutzt wird, was dazu führt, dass das Ziel herunterfallen
+  wird.<br><br>Wirf {0} Würfel für jeden Charakter innerhalb eines Feldes und {1} Würfel
+  für jeden Charakter innerhalb 2 Felder, wie angezeigt. Jegliche Treffer werden diese
+  ebenfalls wegschleudern. Bedenke das dies auch auf freundliche Charaktere
+  zutrifft.<br><br>Um einen Gegenstand oder Charakter wegzuschleudern, wirf den
+  <strong>Chance-Würfel</strong>. Der Gegenstand oder Charakter wird die Anzahl an Feldern
+  und Richtung bewegt, wie auf dem Würfelergebnis angezeigt.
 jam: >-
   Alle Charaktere innerhalb kurzer Reichweite des Ziels, unabhängig von Sichtlinie,
   Panzerung oder Deckung, <strong>dürfen diese Runde keine Fernkampfangriffs-Aktionen
   ausführen.</strong> Kein Würfelwurf benötigt.
 time-pulse: >-
-  Diese Waffe <strong>friert das Ziel ein</strong> und dieses setzt einen Zug aus.
-  Kein Würfelwurf benötigt. Wirf Würfel wie angezeigt für jeden Charakter innerhalb
-  von 1 oder 2 Feldern. Jedern Treffer wird sie ebenfalls einfrieren, unabhängig
-  von Panzerung oder Deckung.
+  Diese Waffe <strong>friert das Ziel ein</strong> und dieses setzt einen Zug aus. Kein
+  Würfelwurf benötigt. Wirf Würfel wie angezeigt für jeden Charakter innerhalb von 1 oder
+  2 Feldern. Jeder Treffer wird sie ebenfalls einfrieren, unabhängig von Panzerung oder
+  Deckung.
 cannot-reload: >-
   Diese Waffe kann während des Spiels <strong>nicht nachgeladen werden</strong> 
   - sie wird nur zwischen den Missionen nachgeladen.
 mothers-venom: >-
-  <strong>Das Gift der Mutter:</strong> Die Mutter hat zwei push-out Teile
-  oben auf dem Gatherers Board, welche verschiedene wertvolle Teile ihres Körpers
-  darstellen. Wenn die Mutter besiegt ist werden diese dort auf dem Spielfeld platziert,
-  wo sie besieht wurde (rote oder gelbe Seite zeigend, je nachdem ob sie die aufgeladene
-  Version (Charged statistics) genutzt hat, als die starb).<br><br>Sie können von
-  Tradern aufgesammelt und in der Handelsphase (Trader Phase) verkauft werden.
-  <br><br>Alternativ können sie, wenn ein Trader beide Teile aufnimmt, zum Gift
-  der Mutter kombiniert werden - eine unglaublich mächtige Waffe. Dies kann nur
-  beim <strong>Giger's Emporium Trading Post</strong> durchgeführt werden und kostet
-  20UA zusätzlich zum ablegen beider Gegenstände.
+  <strong>Das Gift der Mutter:</strong> Die Mutter hat zwei push-out Teile oben auf dem
+  Gatherers Board, welche verschiedene wertvolle Teile ihres Körpers darstellen. Wenn die
+  Mutter besiegt ist werden diese dort auf dem Spielfeld platziert, wo sie besiegt wurde
+  (rote oder gelbe Seite zeigend, je nachdem ob sie die aufgeladene Version (Charged
+  statistics) genutzt hat, als sie starb).<br><br>Sie können von Tradern aufgesammelt und
+  in der Handelsphase (Trader Phase) verkauft werden. <br><br>Alternativ können sie, wenn
+  ein Trader beide Teile aufnimmt, zum Gift der Mutter kombiniert werden - eine
+  unglaublich mächtige Waffe. Dies kann nur beim <strong>Giger's Emporium Trading
+  Post</strong> durchgeführt werden und kostet 20UA zusätzlich zum ablegen beider
+  Gegenstände.
 burst: >-
   Du darfst so viele Kampfwürfel zu deinem Angriff hinzufügen, wie du
   <strong>Munitions-Pins</strong> zusätzlich ausgibst.
 flash: >-
-  Dieser Gegenstand wird wir eine Granate geworfen. Alle Charaktere innerhalb eines
-  Feldes der Explosion werden <strong>niedergestreckt (knocked prone)</strong> und
-  verlieren eine Aktion in ihrem nächsten Zug (markiere Sie mit einem Erinnerungs-Zähler).
-  Charaktere innerhalb zwei Felder werden nicht niedergestreckt aber verlieren trotzdem
-  eine Aktion in ihrem nächsten Zug.
+  Dieser Gegenstand wird wie eine Granate geworfen. Alle Charaktere innerhalb eines Feldes
+  der Explosion werden <strong>niedergestreckt (knocked prone)</strong> und verlieren eine
+  Aktion in ihrem nächsten Zug (markiere Sie mit einem Erinnerungs-Zähler). Charaktere
+  innerhalb zwei Felder werden nicht niedergestreckt aber verlieren trotzdem eine Aktion
+  in ihrem nächsten Zug.
 mission-key: >-
-  Ein Charakter der diesen Gegenstand trägt darf sich <strong>frei durch offene
-  und geschlossene Türen bewegen</strong>. Türen die passiert werden bleiben ge-
-  oder verschlossen, so wie sie vorher waren. Dieser Gegenstand funktioniert nur
-  in Missionen in denen er gefunden wurde.
+  Ein Charakter der diesen Gegenstand trägt darf sich <strong>frei durch geschlossene und
+  verschlossene Türen bewegen</strong>. Türen die passiert werden bleiben ge- oder
+  verschlossen, so wie sie vorher waren. Dieser Gegenstand funktioniert nur in Missionen
+  in denen er gefunden wurde.
 rock: >-
   Dieser Gegenstand wird für Missionsbelohnungen genutzt - du kannst 
   <strong>viel Geld auf kleinem Platz mitnehmen!</strong>
@@ -760,7 +769,7 @@ impervious-1: >-
   Dieser Charakter kann die <strong>Impervious (bis zu Stufe 1)</strong> Fähigkeit
   einsetzen.<ol><li><strong>Reaktion:</strong> Einzusetzen wenn eine Regel oder Fähigkeit
   dich dazu zwingen würde eine Aktion oder den gesamten nächsten Zug zu verlieren.
-  Ignoriere den Efffekt.</li></ol>
+  Ignoriere den Effekt.</li></ol>
 purge-tokens: >-
   <strong>Rogue Purge</strong> haben eine breite Palette an brandneuer Ausrüstung
   exklusiv für sie - die türkisen Token. Bei dieser Ausrüstung handelt es sich um
@@ -800,50 +809,102 @@ violet: Violett
 green: Grün
 lime: Hellgrün
 brown: Braun
-white: Weiss
+white: Weiß
 teal: Türkis
 grapple: >-
-  Der <strong>Greifhaken-Pistole</strong> kann durch ablegen eines <strong>Nano-Greifhaken-Token</strong>
-  abgefeuert werden. Wähle einen Zielpunkt innerhalb Sichtlinie und der Reichweite die auf der Waffe
-  angegeben ist. Platziere deinen Trader an dieser Position, ignoriere dabei Gelegenheitsangriffe sowie
+  Die <strong>Greifhaken-Pistole</strong> kann durch ablegen eines
+  <strong>Nano-Greifhaken-Token</strong> abgefeuert werden. Wähle einen Zielpunkt
+  innerhalb Sichtlinie und der Reichweite die auf der Waffe angegeben ist. Platziere
+  deinen Trader an dieser Position, ignoriere dabei Gelegenheitsangriffe sowie
   Höhenunterschiede und dazwischenliegendes Gelände.
 stim-vest: >-
-  <strong>Stim-Weste:</strong> Wenn dieser Gegenstände gedreht wird, stellt er alle Vorteile bereit,
-  die auf der Rückseite gezeigt werden. Der Charakter wird jedoch in jeder kommenden Spielrunden-Abschluss-Phase
-  (Assessment Phase) automatisch einen Lebenpunkt verlieren bis er besiegt ist. Während die Panzerung wirkt
-  kann der Charakter keine Stims jeglicher Art oder andere Gegenstände die Lebenspunkte auffüllen benutzen.
+  <strong>Stim-Weste:</strong> Wenn dieser Gegenstand gedreht wird, stellt er alle
+  Vorteile bereit, die auf der Rückseite gezeigt werden. Der Charakter wird jedoch in
+  jeder kommenden Spielrunden-Abschluss-Phase (Assessment Phase) automatisch einen
+  Lebenspunkt verlieren bis er besiegt ist. Während die Panzerung wirkt kann der Charakter
+  keine Stims jeglicher Art oder andere Gegenstände die Lebenspunkte auffüllen benutzen.
   Wenn der Charakter später wiederbelebt wird treten die Effekte nicht mehr in Kraft.
 cuffs: >-
-  Gegenstände mit diesem Symbol können benutzt werden um einen anderen Charakter zu <strong>fesseln</strong>.
-  Dies kann Ziel einer Mission sein oder du wünscht einen feindlichen Trader festzunehmen, um ihn für
-  Lösegeld dem eigentlichen Captain wieder zu geben!<br><br>Du kannst versuchen durch eine
-  <strong>Überzeugen-Aktion</strong> einen Feind in Basenkontakt zu fesseln. Feindliche Trader nutzen
-  ihre eigene Fähigkeiten-Statistik als Überzeugen-Werk um den Versuch zu kontern. NPCs ohne Überzeugen-
-  Wert können nicht gefesselt werden.<br><br>Bei Erfolg wird dieses Token auf dem Ziel-Board platiert.
-  Solange es sich dort befindet und ein Trader aus der Crew des Entführers mit dem Gefangenen in Kontakt ist,
-  kann er keine Aktionen ausführen oder Fähigkeiten einsetzen. Sie werden mit ihrem Entführer bewegt.
-  Wenn sie aktiviert werden, können sie nur versuchen zu fliehen. Wirf Würfel gleich der Anzahl des
-  Fähigkeiten-Statistik-Wertes oder Nahkampf-Wertes, je nachdem was höher ist. Füge jegliche MASSIVE-Werte
-  dem Würfelergebnis hinzu. Falls der Wurf den Wert auf dem Fessel-Symbol übersteigt, lege das Token ab.
-  Der Charakter darf in der folgenden Runde normal agieren.<br><br>Falls Entführer und Gefangener sich nicht
-  in Basenkontakt befinden, darf der Gefangene zusätzlich zum Befreiungsversuch eine Bewegungs-Aktion ausführen.
-  <br><br>Gefangene NPCs die zum Schiff in Fesseln mitgenommen werden schließen sich nicht der Crew des
-  Entführers an.
+  Gegenstände mit diesem Symbol können benutzt werden um einen anderen Charakter zu
+  <strong>fesseln</strong>. Dies kann Ziel einer Mission sein oder du wünscht einen
+  feindlichen Trader festzunehmen, um ihn für Lösegeld dem eigentlichen Captain wieder zu
+  geben!<br><br>Du kannst versuchen durch eine <strong>Überzeugen-Aktion</strong> einen
+  Feind in Basenkontakt zu fesseln. Feindliche Trader nutzen ihre eigene
+  Fähigkeiten-Statistik als Überzeugen-Wert um den Versuch zu kontern. NPCs ohne
+  Überzeugen-Wert können nicht gefesselt werden.<br><br>Bei Erfolg wird dieses Token auf
+  dem Ziel-Board platziert. Solange es sich dort befindet und ein Trader aus der Crew des
+  Entführers mit dem Gefangenen in Kontakt ist, kann er keine Aktionen ausführen oder
+  Fähigkeiten einsetzen. Sie werden mit ihrem Entführer bewegt. Wenn sie aktiviert werden,
+  können sie nur versuchen zu fliehen. Wirf Würfel gleich der Anzahl des
+  Fähigkeiten-Statistik-Wertes oder Nahkampf-Wertes, je nachdem was höher ist. Füge
+  jegliche MASSIVE-Werte dem Würfelergebnis hinzu. Falls der Wurf den Wert auf dem
+  Fessel-Symbol übersteigt, lege das Token ab. Der Charakter darf in der folgenden Runde
+  normal agieren.<br><br>Falls Entführer und Gefangener sich nicht in Basenkontakt
+  befinden, darf der Gefangene zusätzlich zum Befreiungsversuch eine Bewegungs-Aktion
+  ausführen. <br><br>Gefangene NPCs die zum Schiff in Fesseln mitgenommen werden schließen
+  sich nicht der Crew des Entführers an.
 flame-fuel: >-
-  Diese Waffe kann auf kurze Reichweite abgefeuert werden. Ihre Angriffe werden wie eine Explosivwaffe
-  abgehandelt, jedoch kannst du den Ziel wählen ohne zu würfeln. Die Angriffe folgen den Regeln für
-  <strong>Feuer</strong>.<br><br>Das Abfeuern der Waffe benötigt Brennstoff-Token. Eines dieser Token
-  muss immer gedreht werden wenn die Waffe abgefeuert wird. Sie benutzt keine Munitions-Pins, aber es
-  muss trotzdem ein Pin der Bedrohungsanzeige (hostility tracker) hinzugefügt werden, falls es sich um
-  den ersten abgegebene Schuss der Runde handelt.
+  Diese Waffe kann auf kurze Reichweite abgefeuert werden. Ihre Angriffe werden wie eine
+  Explosivwaffe abgehandelt, jedoch kannst du das Ziel wählen ohne zu würfeln. Die
+  Angriffe folgen den Regeln für <strong>Feuer</strong>.<br><br>Das Abfeuern der Waffe
+  benötigt Brennstoff-Token. Eines dieser Token muss immer gedreht werden wenn die Waffe
+  abgefeuert wird. Sie benutzt keine Munitions-Pins, aber es muss trotzdem ein Pin der
+  Bedrohungsanzeige (hostility tracker) hinzugefügt werden, falls es sich um den ersten
+  abgegebenen Schuss der Runde handelt.
 armour-re-roll: >-
   Der Charakter darf einen Gegner dazu zwingen einen Würfel eines Angriffs gegen ihn zu wiederholen, außer
   der Angriff ignoriert Panzerung.
 stun: >-
-  Wenn diese Waffe Schaden verursachen würde, füge stattdessen genauso viele Betäubungs-Token hinzu.
-  Purge, Rogue Purge, First Born, Maschinen und Charaktere mit Schildpanzerung können keine Betäubungs-Token
-  erhalten und diese <strong>Waffe hat keinen Effekt</strong>.<br><br>Ein Charakter mit mehr Betäubungs-Token
-  als Aktionen wird niedergestreckt (knocked prone).<br><br>Charaktrere dürfen eine Aktion oder einen
-  Fähigkeiten-Pin ausgeben um einen Betäubungs-Token abzulegen. Charaktere können keine anderen Aktionen oder
-  Fähigkeiten einsetzen bis die Token entfernt sind.<br><br>Massive Charaktere entfernen einen Betäubungs-Token
-  beim Start ihrer Aktivierung in Höhe ihres Massiv-Wertes.
+  Wenn diese Waffe Schaden verursachen würde, füge stattdessen genauso viele
+  Betäubungs-Token hinzu. Purge, Rogue Purge, First Born, Maschinen und Charaktere mit
+  Schildpanzerung können keine Betäubungs-Token erhalten und diese <strong>Waffe hat
+  keinen Effekt</strong>.<br><br>Ein Charakter mit mehr Betäubungs-Token als Aktionen wird
+  niedergestreckt (knocked prone).<br><br>Charaktere dürfen eine Aktion oder einen
+  Fähigkeiten-Pin ausgeben um einen Betäubungs-Token abzulegen. Charaktere können keine
+  anderen Aktionen oder Fähigkeiten einsetzen bis die Token entfernt sind.<br><br>Massive
+  Charaktere entfernen beim Start ihrer Aktivierung so viele Betäubungs-Token, wie ihr
+  Massiv-Wert angibt.
+trading-posts: Handelsposten
+welcome-trader: >-
+  Willkommen Trader!<br><br>In der Galaxie gibt es eine riesige Vielfalt an Handelsposten,
+  und nicht jeder Laden verkauft jeden Gegenstand, den du suchst. Nach jedem Spiel musst
+  du einen (und nur einen) Handelsposten auswählen, den du besuchen
+  möchtest.<br><br>Welchen Laden möchtest du heute besuchen?
+bs-mart: BS-Mart General Store
+bs-mart-info: >-
+  Egal welchen Handelsposten du wählst, du kannst den General Store <strong>immer
+  zusätzlich</strong> besuchen. Der General Store führt Gegenstände aller Art mit Kosten
+  von bis zu 4UA.
+ucp: Up Close & Personnel
+ucp-info: >-
+  Up Close & Personnel führt <strong>Nahkampfwaffen (Close Assault)</strong> mit Kosten
+  von <strong>5-9 UA</strong>. Jede Nahkampfwaffe mit einem Kaufpreis von 5-9UA, die du
+  bei einem Besuch von Up Close & Personnel verkaufst, bringt dir einen Bonus von 1UA pro
+  Gegenstand.
+claw-store: Claw Store
+claw-store-info: >-
+  Claw Store führt <strong>Fernkampfwaffen (Ranged Assault)</strong> mit Kosten von
+  <strong>5-9 UA</strong>. Jede Fernkampfwaffe mit einem Kaufpreis von 5-9UA, die du bei
+  einem Besuch des Claw Store verkaufst, bringt dir einen Bonus von 1UA pro Gegenstand.
+armourote: Armourote
+armourote-info: >-
+  Armourote führt <strong>Panzerungen</strong> mit Kosten von <strong>5-9 UA</strong>.
+  Jede Panzerung mit einem Kaufpreis von 5-9UA, die du bei einem Besuch von Armourote
+  verkaufst, bringt dir einen Bonus von 1UA pro Gegenstand.
+tech-noir: Tech Noir
+tech-noir-info: >-
+  Tech Noir führt <strong>Spezialgegenstände</strong> mit Kosten von <strong>5-9
+  UA</strong>. Jeder Spezialgegenstand mit einem Kaufpreis von 5-9UA, den du bei einem
+  Besuch von Tech Noir verkaufst, bringt dir einen Bonus von 1UA pro Gegenstand.
+giger: Giger's Emporium
+giger-info: >-
+  Giger's Emporium führt <strong>Gegenstände aller Art</strong> mit Kosten von <strong>10
+  UA oder mehr</strong>. Jeder seltene Gegenstand oder Gegenstand mit einem Kaufpreis ab
+  10UA, den du bei einem Besuch von Giger's Emporium verkaufst, bringt dir einen Bonus von
+  1UA pro Gegenstand.
+workshop: Die Werkstatt
+workshop-info: >-
+  Die Werkstatt ist <strong>nur für Rogue Purge</strong> Crews zugänglich und ermöglicht
+  es ihnen, Gegenstände herzustellen. Die benötigten <em>Zutaten</em> sind auf der anderen
+  Seite aufgeführt. Alle Purge-Gegenstände können verkauft werden, als wären sie Rohes
+  Blau.

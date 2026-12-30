@@ -32,7 +32,7 @@ const onSave = () => {
     i18n.locale.value = language.lang
 }
 
-const langs = ['en', 'nl', 'fr', 'de']
+const langs = ['en', 'nl', 'fr', 'de', 'it', 'es']
 const version = APP_VERSION
 </script>
 

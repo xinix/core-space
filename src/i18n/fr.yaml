@@ -3,7 +3,7 @@ preferences: Préférences
 filter: Filtres
 apply: Appliquer les filtres
 theme: Thème
-about: A propos
+about: À propos
 light_mode: Mode jour
 dark_mode: Mode nuit
 owned_products: Ma collection Core Space
@@ -15,7 +15,7 @@ zed: Extension Shootout at Zed's
 galactic-corps: Extension Galactic Corps
 purge-outbreak: Extension Purge Outbreak
 black-star: Extension Black Star Rising
-wanted: "Wanted: Dead or Alive Expansion"
+wanted: "Extension Wanted: Dead or Alive"
 first-born: "Core Space: First Born"
 fury: Extension Fury of the Insane God
 line-of-fire: Extension In the Line of Fire
@@ -43,18 +43,20 @@ en: Anglais
 nl: Néerlandais
 fr: Français
 de: Allemand
+it: Italien
+es: Espagnol
 translated-by: Traduit par
 about-me: >-
-  Salut! Je m'appelle Nico et j'adore Core Space. Depuis que je l'ai vu pour 
-  la première fois sur <a href=\"https://www.orderofgamers.com/games/core-space/\" target=\"_blank\">the
-  Esoteric Order of Gamers</a> j'étais accroc. J'ai acheté le jeu de base et chaque 
-  extension disponible. En 2020, j'ai soutenu le kickstarter First Born pour lequel 
-  j'ai pris la totale. 😋<br><br>En 2022, je me suis porté volontaire pour 
-  faire la démonstration de First Born au Spiel Essen en Allemagne. J'ai fait la 
-  démo du jeu pendant deux jours en travaillant avec Colin, Steward et Simon. 
-  Après Essen, il m'est venu l'idée de créer une application pour Core Space où les 
-  joueurs pourraient chercher et obtenir des explications claires et détaillées de 
-  tous les symboles du jeu.
+  Salut! Je m'appelle Nico et j'adore Core Space. Depuis que je l'ai vu pour la première
+  fois sur <a href="https://www.orderofgamers.com/games/core-space/" target="_blank">the
+  Esoteric Order of Gamers</a>, je suis accro. J'ai acheté le jeu de base et chaque
+  extension disponible. En 2020, j'ai soutenu le kickstarter First Born pour lequel j'ai
+  pris la totale. 😋<br><br>En 2022, je me suis porté volontaire pour faire la
+  démonstration de First Born au Spiel Essen en Allemagne et j'ai eu la chance d'être
+  sélectionné. J'ai fait la démo du jeu pendant deux jours en travaillant avec Colin,
+  Steward et Simon. Après Essen, il m'est venu l'idée de créer une application pour Core
+  Space où les joueurs pourraient chercher et obtenir des explications claires et
+  détaillées de tous les symboles du jeu.
 s: Courte
 m: Moyenne
 l: Longue
@@ -81,10 +83,9 @@ temp-armour: >-
   Placez le pion sur l'Insert d'armure du Marchand. Retirez-le durant la Phase
   d'Évaluation lorsque le nombre de rounds spécifié par le pion s'est écoulé.
 armour: >-
-  <strong>Le Blindage d'une armure</strong> a un effet permanent lorsqu'il est
-  enfilé. Il <strong>réduit le nombre de Touches</strong> d'une attaque contre 
-  le porteur <strong>de {0}</strong>. Cela se produit chaque fois que le personnage 
-  est attaqué."
+  <strong>Le Blindage d'une armure</strong> a un effet permanent lorsqu'il est enfilé. Il
+  <strong>réduit le nombre de Touches</strong> d'une attaque contre le porteur <strong>de
+  {0}</strong>. Cela se produit chaque fois que le personnage est attaqué.
 rare: >-
   Cet objet est <strong>rare</strong> et ne peut pas être acheté. Il peut 
   uniquement être trouvé en utilisant l'action Fouiller durant une mission.
@@ -96,7 +97,7 @@ flip: >-
   pas être "utilisés". Dans ce cas, retourner le pion se fait en principe en tant
   qu'action Sans Effort, ce qui enclenche l'effet alternatif au dos du pion.
 discard: >-
-  <strong>Défaussez</strong> cet objet lorsqu'il utilisé et remettez-le dans
+  <strong>Défaussez</strong> cet objet lorsqu'il est utilisé et remettez-le dans
   la réserve.
 mine: >-
   Ce symbole désigne un objet permettant de faire une action <strong>Miner</strong>.
@@ -108,35 +109,32 @@ trophy: >-
   Ce symbole désigne un <strong>Trophée</strong> qui sert de cible aux Chasseurs.
   S'il est récupéré, il peut être vendu pour la valeur indiquée.
 scatter: >-
-  Cet objet <strong>téléporte aléatoirement sa cible</strong>. Le nombre de
-  téléportations est indiqué à côté dy symbole ou est de 2 par défaut. Si des dés 
-  sont indiqués avec le symbole, jetez-les pour chaque personnage situé 
-  respectivement à 1 et 2 cases. Toute Touche obtenue les téléporte aussi une fois. 
-  Chaque cible peut être téléportée à travers des murs et des décors, mais ne peut 
-  pas terminer son déplacement dessus/à l'intérieur. <br>Une cible ne peut pas être 
-  téléportée hors du plateau, mais peut être téléportée en l'air si vous utilisez 
-  des décors sur plusieurs étages, auquel cas elle tombera depuis sa hauteur 
-  actuelle. Chaque téléportation fonctionne comme une dispersion n'offrant 
-  <strong>pas d'attaque d'opportunité</strong>. Lancez un Dé de Combat : sur une
-  double Touche vous choisissez la direction de la téléportation, sinon elle est
-  désignée au hasard par un jet du <strong>Dé de Savoir</strong>. Cette 
-  caractéristique peut être employée sur un allié ou par l'utilisateur lui-même.
+  Cet objet <strong>téléporte aléatoirement sa cible</strong>. Le nombre de téléportations
+  est indiqué à côté du symbole ou est de 2 par défaut. Si des dés sont indiqués avec le
+  symbole, jetez-les pour chaque personnage situé respectivement à 1 et 2 cases. Toute
+  Touche obtenue les téléporte aussi une fois. Chaque cible peut être téléportée à travers
+  des murs et des décors, mais ne peut pas terminer son déplacement dessus/à l'intérieur.
+  <br>Une cible ne peut pas être téléportée hors du plateau, mais peut être téléportée en
+  l'air si vous utilisez des décors sur plusieurs étages, auquel cas elle tombera depuis
+  sa hauteur actuelle. Chaque téléportation fonctionne comme une dispersion n'offrant
+  <strong>pas d'attaque d'opportunité</strong>. Lancez un Dé de Combat : sur une double
+  Touche vous choisissez la direction de la téléportation, sinon elle est désignée au
+  hasard par un jet du <strong>Dé de Savoir</strong>. Cette caractéristique peut être
+  employée sur un allié ou par l'utilisateur lui-même.
 rotating: >-
-  Certains pions ont <strong>un nombre limité d'utilisations ou des effets ayant
-  une durée déterminée</strong>. Ces effets sont indiqués sur les différents 
-  côtés du pion. Quand ils sont placés dans l'Inventaire, ils doivent toujours 
-  l'être de façon à ce que le texte au dos soit dans le sens vertical. 
-  <br><br>Seul l'effet présenté dans le bon sens est employé. Quand l'objet est 
-  employé, <strong>pivotez son pion de 90° dans le sens anti-horaire</strong>. 
-  Si un symbole RETOURNER ou DÉFAUSSER est visible après la rotation du pion, 
-  appliquez immédiatement son effet. <br><br>Si un objet nest pas 
-  <strong>'utilisé'</strong> mais produit un effet constant (comme le Blindage), 
-  il est pivoté duraant la <strong>Phase d'Évaluation</strong>.
+  Certains pions ont <strong>un nombre limité d'utilisations ou des effets ayant une durée
+  déterminée</strong>. Ces effets sont indiqués sur les différents côtés du pion. Quand
+  ils sont placés dans l'Inventaire, ils doivent toujours l'être de façon à ce que le
+  texte au dos soit dans le sens vertical. <br><br>Seul l'effet présenté dans le bon sens
+  est employé. Quand l'objet est employé, <strong>pivotez son pion de 90° dans le sens
+  horaire</strong>. Si un symbole RETOURNER ou DÉFAUSSER est visible après la rotation du
+  pion, appliquez immédiatement son effet. <br><br>Si un objet n'est pas
+  <strong>'utilisé'</strong> mais produit un effet constant (comme le Blindage), il est
+  pivoté durant la <strong>Phase d'Évaluation</strong>.
 phase: >-
-  Quand cet objet est employé, l'utilisateur peut effecteur une <strong>action 
-  Avancer de {0} case(s)/pouce(es)</strong> permettant de franchir les murs et autres 
-  décors. Il n'est pas possible d'achever le déplacement dessus/à l'intérieur 
-  d'un mur ou d'un décor.
+  Quand cet objet est employé, l'utilisateur peut effectuer une <strong>action Avancer de
+  {0} case(s)/pouce(es)</strong> permettant de franchir les murs et autres décors. Il
+  n'est pas possible d'achever le déplacement dessus/à l'intérieur d'un mur ou d'un décor.
 re-roll: >-
   Le personnage peut <strong>relancer un seul dé</strong> de chaque attaque employant
   cette arme. Si ce symbole ne se trouve pas sur une arme (ex : le Viseur Laser), 
@@ -174,7 +172,7 @@ grenade: >-
   utilisé(s) sur la cible<br><br><strong>{1} Dé(s) de Combat</strong> utilisé(s)
   sur n'importe quel personnage dans les huit cases adjacentes à la 
   cible<br><br><strong>{2} Dé(s) de Combat</strong> utilisé(s) sur n'importe 
-  quel personnage sur les 16 cases situés à deux cases de la cible.
+  quel personnage sur les 16 cases situées à deux cases de la cible.
 explode: >-
   <strong>Les armes à explosion</strong> affectent une cible et tous ceux qui se 
   trouvent dans les cases environnantes.<br><br>Elles n'ont pas besoin de cibler 
@@ -250,20 +248,20 @@ close: >-
   être engagé avec votre personnage.<br><br><strong>Lancez {0} Dé(s) de Combat</strong>
   pour une attaque standard.<br><br>Les attaques standards ignorent les dysfonctionnements.
 heavy: >-
-  <strong>Attaque Appuyée :</strong> Pour effectuer une attaque appuyée, l'ennemi doit 
+  <strong>Attaque Appuyée :</strong> Pour effectuer une attaque appuyée, l'ennemi doit
   être engagé avec votre personnage.<br><br><strong>Lancez {0} Dé(s) de Combat</strong>.
-  <br><br>Si 2 dysfonctionnements ou plus sont obtenus, cette arme est cassée : retounez 
-  le pion face cachée. Si vous combattez sans arme, ou si votre arme comporte un symbole 
+  <br><br>Si 2 dysfonctionnements ou plus sont obtenus, cette arme est cassée : retournez
+  le pion face cachée. Si vous combattez sans arme, ou si votre arme comporte un symbole
   Fiable, les dysfonctionnements n'ont pas d'effet.
 dyson: >-
   Ces objets extraient et <strong>stockent l'énergie utilisée par les Premiers Nés</strong>.
   La première Touche de chaque attaque à distance d'un Premier Né effectuée contre le
   porteur d'un de ces objets est annulée et un pion Énergie est placé sur chacun des
   objets du porteur présentant ce symbole.<br><br>Cet objet<strong> peut contenir jusqu'à {0}
-  pion(s) d'Énergie(s)</strong>.
+  pion(s) d'Énergie</strong>.
   Si ce seuil est dépassé, l'objet entre en surcharge : il est détruit et son porteur
   subit une attaque avec {0} Dé(s) de Combat.<br><br>Un tel objet n'a pas d'effet si son
-  porteur utilise ou béneficie d'une armure de type Bouclier.<br><br><strong>Quand cet
+  porteur utilise ou bénéficie d'une armure de type Bouclier.<br><br><strong>Quand cet
   objet est vendu, sa valeur en UA augmente</strong> en fonction du nombre de pions
   Énergie qu'il contient.
 dyson-throw: >-
@@ -286,14 +284,14 @@ larva: >-
   autant de Touches ignorant le Blindage que l'indique le pion. Les Machines ne sont pas 
   affectées. Le pion est ensuite défaussé.
 repair: >-
-  <strong>Fibre réparatrice :</strong> Cet objet peut être utilisé lors d'une <strong>action
-  Réparer</strong> pour gagner automatiquement le nombre de points de Réparation indiqué. Ce
-  gain remplace le jet de Réparation. Les points non dépensés sont perdus.<br><br>Ils peuvent
-  aussi servir lors de la <strong>Phase de Maintenance</strong>. En dépensant <strong>2 UA 
-  et ce pion</strong>, vous pouvez effectuer autant de réparations sur votre vaisseau 
-  qu'indiqué sur le pion. Ces réparations peuvent être réparties entre un seul ou plusieurs 
-  systèmes. Si vous effectuez moins de réparations que ne vous en accorde le pion, l'excédant
-  est perdu.
+  <strong>Fibre réparatrice :</strong> Cet objet peut être utilisé lors d'une
+  <strong>action Réparer</strong> pour gagner automatiquement le nombre de points de
+  Réparation indiqué. Ce gain remplace le jet de Réparation. Les points non dépensés sont
+  perdus.<br><br>Ils peuvent aussi servir lors de la <strong>Phase de
+  Maintenance</strong>. En dépensant <strong>2 UA et ce pion</strong>, vous pouvez
+  effectuer autant de réparations sur votre vaisseau qu'indiqué sur le pion. Ces
+  réparations peuvent être réparties entre un seul ou plusieurs systèmes. Si vous
+  effectuez moins de réparations que ne vous en accorde le pion, l'excédent est perdu.
 necro-flask: >-
   <strong>Nécro-flasque :</strong> Cette flasque contient un fluide revigorant mais aux
   propriétés dégénératives rapides. L'objet <strong>peut être lancé sur un Marchand (même 
@@ -304,8 +302,8 @@ necro-flask: >-
   <br><br>Placez ce pion sur le Support du personnage. Il perdra <strong>automatiquement 
   une épingle de Santé durant la Phase d'Évaluation</strong> jusqu'à ce qu'il soit Vaincu.
 event: >-
-  Quand un tel objet est utilisé, il vous autorise à regarder la (ou les 2) prochaine(s) 
-  carte(s) du Deck d'Évènement avant de les remttre en place dans le même ordre.
+  Quand un tel objet est utilisé, il vous autorise à regarder la (ou les 2) prochaine(s)
+  carte(s) du Deck d'Évènement avant de les remettre en place dans le même ordre.
 deflect: >-
   Cet objet <strong>dévie les énergies des Premiers Nés</strong>. Les attaques à distance
   des Premiers Nés effectuées contre l'utilisateur de cet objet sont renvoyées à l'attaquant.
@@ -321,7 +319,7 @@ fade-to-black-3:
   Déplacez-vous vers ce Couvert.</li><li><strong>Réaction :</strong> Utilisée après avoir
   été ciblé par une attaque à distance si vous vous trouvez à 4 cases ou moins d'un Couvert.
   Déplacez-vous vers ce Couvert et ignorez toutes les Touches obtenues par cette attaque.
-  </li><li><strong>Réaction :</strong>Utilisée n'importe quand. Dans l'ordre de votre choix,
+  </li><li><strong>Réaction :</strong> Utilisée n'importe quand. Dans l'ordre de votre choix,
   effectuez une action Avancer vers un Couvert en ignorant toutes les attaques d'opportunité
   et effectuez une action de Combat à Distance. Vous ne pouvez pas être ciblé pour le reste
   du round.</li></ol>
@@ -348,9 +346,9 @@ manipulate-3: >-
   4 dés.</li></ol>
 artifact: >-
   Les objets avec ce symbole sont <strong>les diverses parties d'un plus grand
-  objet</strong> et valent plus chers quand ils sont vendus ensemble. Le prix par objet
+  objet</strong> et valent plus cher quand ils sont vendus ensemble. Le prix par objet
   est indiqué au verso du pion, en fonction du nombre d'objets du même type avec 
-  lesquels il est vendu.<br><br>Les Fragments d'artefact trouvé pendant une campagne
+  lesquels il est vendu.<br><br>Les Fragments d'artefact trouvés pendant une campagne
   ne peuvent pas être vendus. Gardez-les en votre possession. Vous ne savez pas pourquoi,
   mais vous avez le sentiment qu'ils sont plus importants que leur simple apparence de
   rocher le laisse penser.
@@ -360,8 +358,8 @@ infra-lens: >-
   décors</strong> et jusqu'à la Portée indiquée par le symbole.
 scramble: >-
   <strong>Ruée :</strong> Ce symbole permet à un personnage d'ignorer certains décors
-  lors de ces déplacements. Il est optionnel et sert surtout lors des parties à plusieurs
-  étages.<br><br>le nombre du haut ({0}) est la hauteur ou largeur maximale (en pouces)
+  lors de ses déplacements. Il est optionnel et sert surtout lors des parties à plusieurs
+  étages.<br><br>Le nombre du haut ({0}) est la hauteur ou largeur maximale (en pouces)
   de décor et/ou objets qu'un personnage peut traverser lors d'une action Avancer sans
   avoir à les contourner. Le personnage franchit ces obstacles sans malus, mais ne peut
   pas achever son déplacement dans l'espace qu'ils occupent.<br><br>Le chiffre du bas
@@ -409,7 +407,7 @@ sell-with-crystal: >-
 effortless-reload: >-
   Cette arme peut être <strong>Rechargée avec une action Sans Effort</strong>.
 search: >-
-  <strong>Les Lunettes de Détection</strong> transforme l'action Fouiller en action 
+  <strong>Les Lunettes de Détection</strong> transforment l'action Fouiller en action 
   Sans Effort.
 stim-heal: >-
   <strong>Médi-Stim :</strong> Restaure {0} épingle(s) de Santé sans dépasser la 
@@ -433,9 +431,9 @@ dyson-rod: >-
   mission. Vérifiez vos objectifs de mission pour trouver ce que vous pouvez faire avec.
   Sinon ils peuvent être vendus après la mission.
 pairs: >-
-  Ces objets fonctionnent par paire, deux Marchands différents transportant chacun un 
-  des élements. Quand un Marchand utilise un des objets, retournez les deux pions d'objet 
-  face cachée et échangez les positions sur le plateau des deux porteurs.
+  Ces objets fonctionnent par paire, deux Marchands différents transportant chacun un des
+  éléments. Quand un Marchand utilise un des objets, retournez les deux pions d'objet face
+  cachée et échangez les positions sur le plateau des deux porteurs.
 key: >-
   Quand vous utilisez les décors de Core Space : First Born, le personnage transportant
   cet objet <strong>peut franchir librement les portes fermées et/ou verrouillées</strong> 
@@ -506,8 +504,8 @@ ammo-returns: >-
   votre Profil. Dans les situations où cela est nécessaire, une épingle doit toujours être 
   ajoutée au Compteur d'Hostilité (que des Dégâts soient ou non infligés).
 caaligorn: >-
-  <strong>Fusil de Caaligorn :</strong> Cet objet ne peut être obtenu qu'en
-  désarmant Caaligorn."
+  <strong>Fusil de Caaligorn :</strong> Cet objet ne peut être obtenu qu'en désarmant
+  Caaligorn.
 fire: >-
   Après la résolution d'une attaque effectuée avec cette arme, placez autant de 
   <strong>pions feu</strong> que le nombre de Touches obtenues (sans tenir compte des
@@ -544,7 +542,7 @@ data: >-
   Sauf indication contraire, chaque pion Données peut être vendu pour 2 UA.
 gear: Ce Marchand peut <strong>Désenrayer une arme</strong> en tant qu'action Sans Effort.
 fuel: >-
-  Cet objet a un <strong>nombre limité d'utilisation</strong>, dans ce cas {0} utilisation(s). 
+  Cet objet a un <strong>nombre limité d'utilisations</strong>, dans ce cas {0} utilisation(s). 
   Comptabilisez-les en utilisant des épingles noires sur la piste de Munitions sous ce 
   symbole. Une épingle doit être retirée à chaque fois que l'objet est utilisé. Lorsqu'il 
   n'y a plus d'épingle, l'objet ne peut plus être utilisé pour le reste de la mission.
@@ -561,25 +559,27 @@ special-armour: >-
   verts indiquent la valeur de Blindage de ses alliés respectivement situés à une ou deux 
   cases. S'ils bénéficient déjà d'un meilleur Blindage, la valeur partagée est ignorée.
 triple-charge: >-
-  This weapon passes through enemies, and is resolved against all targets
-  (friend or foe) in chosen straight line from the shooter using the value for the
-  appropriate range. Terrain will block the attack as normal.
+  Cette arme traverse les ennemis. Son attaque est résolue contre toutes les cibles
+  (alliées ou ennemies) situées sur une ligne droite choisie partant du tireur, en
+  utilisant la valeur de la Portée correspondante. Les décors bloquent l'attaque
+  normalement.
 symbiote: >-
-  Characters with this icon are <strong>symbiotically linked</strong>. When
-  a character with this icon swaps out a damage insert or is defeated, the same effect
-  applies to all other characters in play with this icon.
+  Les personnages avec ce symbole sont <strong>liés par symbiose</strong>. Quand un
+  personnage avec ce symbole change d'insert de dégâts ou est Vaincu, le même effet
+  s'applique à tous les autres personnages en jeu avec ce symbole.
 fear: >-
-  If this weapon hits, the target suffers a <strong>Fear Counter.</strong><br><br>When
-  a character marked with a Fear Counter activates, they will not perform their actions
-  as normal. Instead, <strong>all of their actions</strong> must be spent Moving as
-  far away as possible from any enemies, provoking attacks of opportunity if engaged.<br><br>Traders
-  may spend a Skill peg when they activate to remove a Fear Counter and take their
-  turn as normal.<br><br>Captains are battle-hardened and can calm their comrades.
-  A Caption may spend an action to remove a Fear Counter from themselves or another
-  member within Short Range and LoS.
+  Si cette arme touche, la cible subit un <strong>pion Peur</strong>.<br><br>Quand un
+  personnage marqué d'un pion Peur est activé, il n'effectue pas ses actions normalement.
+  À la place, <strong>toutes ses actions</strong> doivent être dépensées pour Avancer le
+  plus loin possible de tout ennemi, ce qui provoque des attaques d'opportunité s'il est
+  engagé.<br><br>Les Marchands peuvent dépenser une épingle de Compétences lors de leur
+  activation pour retirer un pion Peur et jouer leur tour normalement.<br><br>Les
+  Capitaines sont endurcis au combat et peuvent calmer leurs camarades. Un Capitaine peut
+  dépenser une action pour retirer un pion Peur de lui-même ou d'un autre membre à Portée
+  Courte et en LdV.
 ignore-knowledge: >-
-  Characters holding an item with this icon <strong>ignore the effects
-  of the Knowledge Die</strong> applied by the First Born attacks.
+  Les personnages tenant un objet avec ce symbole <strong>ignorent les effets du Dé de
+  Savoir</strong> appliqués par les attaques des Premiers Nés.
 effortless-armour: >-
   Cette armure peut être enfilée/retirée en tant qu'action Sans Effort. Si elle est
   retirée dans le cadre d'une attaque (ex : le Recoil Custom Headgear est lancé sur un
@@ -600,27 +600,29 @@ supply-drop: >-
   un Largage est demandé, prenez au hasard 2 pions standards et 4 nano-pions. Le joueur 
   demandant le Largage de ravitaillement choisit un point de largage sur le plateau. 
   Effectuez une dispersion depuis ce point pour déterminer où le largage a effectivement 
-  lieu. Tout personnages dans la case désignée est repoussé vers la case libre la plus 
+  lieu. Tout personnage dans la case désignée est repoussé vers la case libre la plus 
   proche et mis Au Sol.
 blue-armour: >-
-  Ajoutez <strong>{0} épingle(s) bleue(s)</strong> au Support de Combat au début de chaque 
-  mission. <br><br>Si vous avez des épingles de bouclier bleues, le premier point de dégât 
-  de n'importe quelle attaque effectuée contre vous retire une épingle de Bouclier bleue à 
-  la place d'une épingle de Santé. Les dégâts restants sont subis comme d'habitude.
+  Ajoutez <strong>{0} épingle(s) bleue(s)</strong> au Support de Combat au début de chaque
+  mission. Elles représentent des boucliers énergétiques qui atténuent la puissance des
+  attaques ennemies. <br><br>Si vous avez des épingles de bouclier bleues, le premier
+  point de dégât de n'importe quelle attaque effectuée contre vous retire une épingle de
+  Bouclier bleue à la place d'une épingle de Santé. Les dégâts restants sont subis comme
+  d'habitude.
 blue-armour-regen: >-
   Ajoutez <strong>{0} épingle(s) de Bouclier bleues</strong> au Support de Combat au début 
   de chaque mission.<br><br>Dans n'importe quel tour où vous dépensez des épingles de 
   Bouclier, placez le pion correspondant face barrée visible. Le bouclier ne peut pas être 
   restauré tant qu'il est en place. Dans n'importe quel tour où le bouclier n'est pas 
-  utilisé, le pion peut être retourné. Lors des Phases d'Évaluation où le pion n'est pas 
-  barré face visible, restaurez une épingle de bouclier bleue au Support de Combat sans 
+  utilisé, le pion peut être retourné. Lors des Phases d'Évaluation où le pion n'a pas 
+  sa face barrée visible, restaurez une épingle de bouclier bleue au Support de Combat sans 
   dépasser la valeur maximale.
 interrupt: >-
-  Une fois par tour, un Marchand avec cet objet peut <strong>interrompre le tour d'un 
-  ennemi</strong>, avant ou après une action dans le cas d'un Déplacement, pour 
-  <strong>effectuer une Attaque à Distance gratuite</strong> avec cette arme contre cet 
-  ennemi. Dans le cas d'un objet utilitaire, cela utilise l'action gratuite accordée par 
-  l'objet donc il ne doit pas avoir utilisé lors de ce tour.
+  Une fois par tour, un Marchand avec cet objet peut <strong>interrompre le tour d'un
+  ennemi</strong>, avant ou après une action, ou pendant l'action dans le cas d'un
+  Déplacement, pour <strong>effectuer une Attaque à Distance gratuite</strong> avec cette
+  arme contre cet ennemi. Dans le cas d'un objet utilitaire, cela utilise l'action
+  gratuite accordée par l'objet donc il ne doit pas avoir été utilisé lors de ce tour.
 true-born: >-
   Lorsqu'un Sang-Pur est réveillé, prenez deux <strong>pions d'équipement de Sang-Pur</strong> 
   au hasard (un grand et un petit) et placez-les dans les emplacements correspondants du 
@@ -653,13 +655,13 @@ belt: >-
   Stockage aura ce symbole, ce qui signifie qu'<strong>il ne compte pas dans cette
   limite</strong> et peut être utilisé en conjonction avec d'autres équipements utilitaires.
 weapon-mount: >-
-  <strong>Armes montées:</strong> Les objets stockés avec ce symbole donnent accès aux armes 
-  lourdes. Elles peuvent contenir un seul pion d'équipemement de n'importe quelle taille.
-  <br><br>Les pions sont déplacés vers ou depuis l'emplacement de stockage de la même façon 
-  qu'un sac à dos et ne peuvent pas être utilisés tant qu'ils sont ici.<br><br> Cependant, 
-  les Marchands avec une arme montée peuvent utiliser une action Sans Effort pour activer 
-  l'objet, leur permettant d'utiliser cet équipement comme s'il se trouvait dans leur 
-  Support d'Équipage pour toutes les actions effectuées ce tour.
+  <strong>Armes montées:</strong> Les objets stockés avec ce symbole donnent accès aux
+  armes lourdes. Elles peuvent contenir un seul pion d'équipement de n'importe quelle
+  taille. <br><br>Les pions sont déplacés vers ou depuis l'emplacement de stockage de la
+  même façon qu'un sac à dos et ne peuvent pas être utilisés tant qu'ils sont ici.<br><br>
+  Cependant, les Marchands avec une arme montée peuvent utiliser une action Sans Effort
+  pour activer l'objet, leur permettant d'utiliser cet équipement comme s'il se trouvait
+  dans leur Support d'Équipage pour toutes les actions effectuées ce tour.
 ammo-box: >-
   <strong>Boîte de Munitions :</strong> Cet objet contient deux chargeurs de Munitions. Lors 
   de sa première utilisation, le pion est retourné et il est défaussé après la seconde. Lors 
@@ -682,18 +684,18 @@ hack: >-
   <strong>Tablette Numérique :</strong> Cet objet permet, même sans LdV, d'ouvrir ou de 
   fermer une porte située jusqu'à Portée Moyenne.
 raw-blue: >-
-  <strong>L'Azurium :</strong> est une source d'énergie unique qui alimente les membres de 
-  la Purge. Quand l'un d'entre eux meurt, l'Azurium se dissipe rapidement. Mais on peut en 
-  récupérer dans une Fiole d'Énergie qui peut être vendue sur le marché noir.<br><br>Son 
-  Prix de vente est indiqué comme 'SP' (Spécial). Pour déterminer sa valeur, jetez le Dé de 
-  Chance :<ul><li><strong>1-2</strong> Vous faites une vente rapide et gagnez 2 UA.
-  </li><li><strong>3-5</strong> Vous trouvez un acheteur de confiance qui vous en propose 
-  5 UA</li><li><strong>6</strong> Vous trouvez une personne qui cherchait avidement de 
-  l'Azurium et vous en débarasse pour 9 UA.</li></ul>Vous n'êtes pas obligé de vendre 
-  l'Azurium après avoir jeté le dé. Vous pouvez le garder et tenter d'obtenir une meilleure
-  offre lors de la prochaine Phase de Commerce en relançant le dé. Ce pion prend toutefois
-  un espace précieux dans votre Soute. Rappelez-vous que vous pourriez avoir besoin d'argent
-  plus vite que prévu !
+  <strong>L'Azurium :</strong> est une source d'énergie unique qui alimente les membres de
+  la Purge. Quand l'un d'entre eux meurt, l'Azurium se dissipe rapidement. Mais on peut en
+  récupérer dans une Fiole d'Énergie qui peut être vendue sur le marché noir.<br><br>Son
+  Prix de vente est indiqué comme 'SP' (Spécial). Pour déterminer sa valeur, jetez le Dé
+  de Chance :<ul><li><strong>1-2</strong> Vous faites une vente rapide et gagnez 2 UA.
+  </li><li><strong>3-5</strong> Vous trouvez un acheteur de confiance qui vous en propose
+  5 UA</li><li><strong>6</strong> Vous trouvez une personne qui cherchait avidement de
+  l'Azurium et vous en débarrasse pour 9 UA.</li></ul>Vous n'êtes pas obligé de vendre
+  l'Azurium après avoir jeté le dé. Vous pouvez le garder et tenter d'obtenir une
+  meilleure offre lors de la prochaine Phase de Commerce en relançant le dé. Ce pion prend
+  toutefois un espace précieux dans votre Soute. Rappelez-vous que vous pourriez avoir
+  besoin d'argent plus vite que prévu !
 dangerous: >-
   <strong>Dangereux :</strong> Après le tir, l'utilisateur subit une attaque avec un nombre 
   de Dés de Combat égal au nombre indiqué dans le symbole.
@@ -722,17 +724,18 @@ tech-pack: >-
   <br><br>Sauf indication contraire, un personnage Machine ne peut pas effectuer une 
   Réparation sur lui-même.
 scatter-core: >-
-  Cette arme <strong>téléporte plusieurs fois la cible</strong>, aléatoirement et sur une 
-  courte distance. Chaque téléportation est considérée comme une dispersion. La cible subit 
-  autant de dispersion que le nombre indiqué dans le symbole (ou deux dispersions si aucun 
-  nombre n'est donné). Ces dispersions n'autorisent pas d'attaque d'opportunité. La cible 
-  peut être téléportée aux travers des murs et des décors mais ne peut pas terminer son 
-  déplacement au-dessus de ceux-ci. <br><br>La cible ne peut pas être projetée en dehors du 
-  plateau, mais elle peut être projetée en l'air si vous utilisez des décors à plusieurs 
-  étages, auquel cas elle tombera depuis sa hauteur actuelle<br><br>. Lancez {0} dé(s) comme 
-  indiqué pour les personnages se situant à 1 cases et {1} dé(s) pour ceux à 2 cases. Toute 
-  Touche les téléportera aussi. Cette caractéristique peut être utilisée sur un allié. Si 
-  cette caractéristique se trouve sur une armure, elle est utilisée pour le porteur.
+  Cette arme <strong>téléporte plusieurs fois la cible</strong>, aléatoirement et sur une
+  courte distance. Chaque téléportation est considérée comme une dispersion. La cible
+  subit autant de dispersion que le nombre indiqué dans le symbole (ou deux dispersions si
+  aucun nombre n'est donné). Ces dispersions n'autorisent pas d'attaque d'opportunité. La
+  cible peut être téléportée aux travers des murs et des décors mais ne peut pas terminer
+  son déplacement au-dessus de ceux-ci. <br><br>La cible ne peut pas être projetée en
+  dehors du plateau, mais elle peut être projetée en l'air si vous utilisez des décors à
+  plusieurs étages, auquel cas elle tombera depuis sa hauteur actuelle.<br><br>Lancez {0}
+  dé(s) comme indiqué pour les personnages se situant à 1 case et {1} dé(s) pour ceux à 2
+  cases. Toute Touche les téléportera aussi. Cette caractéristique peut être utilisée sur
+  un allié. Si cette caractéristique se trouve sur une armure, elle est utilisée pour le
+  porteur.
 jam: >-
   Tous les personnages à Portée Courte ou moins de la cible, sans tenir compte de la
   LdV ou du Couvert, <strong>ne peuvent pas effectuer d'actions de Combat à Distance durant 
@@ -776,17 +779,19 @@ heal-2: >-
   au-delà de sa statistique de Santé initiale tant qu'il y a des emplacements de libre sur 
   son Support d'équipage.
 impervious-1: >-
-  Ce personnage peut utiliser la Compétennce <strong>Insensible (jusqu'au niveau 1)</strong>.
-  <ol><li><strong>Réaction :</strong> Utilisée lorsqu'une autre règle ou Compétence vous 
-  fait perdre des actions ou votre prochain tour. Ignorez cet effet.</li></ol>
+  Ce personnage peut utiliser la Compétence <strong>Insensible (jusqu'au niveau
+  1)</strong>. <ol><li><strong>Réaction :</strong> Utilisée lorsqu'une autre règle ou
+  Compétence vous fait perdre des actions ou votre prochain tour. Ignorez cet
+  effet.</li></ol>
 purge-tokens: >-
-  <strong>La Purge Renégate</strong> dispose d'une série de nouveaux équipements spécifiques 
-  (les pions de couleur turquoise). Cet équipement représente des objets fabriqués en 
-  associant la technologie de la Purge à des équipements ordinaires, souvent en les greffant 
-  physiquement sur leurs corps.<br><br><strong>Ces objets ne peuvent ni être vendus, ni 
-  achetés.</strong> A la place, lors de la Phase de Commerce, le joueur visitera son Atelier. 
-  Une fois dedans, le joueur peut combiner des pions pour créer un des nouveaux objets. 
-  Les <strong>ingrédients</strong> peuvent être trouvés au dos du pion.
+  <strong>La Purge Renégate</strong> dispose d'une série de nouveaux équipements
+  spécifiques (les pions de couleur turquoise). Cet équipement représente des objets
+  fabriqués en associant la technologie de la Purge à des équipements ordinaires, souvent
+  en les greffant physiquement sur leurs corps.<br><br><strong>Ces objets ne peuvent être
+  ni trouvés, ni achetés.</strong> A la place, lors de la Phase de Commerce, le joueur
+  visitera son Atelier. Une fois dedans, le joueur peut combiner des pions pour créer un
+  des nouveaux objets. Les <strong>ingrédients</strong> peuvent être trouvés au dos du
+  pion.
 ammo-21: >-
   <strong>Module de munitions de la Purge :</strong> Cet objet contient trois chargeurs de
   Munitions. Lors de la première utilisation, le jeton est tourné de façon à afficher le 14
@@ -795,9 +800,10 @@ ammo-21: >-
   défaussé avant la fin de la mission, il se recharge automatiquement au maximum pour la 
   mission suivante.
 port: >-
-  <strong>Traceur de matière :</strong> Cet objet peut téléporter directement des biens sur 
-  votre vaisseau. Quand vous Fouillez une caisse, retirez tout son contenu et placez-le 
-  directement dans votre Soute. Tous les objets qui ni tiennent pas sont défaussés.
+  <strong>Traceur de matière :</strong> Cet objet peut téléporter directement des biens
+  sur votre vaisseau. Quand vous Fouillez une caisse, retirez tout son contenu et
+  placez-le directement dans votre Soute. Tous les objets qui n'y tiennent pas sont
+  défaussés.
 size: taille du Pion
 nano: Nano
 sm: Petit
@@ -817,41 +823,92 @@ lime: Vert pâle
 brown: Marron
 white: Blanc
 teal: Turquoise
-trading-posts: Trading posts
+grapple: >-
+  Le <strong>Lance-grappin</strong> peut faire feu en défaussant un <strong>nano-pion
+  grappin</strong>. Choisissez un point cible en LdV et à la Portée indiquée sur l'arme.
+  Placez votre Marchand à cet endroit, en ignorant toute attaque d'opportunité ainsi que
+  les différences de hauteur et les décors intermédiaires.
+stim-vest: >-
+  <strong>Veste de Stim :</strong> Quand cet objet est retourné, il procure tous les
+  avantages indiqués au dos. Cependant, le personnage perd automatiquement un point de
+  Santé à chaque Phase d'Évaluation suivante jusqu'à ce qu'il soit Vaincu. Tant que
+  l'armure fait effet, il ne peut utiliser aucun type de stim ni aucun objet restaurant de
+  la Santé. Si le personnage est ranimé plus tard, ces effets ne s'appliquent plus.
+cuffs: >-
+  Les objets avec ce symbole peuvent être utilisés pour <strong>menotter</strong> un autre
+  personnage. Cela peut faire partie d'un objectif de mission, ou vous pouvez vouloir
+  capturer un Marchand ennemi pour demander une rançon à son Capitaine !<br><br>Vous
+  pouvez tenter de menotter un ennemi en contact avec vous grâce à une <strong>action
+  Persuader</strong>. Les Marchands ennemis utilisent leur propre statistique de
+  Compétences comme valeur de Persuasion pour contrer la tentative. Les PNJ sans
+  statistique de Persuasion ne peuvent pas être menottés.<br><br>En cas de réussite,
+  placez ce pion sur le Profil de la cible. Tant qu'il s'y trouve et qu'un Marchand de
+  l'équipage du ravisseur est en contact avec le captif, celui-ci ne peut ni effectuer
+  d'actions ni utiliser de Compétences. Il est déplacé avec son ravisseur. Quand il est
+  activé, il peut uniquement tenter de s'échapper. Lancez un nombre de dés égal à sa
+  statistique de Compétences ou à sa valeur de COMBAT RAPPROCHÉ (la plus élevée des deux).
+  Ajoutez toute valeur MASSIVE au résultat. Si le jet dépasse le nombre indiqué dans le
+  symbole des menottes, défaussez le pion. Le personnage peut agir normalement au round
+  suivant.<br><br>Si le ravisseur et le captif ne sont plus en contact, le captif peut
+  effectuer un seul déplacement par tour en plus de sa tentative d'évasion.<br><br>Les PNJ
+  captifs ramenés menottés à un vaisseau ne rejoignent pas l'équipage de leur ravisseur.
+flame-fuel: >-
+  Cette arme peut faire feu jusqu'à Portée Courte. Ses attaques sont résolues comme celles
+  d'une arme à explosion, mais vous pouvez choisir le point ciblé sans jeter de dé. Les
+  attaques suivent les règles du <strong>feu</strong>.<br><br>Faire feu avec cette arme
+  nécessite des pions carburant. L'un d'eux doit être pivoté à chaque tir. Elle n'utilise
+  pas d'épingles de Munitions, mais une épingle doit tout de même être ajoutée au Compteur
+  d'Hostilité s'il s'agit du premier tir du round.
+armour-re-roll: >-
+  Le personnage peut forcer un ennemi à relancer un seul dé de chaque attaque effectuée
+  contre lui, sauf si elle ignore le Blindage.
+stun: >-
+  Lorsque cette arme devrait infliger des dégâts, appliquez à la place autant de pions
+  étourdissement. Les membres de la Purge et de la Purge Renégate, les Premiers Nés, les
+  Machines et les personnages portant un Bouclier ne peuvent pas subir de pions
+  étourdissement et cette <strong>arme n'a aucun effet</strong> sur eux.<br><br>Un
+  personnage ayant plus de pions étourdissement que d'actions est mis Au Sol.<br><br>Les
+  personnages peuvent dépenser une action ou une épingle de Compétences pour retirer un
+  pion étourdissement. Ils ne peuvent pas effectuer d'autres actions ni utiliser de
+  Compétences tant que les pions ne sont pas retirés.<br><br>Les personnages massifs
+  retirent au début de leur activation un nombre de pions étourdissement égal à leur
+  valeur Massive.
+trading-posts: Comptoirs Commerciaux
 welcome-trader: >-
-  Bienvenue Marchands !<br><br>La galaxie compte une grande variété de Comptoirs Commerciaux qui
-  vendent tous les objets que vous cherchez. Après chaque partie, vous devrez choisir UN (et un seul)
-  Comptoir Commercial à visiter.<br><br>Quel Comptoir voulez-vous visiter aujourd'hui ?
+  Bienvenue Marchand !<br><br>La galaxie compte une grande variété de Comptoirs
+  Commerciaux, mais tous ne vendent pas chaque objet que vous cherchez. Après chaque
+  partie, vous devrez choisir UN (et un seul) Comptoir Commercial à visiter.<br><br>Quel
+  Comptoir voulez-vous visiter aujourd'hui ?
 bs-mart: Magasins BS-Mart
 bs-mart-info: >-
   Quel que soit le Comptoir Commercial que vous choisissez, vous pouvez <strong>toujours</strong> visiter
   ce magasin. Les BS-Mart stockent des objets de tous types d'une valeur maximale de 4 UA.
 ucp: Up Close & Personnel
 ucp-info: >-
-  Up Close & Personnel stockent des armes de <strong>Combat rapproché</strong> d'une valeur allant de
-  <strong>5 à 9 UA</strong>. Chaque arme de Combat rapproché d'un Coût de 5 à 9 UA que vous vendez chez
-  Up Close & Personnel rapporte un bonus de +1 UA.
+  Up Close & Personnel stocke des armes de <strong>Combat rapproché</strong> d'une valeur
+  allant de <strong>5 à 9 UA</strong>. Chaque arme de Combat rapproché d'un Coût de 5 à 9
+  UA que vous vendez chez Up Close & Personnel rapporte un bonus de +1 UA.
 claw-store: Claw Store
 claw-store-info: >-
-  Claw Store stockent des armes de <strong>Combat à distance</strong> d'une valeur allant de
-  <strong>5 à 9 UA</strong>. Chaque arme de Combat à distance d'un Coût de 5 à 9 UA que vous vendez chez
-  Claw Store rapporte un bonus de +1 UA.
+  Claw Store stocke des armes de <strong>Combat à distance</strong> d'une valeur allant de
+  <strong>5 à 9 UA</strong>. Chaque arme de Combat à distance d'un Coût de 5 à 9 UA que
+  vous vendez chez Claw Store rapporte un bonus de +1 UA.
 armourote: Armourote
 armourote-info: >-
   Armourote stocke des <strong>armures</strong> coûtant entre <strong>5 et 9 UA</strong>.
   Chaque armure d'un Coût de 5 à 9 UA que vous vendez chez Armourote vous rapporte un bonus de +1 UA.
 tech-noir: Tech Noir
 tech-noir-info: >-
-  Tech Noir stocke des <strong>articles spécieux</strong> (pion oranges) d'un prix compris <strong>entre 5 et 9 UA</strong>.
-  Chaque objet spécial avec un Coût de 5 à 9 UA que vous vendrez chez Tech Noir vous rapportera un bonus
-  de +1 UA.
+  Tech Noir stocke des <strong>articles spéciaux</strong> (pions orange) d'un prix compris
+  <strong>entre 5 et 9 UA</strong>. Chaque objet spécial avec un Coût de 5 à 9 UA que vous
+  vendrez chez Tech Noir vous rapportera un bonus de +1 UA.
 giger: Giger's Emporium
 giger-info: >-
   Giger's Emporium stocke des articles de <strong>tous types</strong> coûtant <strong>10 UA ou plus</strong>. 
   Chaque objet rare d'un Coût de 10 UA ou plus que vous vendez chez Giger's Emporium vous rapporte un bonus
   de +1 UA.
-workshop: The Workshop
+workshop: L'Atelier
 workshop-info: >-
-  L'Atelier <strong>n'est accessible que par la Purge Renégate</strong> et leur permet de fabriquer des objets.
-  Les <em>ingrédients</em> sont indiqués au dos du jeton. Toute arme de la Purge peut être vendue au même
-  tarif qu'un pion d'Azurium.
+  L'Atelier <strong>n'est accessible que par la Purge Renégate</strong> et leur permet de
+  fabriquer des objets. Les <em>ingrédients</em> sont indiqués au dos du jeton. Tout objet
+  de la Purge peut être vendu au même tarif qu'un pion d'Azurium.
