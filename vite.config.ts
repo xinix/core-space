@@ -5,6 +5,12 @@ import { VitePWA } from 'vite-plugin-pwa'
 import fs from 'fs'
 import { createHtmlPlugin } from 'vite-plugin-html'
 
+// The certificate is not in git: without it, use plain http, which
+// Laravel Herd can proxy as https://core-space.test
+const CERT_KEY = './.cert/key.pem'
+const CERT_FILE = './.cert/cert.pem'
+const hasCert = fs.existsSync(CERT_KEY) && fs.existsSync(CERT_FILE)
+
 export default defineConfig({
     define: {
         __VUE_I18N_FULL_INSTALL__: true,
@@ -12,21 +18,31 @@ export default defineConfig({
         __INTLIFY_PROD_DEVTOOLS__: false,
         __APP_VERSION__: JSON.stringify(process.env.npm_package_version),
     },
-    server: {
-        host: 'core-space.dev',
-        open: true,
-        port: 8765,
-        https: {
-            key: fs.readFileSync('./.cert/key.pem'),
-            cert: fs.readFileSync('./.cert/cert.pem'),
-        },
-    },
+    server: hasCert
+        ? {
+              host: 'core-space.dev',
+              open: true,
+              port: 8765,
+              https: {
+                  key: fs.readFileSync(CERT_KEY),
+                  cert: fs.readFileSync(CERT_FILE),
+              },
+          }
+        : {
+              host: '127.0.0.1',
+              open: true,
+              port: 8765,
+              strictPort: true,
+              allowedHosts: ['core-space.test'],
+          },
     base: '/core-space/',
     build: {
+        // Keep supporting the same browsers as before Vite 7 raised its default
+        target: ['es2020', 'edge88', 'firefox78', 'chrome87', 'safari14'],
         rollupOptions: {
             input: {
-                main: resolve(__dirname, 'index.html'),
-                notFound: resolve(__dirname, '404.html'),
+                main: resolve(import.meta.dirname, 'index.html'),
+                notFound: resolve(import.meta.dirname, '404.html'),
             },
         },
     },
@@ -89,7 +105,7 @@ export default defineConfig({
         alias: [
             {
                 find: '@',
-                replacement: resolve(__dirname, 'src'),
+                replacement: resolve(import.meta.dirname, 'src'),
             },
         ],
     },
