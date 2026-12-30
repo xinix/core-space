@@ -1,0 +1,894 @@
+back: Indietro
+preferences: Preferenze
+filter: Filtro
+apply: Applica filtro
+theme: Tema
+about: Informazioni
+light_mode: Modalità chiara
+dark_mode: Modalità scura
+owned_products: La mia collezione di Core Space
+clear_filter: Cancella filtro
+search_placeholder: Cerca ...
+install_app: Installare l'app Core Space?
+core-space: Core Space
+zed: Espansione Shootout at Zed's
+galactic-corps: Espansione Galactic Corps
+purge-outbreak: Espansione Purge Outbreak
+black-star: Espansione Black Star Rising
+wanted: "Espansione Wanted: Dead or Alive"
+first-born: "Core Space: First Born"
+fury: Espansione Fury of the Insane God
+line-of-fire: Espansione In the Line of Fire
+rysa: Espansione Gates of Ry'sa
+trading-post-5: Espansione Trading Post 5
+utility: Utility Dashboards
+cygnus: Cygnus Crew
+poseidon: Poseidon Crew
+skylark: Skylark Crew
+yamato: Yamato Crew
+rogue: Espansione Rogue Purge
+shift-change: Espansione Shift Change at MegaCorp
+no_result: >-
+  Non è quello che stavi cercando, ma non siamo riusciti a trovarlo nemmeno noi.
+buy-now: Acquista ora!
+buy: Acquisto
+sell: Vendita
+range: Gittata
+buy-me-a-coffee: Offrimi un caffè
+copyright: "Tutti i design &copy; Battle Systems &#8482; 2022."
+this-is-free: >-
+  Questa è un'app non ufficiale di Core Space: è completamente gratuita e lo sarà sempre.
+lang: Lingua
+en: English
+nl: Nederlands
+fr: Français
+de: Deutsch
+it: Italiano
+es: Español
+translated-by: Tradotto da
+about-me: >-
+  Ciao! Mi chiamo Nico e adoro Core Space. Da quando l'ho visto per la prima volta su <a
+  href="https://www.orderofgamers.com/games/core-space/" target="_blank">the Esoteric
+  Order of Gamers</a> ne sono rimasto conquistato. Ho comprato il gioco base e tutte le
+  espansioni disponibili. Nel 2020 ho sostenuto il kickstarter di First Born e anche lì ho
+  preso tutto 😋.<br><br>Nel 2022 mi sono offerto volontario per presentare First Born allo
+  Spiel di Essen, in Germania, e ho avuto la fortuna di essere selezionato. Ho fatto
+  dimostrazioni del gioco per due giorni e ho lavorato con Colin, Steward e Simon. Dopo
+  Essen mi è venuta l'idea di creare un'app per Core Space in cui i giocatori possano
+  cercare i segnalini oggetto che trovano nel gioco e ottenere una spiegazione dettagliata
+  dei simboli.
+s: Corta
+m: Media
+l: Lunga
+physical_armour: >-
+  L'<strong>armatura fisica</strong> ha un effetto permanente finché viene indossata:
+  riduce il numero di colpi messi a segno in un attacco contro chi la indossa del valore
+  di armatura fisica indicato sul segnalino. Per esempio, se un personaggio con un valore
+  di armatura fisica pari a 1 subisce 2 colpi, l'armatura ne
+  <strong>devia/assorbe</strong> 1. Questo avviene ogni volta che il personaggio viene
+  attaccato.
+shield: >-
+  L'<strong>armatura a scudo</strong> è basata sull'energia e, se viene superata, diventa
+  inattiva per il resto della partita.<br><br>Se un personaggio con armatura a scudo
+  <strong>subisce fino a {0} colpo/i, non riceve danni</strong>.<br><br>Se però l'attacco
+  mette a segno più di {0} colpo/i, lo scudo va in <strong>sovraccarico</strong> e non può
+  più essere usato per il resto della missione: gira il segnalino a faccia in giù. Durante
+  il sovraccarico lo scudo blocca comunque {0} colpo/i; i colpi rimanenti infliggono danni
+  al personaggio.<br><br>Lo scudo sovraccarico si ricarica tra una missione e l'altra di
+  una campagna.
+temp-armour: >-
+  Quando viene usato, questo oggetto conferisce al Trader il valore di armatura fisica
+  indicato per il numero di round mostrato (compreso il round in corso). Metti il
+  segnalino sopra lo spazio armatura del Trader e rimuovilo nella Fase di Valutazione
+  (Assessment Phase) una volta trascorso quel numero di round.
+armour: >-
+  L'<strong>armatura fisica</strong> ha un effetto permanente finché viene indossata:
+  <strong>riduce di {0} il numero di colpi</strong> messi a segno in un attacco contro chi
+  la indossa. Questo avviene ogni volta che il personaggio viene attaccato.
+rare: >-
+  Questo oggetto è <strong>raro</strong> e non può essere acquistato. Può essere trovato
+  solo con l'azione Cercare durante una missione.
+effortless: >-
+  Questo oggetto può essere usato come azione <strong>senza sforzo (effortless)</strong>.
+flip: >-
+  Dopo aver usato questo oggetto, <strong>gira il segnalino</strong> a faccia in giù.
+  Spesso sul retro c'è un effetto alternativo; in caso contrario, non può più essere usato
+  per il resto della missione.<br><br>Alcuni oggetti non vengono propriamente "usati", ma
+  hanno comunque questo simbolo. In tal caso, girare il segnalino (di solito con un'azione
+  senza sforzo) attiva gli effetti indicati sul retro.
+discard: >-
+  Dopo aver usato questo oggetto, <strong>scartalo</strong> e rimettilo nella riserva.
+mine: >-
+  Gli oggetti con questo simbolo possono essere usati per compiere azioni <strong>Estrarre
+  (Mine)</strong>.<br><br>Cercare non è l'unico modo per trovare oggetti di valore in
+  questi antichi templi-asteroide. Qualsiasi Trader che trasporta un oggetto con questo
+  simbolo e si trova <strong>a contatto con una parete piena</strong> (senza porte o
+  aperture) può scavare quella parete in cerca di minerali preziosi.
+trophy: >-
+  Questo oggetto è un <strong>Trofeo</strong> e funge da bersaglio per un Game Hunter. Se
+  viene conquistato, può essere venduto per il suo valore.
+scatter: >-
+  Questo oggetto <strong>disperde il bersaglio</strong> il numero di volte indicato, o due
+  volte se non è indicato alcun numero, <strong>senza consentire attacchi di
+  opportunità</strong>. Tira un solo dado: con un doppio colpo puoi scegliere la
+  direzione, altrimenti la direzione è determinata dal <strong>dado Conoscenza (Knowledge
+  Die)</strong>. Il bersaglio può essere disperso attraverso una parete o un elemento di
+  scenario, ma non può terminare il movimento sopra di esso.<br>Non può essere disperso
+  fuori dal tabellone, ma può finire a mezz'aria se si usa uno scenario a più livelli: in
+  tal caso cade dall'altezza in cui si trova. Tira i dadi indicati (se presenti) per tutti
+  i personaggi entro 1 e 2 caselle rispettivamente. Qualsiasi colpo disperde anche loro,
+  in una direzione casuale. Nota che può essere usato anche su un personaggio alleato, o
+  persino su chi lo utilizza.
+rotating: >-
+  Alcuni segnalini hanno <strong>effetti a più utilizzi o a tempo</strong>. Questi effetti
+  sono indicati sui diversi lati del segnalino. Quando li metti nel tuo vassoio degli
+  oggetti, orienta questi segnalini in modo che il testo sul retro sia dritto.<br><br>È
+  disponibile solo l'effetto leggibile nel verso giusto. Quando l'oggetto viene usato,
+  <strong>ruota il segnalino di 90° in senso orario</strong>. Se dopo la rotazione compare
+  il simbolo GIRARE (FLIP) o SCARTARE (DISCARD), eseguilo immediatamente.<br><br>Se un
+  oggetto <strong>non viene "usato"</strong> e fornisce un effetto costante, come
+  l'armatura fisica, viene ruotato nella <strong>Fase di Valutazione (Assessment
+  Phase)</strong>.
+phase: >-
+  Quando viene usato, questo oggetto permette a chi lo utilizza di compiere
+  un'<strong>azione Muovere di {0} casella/e o pollice/i che può attraversare tutte le
+  pareti e gli altri elementi di scenario</strong>, ma non può terminare sopra di essi.
+re-roll: >-
+  Il personaggio può <strong>ritirare un solo dado</strong> di ogni attacco compiuto con
+  quest'arma. Se questo simbolo non si trova su un'arma (per esempio sul Target Laser),
+  può essere applicato a una sola arma impugnata dal personaggio: metti i due segnalini
+  uno accanto all'altro nel vassoio del personaggio.
+re-roll-ranged: >-
+  Il personaggio può <strong>ritirare un solo dado</strong> di qualsiasi attacco a
+  distanza.
+throw: >-
+  Questo oggetto può essere <strong>lanciato</strong> come <strong>azione senza
+  sforzo</strong>. Per lanciare un oggetto serve la linea di vista (LoS) verso il
+  bersaglio, e la maggior parte degli oggetti può essere <strong>lanciata solo a gittata
+  corta</strong>. Se un oggetto può essere lanciato più lontano, accanto al simbolo c'è
+  una M o una L.<br><br>Il lancio di un'arma da assalto ravvicinato si risolve
+  <strong>come un attacco a distanza, usando {0} dado/i</strong>. Copertura, armatura e
+  tutti gli altri modificatori si applicano normalmente. L'arma lanciata viene rimossa
+  dalla tua plancia e messa a terra accanto al bersaglio. Può essere raccolta da terra
+  come qualsiasi altro segnalino.<br><br>Nota che le armi lanciate <strong>possono
+  rompersi come tutte le altre in seguito a 2 risultati di misfire</strong>. Metti il
+  segnalino a faccia in giù come promemoria.
+grenade: >-
+  Le <strong>armi esplosive</strong> colpiscono non solo il bersaglio, ma anche chiunque
+  si trovi nelle caselle circostanti.<br><br>Non devono per forza bersagliare un
+  personaggio: i loro attacchi vengono risolti anche se colpiscono un punto sul
+  pavimento.<br><br>Quando lanci un'arma esplosiva, devi prima determinare l'origine
+  dell'esplosione. Scegli una casella o un personaggio bersaglio entro la gittata e in
+  linea di vista (LoS) come di consueto, poi tira il dado combattimento
+  blu:<ul><li>Qualsiasi numero di colpi: hai colpito il bersaglio.</li><li>Vuoto/Nessun
+  colpo: hai mancato. L'origine dell'esplosione è a una casella dal bersaglio, in una
+  direzione a tua scelta.</li><li>Misfire: hai mancato clamorosamente. L'origine
+  dell'esplosione è fino a due caselle dal bersaglio, in una direzione scelta dal
+  giocatore bersaglio (o dal primo giocatore se il bersaglio era un PNG).</li></ul>Una
+  volta determinata l'origine dell'esplosione, tira i dadi combattimento per ogni
+  personaggio colpito.<br><br><strong>{0} dado/i combattimento</strong> sul
+  bersaglio<br><br><strong>{1} dado/i combattimento</strong> su ogni personaggio nelle
+  otto caselle adiacenti al bersaglio<br><br><strong>{2} dado/i combattimento</strong> su
+  ogni personaggio nelle 16 caselle a due caselle di distanza dal bersaglio.
+explode: >-
+  Le <strong>armi esplosive</strong> colpiscono non solo il bersaglio, ma anche chiunque
+  si trovi nelle caselle circostanti.<br><br>Non devono per forza bersagliare un
+  personaggio: i loro attacchi vengono risolti anche se colpiscono un punto sul pavimento.
+  Tira i dadi combattimento per ogni personaggio colpito
+  dall'esplosione.<br><br><strong>{0} dado/i combattimento</strong> sul
+  bersaglio<br><br><strong>{1} dado/i combattimento</strong> su ogni personaggio nelle
+  otto caselle adiacenti al bersaglio<br><br><strong>{2} dado/i combattimento</strong> su
+  ogni personaggio nelle 16 caselle a due caselle di distanza dal bersaglio.
+burst-1: >-
+  <strong>Raffica +1:</strong> puoi aggiungere 1 dado combattimento al tuo attacco, ma
+  devi rimuovere 1 piolino munizioni in più.
+burst-2: >-
+  <strong>Raffica +2:</strong> puoi aggiungere fino a 2 dadi combattimento al tuo attacco,
+  ma devi rimuovere altrettanti piolini munizioni in più.
+full-charge: >-
+  <strong>Colpo a piena carica:</strong> puoi svuotare la tua arma in un unico, potente
+  colpo. Vengono rimossi tutti i piolini munizioni. A seconda dei casi: <ul><li>Aggiungi 2
+  dadi combattimento al tuo attacco se sono stati rimossi 4-5 piolini
+  munizioni.</li><li>Aggiungi 3 dadi combattimento al tuo attacco se sono stati rimossi
+  6-7 piolini munizioni.</li></ul>
+infinite: >-
+  <strong>Munizioni infinite:</strong> quest'arma non usa piolini munizioni (e può sparare
+  anche se non hai munizioni), ma devi comunque aggiungere 1 piolino dalla riserva
+  all'indicatore di Ostilità (Hostility Tracker).
+reliable: >-
+  <strong>Affidabile:</strong> quest'arma ignora i risultati di misfire, a meno che non si
+  usino munizioni acceleranti.
+super-reliable: >-
+  <strong>Super affidabile:</strong> quest'arma ignora i risultati di misfire anche se si
+  usano munizioni acceleranti.
+target-lock: >-
+  <strong>Aggancio del bersaglio:</strong> quest'arma ignora la copertura parziale e può
+  sparare a personaggi ingaggiati a qualsiasi gittata senza determinare casualmente il
+  bersaglio.
+silent: >-
+  <strong>Silenziosa:</strong> quest'arma non aggiunge un piolino all'indicatore di
+  Ostilità (Hostility Tracker).
+sustained-fire: >-
+  <strong>Fuoco sostenuto:</strong> se quest'arma colpisce, puoi immediatamente
+  <strong>compiere un altro attacco a distanza</strong> con la stessa arma come
+  <strong>azione senza sforzo</strong>. Il secondo attacco deve bersagliare lo stesso
+  nemico o un nemico entro gittata corta da esso.
+short: >-
+  <strong>Assalto a distanza a gittata corta:</strong> non puoi compiere attacchi a
+  distanza contro bersagli ingaggiati con te. Se sei ingaggiato con dei nemici mentre
+  compi un attacco a distanza, questi possono compiere un <strong>attacco di
+  opportunità</strong> contro di te.<br><br><strong>Tira {0} dado/i attacco</strong> per
+  un attacco a gittata corta. La copertura parziale riduce di 1 il numero di colpi.
+  Rimuovi un piolino munizioni.<br><br>Dopo la prima azione ASSALTO A DISTANZA compiuta da
+  un Trader in ogni round, metti il piolino sull'indicatore di Ostilità (Hostility
+  Tracker).
+medium: >-
+  <strong>Assalto a distanza a gittata media:</strong> tira {0} dado/i attacco per un
+  attacco a gittata media. Rimuovi un piolino munizioni.<br><br><strong>Quando spari a
+  personaggi ingaggiati a gittata media</strong>, dopo aver tirato per colpire devi tirare
+  il dado Conoscenza (Knowledge Die) per determinare quale dei combattenti hai colpito. I
+  modificatori come copertura e armatura si calcolano in base al bersaglio effettivo.
+long: >-
+  <strong>Assalto a distanza a gittata lunga:</strong> tira {0} dado/i attacco per un
+  attacco a gittata lunga. Rimuovi un piolino munizioni.<br><br><strong>Quando spari a
+  personaggi ingaggiati a gittata lunga</strong>, dopo aver tirato per colpire devi tirare
+  il dado Conoscenza (Knowledge Die) per determinare quale dei combattenti hai colpito. I
+  modificatori come copertura e armatura si calcolano in base al bersaglio effettivo.
+close: >-
+  <strong>Assalto ravvicinato:</strong> se il tuo Trader è ingaggiato con un nemico, può
+  attaccarlo con un'arma da assalto ravvicinato.<br><br><strong>Tira {0} dado/i
+  combattimento</strong> per un attacco standard.<br><br>I colpi standard ignorano i
+  risultati di misfire.
+heavy: >-
+  <strong>Assalto pesante:</strong> se il tuo Trader è ingaggiato con un nemico, può
+  attaccarlo con un'arma pesante da assalto ravvicinato.<br><br><strong>Tira {0} dado/i
+  attacco</strong>.<br><br>Se ottieni 2 o più misfire, l'arma si rompe: gira il segnalino
+  a faccia in giù. Se combatti disarmato, o se la tua arma ha il simbolo Affidabile, i
+  misfire non hanno effetto.
+dyson: >-
+  Questo oggetto estrae e <strong>immagazzina l'energia dei First Born</strong>. Il primo
+  colpo di ogni attacco a distanza dei First Born contro chi possiede questo oggetto viene
+  annullato, e un segnalino Energia viene messo sopra tutti gli oggetti posseduti con
+  questo simbolo.<br><br>Questo oggetto <strong>può contenere fino a {0}
+  segnalino/i</strong>. Se questo numero viene superato, l'oggetto va in sovraccarico:
+  viene distrutto e chi lo possiede subisce un attacco con {0} dado/i
+  attacco.<br><br>L'oggetto non ha effetto se il personaggio indossa un'armatura a scudo o
+  ne beneficia.<br><br><strong>Quando viene venduto, il suo valore aumenta</strong> di un
+  numero di UA pari ai segnalini sull'oggetto.
+dyson-throw: >-
+  Questo oggetto può essere <strong>lanciato</strong> contro un nemico. Il numero di dadi
+  da tirare contro il bersaglio è pari al <strong>numero totale di segnalini Energia
+  sull'oggetto</strong>. Come di consueto, il segnalino lanciato cade a terra accanto al
+  bersaglio, senza più segnalini Energia.
+dyson-range: >-
+  Questo oggetto può essere usato per compiere <strong>attacchi a distanza</strong> fino a
+  gittata media. Il numero di dadi da tirare è pari al numero di segnalini Energia
+  scartati durante l'attacco, che possono essere <strong>alcuni o tutti quelli
+  disponibili</strong>.
+boomerang: >-
+  Quando viene lanciato, se <strong>mette a segno almeno un colpo</strong> questo oggetto
+  non viene rimosso dal vassoio di chi lo ha lanciato. Se non mette a segno colpi, viene
+  messo accanto al bersaglio come di consueto.
+larva: >-
+  <strong>Larva di Verme delle Rocce (Rock Worm):</strong> quando Cerchi o Estrai puoi
+  imbatterti in una larva di Verme delle Rocce e ricevere <strong>un brutto
+  morso!</strong> Il tuo Trader subisce il numero di colpi indicato sul segnalino,
+  ignorando l'armatura fisica. Le Macchine non ne sono influenzate. Il segnalino viene poi
+  scartato.
+repair: >-
+  <strong>Repair Fibril:</strong> questi oggetti possono essere usati quando si compie
+  un'<strong>azione Riparare</strong> per applicare automaticamente il numero di punti
+  Riparazione indicato, invece di tirare. I punti non utilizzati vanno
+  persi.<br><br>Possono essere usati anche nella <strong>Fase di Manutenzione (Maintenance
+  Phase)</strong> dopo la partita. Invece di tirare per il costo dei pezzi della nave,
+  puoi effettuare un numero di riparazioni fino al valore indicato, sullo stesso sistema o
+  su sistemi diversi, <strong>pagando solo 2UA di manodopera</strong>. I punti non
+  utilizzati vanno persi.
+necro-flask: >-
+  <strong>Necro Flask:</strong> questa fiala contiene un fluido rinvigorente, ma i suoi
+  effetti degenerano rapidamente. L'oggetto <strong>può essere lanciato a un Trader, anche
+  se sconfitto</strong>, oppure può essere infranto su chi lo utilizza. <strong>Aggiunge
+  quattro piolini Salute</strong> alla plancia del Trader (rianimando i Trader sconfitti),
+  anche oltre il livello iniziale purché ci sia spazio sulla plancia.<br><br>Metti il
+  segnalino sulla scheda del personaggio. Il personaggio <strong>perde automaticamente un
+  piolino Salute in ogni Fase di Valutazione (Assessment Phase)</strong> finché non viene
+  sconfitto.
+event: >-
+  Quando vengono usati, questi oggetti ti permettono di guardare la prossima carta Evento
+  o le prossime due, a seconda dell'oggetto, e poi di rimetterle a posto nello stesso
+  ordine.
+deflect: >-
+  Questo oggetto <strong>devia l'energia dei First Born</strong>. Gli attacchi a distanza
+  dei First Born contro chi possiede questo oggetto vengono riflessi contro l'attaccante,
+  applicando la copertura come se fosse stato chi possiede l'oggetto a compiere l'attacco,
+  ma usando comunque il dado Conoscenza (Knowledge Die) e gli altri effetti, se
+  applicabili.<br><br>Questi oggetti hanno un numero limitato di utilizzi: ruota il
+  segnalino dopo ogni attacco finché non viene girato o scartato.
+fade-to-black-3: >-
+  Questo personaggio può usare l'abilità <strong>Fade to Black (fino al livello
+  3)</strong> una volta per missione. Invece di usare un piolino Abilità, gira questo
+  segnalino.<br><br><em>Fade to Black</em><ol><li><strong>Reazione:</strong> usala dopo
+  essere stato bersagliato da un attacco a distanza se ti trovi entro 4 pollici da una
+  copertura. Muoviti al coperto.</li><li><strong>Reazione:</strong> usala dopo essere
+  stato bersagliato da un attacco a distanza se ti trovi entro 4 pollici da una copertura.
+  Muoviti al coperto e ignora tutti i colpi messi a segno in
+  quell'attacco.</li><li><strong>Reazione:</strong> usala in qualsiasi momento. Compi
+  un'azione Muovere verso una copertura, ignorando gli attacchi di opportunità, e
+  un'azione Assalto a Distanza, in qualsiasi ordine. Non puoi essere bersagliato per il
+  resto del round.</li></ol>
+blast-2: >-
+  Questo personaggio può usare l'abilità <strong>Blast (fino al livello 2)</strong> una
+  volta per missione. Invece di usare un piolino Abilità, gira questo
+  segnalino.<br><br><em>Blast</em><ol><li>Sprigioni dagli arti un'esplosione concentrata
+  di energia d'urto. Compi un attacco a gittata corta con 3 dadi attacco o un attacco a
+  gittata media con 2 dadi attacco.</li><li>Sprigioni l'energia dietro di te per spingerti
+  in alto e in avanti. Compi due azioni Muovere ignorando tutti gli elementi di scenario
+  (non le pareti) e i personaggi lungo il percorso.</li></ol>
+manipulate-3: >-
+  Questo personaggio può usare l'abilità <strong>Manipulate (fino al livello 3)</strong>
+  una volta per missione. Invece di usare un piolino Abilità, gira questo
+  segnalino.<br><br><em>Manipulate</em><ol><li>Sconvolgi la mente del nemico. Bersaglia un
+  nemico in linea di vista (LoS): salta il suo prossimo turno.</li><li>Danneggi
+  l'equipaggiamento del nemico. Bersaglia un oggetto in possesso di un nemico in linea di
+  vista (LoS): quell'oggetto si rompe immediatamente.</li><li>Alteri l'ambiente intorno a
+  te. Esegui una delle seguenti azioni: sposta un piccolo elemento di scenario (per
+  esempio un'Ark) o un segnalino oggetto libero in linea di vista (LoS) fino a gittata
+  corta dalla sua posizione attuale.<br>OPPURE<br>Scaglia un elemento di scenario piccolo
+  o medio (per esempio un'Ark o una Stasis Pod) entro gittata media e in linea di vista
+  (LoS) fino a gittata corta dalla sua posizione attuale. Se colpisce un personaggio, si
+  ferma e il bersaglio subisce un attacco con 4 dadi.</li></ol>
+artifact: >-
+  Gli oggetti con questo simbolo fanno <strong>parte di un oggetto più grande composto da
+  più segnalini</strong> e valgono di più se venduti insieme alle parti corrispondenti. Il
+  prezzo per oggetto è indicato sul retro, in base al numero di oggetti venduti
+  contemporaneamente.<br><br>Quando si gioca una campagna, i frammenti di Artefatto
+  trovati non possono essere venduti durante la campagna: tienili in tuo possesso. Non sai
+  bene perché, ma hai la sensazione che siano più potenti di quanto un semplice frammento
+  di roccia lasci intendere.
+infra-lens: >-
+  Quando viene usato, questo oggetto permette a chi lo utilizza di compiere un'azione
+  Assalto a Distanza con una qualsiasi delle sue armi, fino alla gittata indicata,
+  <strong>tracciando la linea di vista (LoS) attraverso tutte le pareti e gli altri
+  elementi di scenario</strong>.
+scramble: >-
+  <strong>Scramble:</strong> questo simbolo permette ai personaggi di arrampicarsi su
+  oggetti ed elementi di scenario.<br><br>Il numero in alto ({0}) è l'altezza o la
+  larghezza massima, in pollici, degli elementi che il personaggio può ignorare quando si
+  muove. Il personaggio può passarci sopra senza penalità, ma non può terminare il
+  movimento su di essi.<br><br>Il numero in basso ({1}) e gli altri utilizzi di questo
+  simbolo riguardano Arrampicarsi e Saltare.
+move: >-
+  Quando compie un'<strong>azione Muovere</strong>, questo personaggio può
+  <strong>muoversi di {0} casella/e in più</strong>. Resta comunque valido il limite
+  massimo di 11 caselle.
+mineral: >-
+  I <strong>minerali</strong> non hanno alcun utilizzo durante la partita, ma possono
+  essere venduti nella Fase di Commercio (Trade Phase) o combinati per creare nuove armi
+  potenti che uniscono la tecnologia dei First Born a quella galattica
+  standard.<br><br><strong>Importante!</strong> Tutti i segnalini minerale devono essere
+  rimessi nella riserva/nel sacchetto tra una partita e l'altra. Se scegli di usare un
+  minerale per fabbricare qualcosa, ma non vuoi ancora fabbricare un oggetto, annotalo
+  insieme alle tue UA per usarlo in seguito. Lo stesso vale se un segnalino minerale ti dà
+  due minerali diversi e scegli di usarne solo uno.
+free-close: >-
+  Quando questo personaggio entra in contatto con un nemico, ottiene immediatamente
+  un'<strong>azione Assalto Ravvicinato gratuita</strong>.
+na: >-
+  Questo oggetto <strong>non può essere usato nella stessa missione</strong> in cui lo
+  trovi: giralo a faccia in giù come promemoria.
+mech: >-
+  <strong>Oggetto esclusivo:</strong> quest'arma o oggetto è riservato ai personaggi di
+  classe MECH.
+aug: >-
+  <strong>Oggetto esclusivo:</strong> quest'arma o oggetto è riservato ai personaggi di
+  classe AUGMENTED.
+chit: >-
+  <strong>Oggetto esclusivo:</strong> quest'arma o oggetto è riservato ai personaggi di
+  classe CHIT.
+merg: >-
+  <strong>Oggetto esclusivo:</strong> quest'arma o oggetto è riservato ai personaggi di
+  classe MERG.
+buy-with-crystal: >-
+  Questo oggetto può essere fabbricato spendendo i minerali indicati nel suo valore di
+  acquisto, oltre a un costo in UA.<br><br>Per fabbricare <strong>{0}</strong> ti servono
+  <strong>{1}UA</strong> e <strong>{2} minerale/i:</strong>
+sell-with-crystal: >-
+  Questo oggetto può essere venduto in cambio di minerali, oltre a un valore in
+  UA.<br><br>Se vendi <strong>{0}</strong> ottieni <strong>{1}UA</strong> e <strong>{2}
+  cristallo/i:</strong>
+effortless-reload: >-
+  Quest'arma ti permette di <strong>Ricaricare con un'azione senza sforzo</strong>.
+search: >-
+  I <strong>Sensor goggles</strong> ti permettono di Cercare senza sforzo.
+stim-heal: >-
+  <strong>Medi Stim:</strong> recuperi {0} piolino/i Salute, fino al massimo della Salute
+  iniziale del personaggio.
+stim-heal-plus: >-
+  <strong>Medi Stim:</strong> recuperi {0} piolino/i Salute. In questo modo puoi superare
+  la tua Salute iniziale.
+stim-skill: >-
+  <strong>Skill Stim:</strong> recuperi {0} piolino/i Abilità, fino al massimo
+  dell'Abilità iniziale del personaggio.
+stim-skill-plus: >-
+  <strong>Skill Stim:</strong> recuperi {0} piolino/i Abilità. In questo modo puoi
+  superare la tua Abilità iniziale.
+stim-combat: >-
+  <strong>Combat Stim:</strong> compi {0} azione/i extra in questo turno.
+action-2: >-
+  <strong>Combat Stim:</strong> compi 2 azioni extra in questo turno.
+dyson-rod: >-
+  Le <strong>Dyson Rods</strong> sono usate principalmente come oggetti legati alle
+  missioni. Controlla l'obiettivo della tua missione per scoprire cosa puoi farne.
+  Altrimenti possono essere vendute dopo la missione.
+pairs: >-
+  Gli oggetti con questo simbolo possono essere usati solo in coppia, ciascuno in possesso
+  di un Trader diverso. Quando un Trader usa uno dei due oggetti, gira a faccia in giù sia
+  quello sia l'oggetto corrispondente e scambia le posizioni dei due Trader sul tabellone.
+key: >-
+  Quando si usa lo scenario di First Born, un personaggio che trasporta questo oggetto
+  <strong>può attraversare liberamente porte chiuse e bloccate</strong>, comprese le Porte
+  Nascoste. Le porte attraversate restano chiuse e/o bloccate se lo erano già.
+freeze: >-
+  Quest'arma <strong>congela il bersaglio</strong>, che salta il suo prossimo turno. Non
+  serve alcun tiro di dado. Tira {0} dado/i per i personaggi entro 1 casella e {1} dado/i
+  per quelli entro 2 caselle. Qualsiasi colpo congela anche loro, indipendentemente da
+  armatura o copertura.
+detonator: >-
+  <strong>Detonatore:</strong> da solo questo oggetto non serve a nulla: funziona solo se
+  abbinato a una o più mine. Una mina può essere lanciata o posata a terra con un'azione
+  senza sforzo. Il detonatore può essere usato in un momento successivo della partita,
+  sempre con un'azione senza sforzo. Per risolvere e scartare una mina deve essere usato
+  entro la gittata indicata (la linea di vista (LoS) non è necessaria). Se più equipaggi
+  hanno un detonatore, non fanno esplodere le mine altrui. Usa segnalini promemoria di
+  colori diversi per contrassegnare le mine che ogni equipaggio può far detonare.
+mines: >-
+  <strong>Mine:</strong> da solo questo oggetto non serve a nulla: funziona solo se
+  abbinato a un detonatore. Una mina può essere lanciata o posata a terra con un'azione
+  senza sforzo. Il detonatore può essere usato in un momento successivo della partita,
+  sempre con un'azione senza sforzo. Per risolvere e scartare una mina deve essere usato
+  entro la gittata indicata (la linea di vista (LoS) non è necessaria). Se più equipaggi
+  hanno un detonatore, non fanno esplodere le mine altrui. Usa segnalini promemoria di
+  colori diversi per contrassegnare le mine che ogni equipaggio può far detonare.
+swap: >-
+  In ogni turno, questo personaggio può spendere fino al numero di azioni indicato per
+  cedere altrettante azioni a un altro personaggio che trasporta un oggetto con questo
+  simbolo, da spendere nel suo prossimo turno.
+ammo: >-
+  Ricarica 7 <strong>piolini munizioni</strong> standard, sostituendo eventuali piolini
+  diversi sulla tua plancia.
+super-ammo: >-
+  Ricarica 7 <strong>piolini munizioni acceleranti</strong>, sostituendo eventuali piolini
+  diversi sulla tua plancia.
+objective: >-
+  <strong>Segnalino obiettivo:</strong> se i tuoi obiettivi richiedono di trovare oggetti
+  specifici della tua storia, anziché armi o altro equipaggiamento esistente, il gioco
+  include a questo scopo dei segnalini obiettivo che possono essere trasportati
+  normalmente.<br><br>I segnalini obiettivo non possono essere rotti né distrutti.
+auto-close-hit: >-
+  Quest'arma si usa nell'Assalto Ravvicinato. Invece di tirare i dadi, infligge <strong>un
+  singolo colpo automatico</strong>.
+ignore-armour: >-
+  L'armatura fisica <strong>non può annullare</strong> i colpi di quest'arma.
+ignore-shield: >-
+  L'armatura a scudo <strong>non può annullare</strong> i colpi di quest'arma.
+breach: >-
+  <strong>Laser Cutter:</strong> quando si usano le regole per le porte, permette a un
+  personaggio di sbloccare e aprire una porta bloccata a contatto di base.
+grenade-launcher: >-
+  Invece di sparare normalmente, un'azione Assalto a Distanza con quest'arma può essere
+  usata per <strong>sparare un segnalino granata fino a gittata media</strong> anziché
+  corta.
+timewarp: >-
+  <strong>Reazione:</strong> usa la Timewarp Grenade subito dopo l'attivazione di un
+  personaggio entro gittata corta e in linea di vista (LoS). Tira un dado combattimento.
+  Con un colpo, annulla completamente l'effetto delle ultime due azioni del bersaglio, che
+  resta comunque contrassegnato come attivato. Con un risultato vuoto o un misfire,
+  annulla solo la sua azione più recente. Dopo l'uso, contrassegna il tuo personaggio con
+  un segnalino promemoria: perderà un'azione nel suo prossimo turno.
+ammo-returns: >-
+  I proiettili standard sparati da quest'arma che <strong>mancano il bersaglio ritornano
+  nell'arma</strong> (le munizioni acceleranti vengono scartate normalmente). Quando
+  spari, rimuovi i piolini munizioni come di consueto, ma tienili da parte finché non tiri
+  i dadi. Per ogni punto danno inflitto scarta un piolino, fino al numero messo da parte.
+  Se restano dei piolini, rimettili sulla tua plancia. Che siano stati inflitti danni o
+  no, se previsto devi comunque aggiungere un piolino all'indicatore di Ostilità
+  (Hostility Tracker).
+caaligorn: >-
+  <strong>Caaligorn's Rifle:</strong> questo oggetto può essere ottenuto solo disarmando
+  Caaligorn.
+fire: >-
+  Dopo aver risolto un attacco con quest'arma, metti un numero di <strong>segnalini
+  fuoco</strong> pari ai colpi messi a segno (indipendentemente dai danni inflitti)
+  accanto al bersaglio o sulla sua plancia. In ogni Fase di Valutazione (Assessment Phase)
+  il bersaglio rimuove un segnalino fuoco e perde un punto Salute.<br><br>Un personaggio
+  non può avere più di 3 segnalini fuoco. Mentre è a terra può spendere un'azione per
+  rimuovere un segnalino fuoco.<br><br>Purge e Macchine rimuovono automaticamente un
+  segnalino fuoco ogni volta che compiono <strong>qualsiasi</strong> azione.
+bomb: >-
+  Gli oggetti con questo simbolo possono essere posati a terra e <strong>armati spendendo
+  un'azione</strong>. Metti sul segnalino il numero di segnalini promemoria indicato.
+  Rimuovine uno in ogni Fase di Valutazione (Assessment Phase). <strong>Quando viene
+  rimosso l'ultimo, il segnalino esplode</strong>. Questi segnalini hanno un raggio più
+  ampio: il quarto numero colpisce i bersagli entro 3 caselle.<br><br>Finché ci sono
+  segnalini promemoria sul segnalino, il Trader che lo ha armato può <strong>farlo
+  detonare con un'azione senza sforzo, oppure spendendo un piolino Abilità</strong> al di
+  fuori del proprio turno.
+toxic: >-
+  Dopo aver risolto un attacco con quest'arma, metti un numero di <strong>segnalini
+  veleno</strong> pari ai colpi messi a segno (indipendentemente dai danni inflitti)
+  accanto al bersaglio o sulla sua plancia. In ogni Fase di Valutazione (Assessment Phase)
+  il bersaglio rimuove un segnalino veleno e perde un punto Salute. Un personaggio non può
+  avere più di 3 segnalini veleno.<br><br>Purge e Macchine non ricevono segnalini
+  veleno.<br><br>Qualsiasi oggetto che fa recuperare Salute può essere usato per rimuovere
+  invece segnalini veleno.
+scythe: >-
+  Quest'arma può essere usata per compiere attacchi di Assalto Ravvicinato contro
+  personaggi in <strong>caselle adiacenti in diagonale</strong>, o entro 1 pollice se si
+  usano le misure.
+ff: ff
+data: >-
+  Questo oggetto può <strong>immagazzinare segnalini dati</strong> fino al limite
+  indicato. Le missioni specificano come e dove raccoglierli. Salvo diversa indicazione, i
+  segnalini dati possono essere venduti per 2UA ciascuno.
+gear: >-
+  Questo Trader può <strong>eliminare un inceppamento (Clear a Jam)</strong> come azione
+  senza sforzo.
+fuel: >-
+  Questo oggetto ha <strong>utilizzi limitati</strong>, in questo caso {0} utilizzo/i.
+  Tienine traccia con dei piolini neri nella traccia munizioni sotto il simbolo. Ogni
+  volta che l'oggetto viene usato bisogna rimuovere un piolino. Quando non restano
+  piolini, l'oggetto non può più essere usato per il resto della missione.
+repair-2: >-
+  Questo personaggio può usare l'abilità <strong>Repair (fino al livello 2)</strong>
+  spendendo un piolino Abilità.<ol><li>Compi un'azione Riparare o Eliminare un
+  inceppamento su te stesso o su qualsiasi altro personaggio o equipaggiamento a contatto
+  di base, aggiungendo un colpo automatico al tiro.</li><li>Puoi applicare tre punti
+  Riparazione a te stesso o a qualsiasi oggetto o macchina a contatto di base.</li></ol>
+special-armour: >-
+  Il numero nero è il normale valore di armatura fisica del personaggio, ma i numeri verdi
+  <strong>estendono questa protezione anche ai personaggi alleati</strong> entro 1 e 2
+  caselle, a meno che il loro valore di armatura non sia migliore.
+triple-charge: >-
+  Quest'arma attraversa i nemici e si risolve contro tutti i bersagli (amici o nemici)
+  lungo una linea retta scelta a partire dal tiratore, usando il valore della gittata
+  corrispondente. Gli elementi di scenario bloccano l'attacco normalmente.
+symbiote: >-
+  I personaggi con questo simbolo sono <strong>legati in simbiosi</strong>. Quando un
+  personaggio con questo simbolo sostituisce un inserto danni o viene sconfitto, lo stesso
+  effetto si applica a tutti gli altri personaggi in gioco con questo simbolo.
+fear: >-
+  Se quest'arma colpisce, il bersaglio riceve un <strong>segnalino
+  Paura.</strong><br><br>Quando un personaggio contrassegnato da un segnalino Paura si
+  attiva, non esegue normalmente le sue azioni. Deve invece spendere <strong>tutte le sue
+  azioni</strong> per Muoversi il più lontano possibile da qualsiasi nemico, provocando
+  attacchi di opportunità se è ingaggiato.<br><br>Quando si attivano, i Trader possono
+  spendere un piolino Abilità per rimuovere un segnalino Paura e svolgere il turno
+  normalmente.<br><br>I Capitani sono temprati dalla battaglia e possono calmare i
+  compagni. Un Capitano può spendere un'azione per rimuovere un segnalino Paura da sé
+  stesso o da un altro membro entro gittata corta e in linea di vista (LoS).
+ignore-knowledge: >-
+  I personaggi in possesso di un oggetto con questo simbolo <strong>ignorano gli effetti
+  del dado Conoscenza (Knowledge Die)</strong> applicati dagli attacchi dei First Born.
+effortless-armour: >-
+  Questa armatura può essere indossata o tolta con un'azione senza sforzo. Se viene tolta
+  per compiere un attacco (per esempio quando il Recoil Custom Headgear viene lanciato
+  contro un nemico), il segnalino può essere rimesso direttamente nello spazio armatura
+  senza un'azione separata per indossarla.
+hover: >-
+  Questo personaggio può fluttuare sopra il terreno, con i seguenti vantaggi: <ul><li>Può
+  muoversi come se avesse la capacità Scramble</li><li>Ignora il primo colpo di qualsiasi
+  attacco di opportunità contro di lui.</li></ul><br><br>Non può essere messo a terra.
+  Resta comunque soggetto alle altre parti di una regola che normalmente lo metterebbe a
+  terra.
+supply-drop: >-
+  I segnalini bianchi possono essere richiesti come <strong>lanci di rifornimenti (supply
+  drops)</strong>. Possono entrare in gioco tramite le carte Evento o Persuadendo i PNG
+  con questo simbolo.<br><br>I lanci di rifornimenti possono essere richiesti solo una
+  volta per fascia di Ostilità, a partire da quando l'Ostilità è a Wake Protocols o
+  superiore.<br><br>Quando viene richiesto un lancio di rifornimenti, scegli a caso 2
+  segnalini standard e 4 segnalini nano. Il giocatore che lo ha richiesto sceglie poi un
+  punto del tabellone in cui farlo arrivare. Tira per la dispersione da quel punto per
+  determinare dove atterra effettivamente. I personaggi in quella casella vengono spinti
+  di lato e messi a terra.
+blue-armour: >-
+  Aggiungi <strong>{0} piolino/i blu</strong> alla plancia di combattimento all'inizio di
+  ogni missione. Rappresentano scudi energetici che attenuano la potenza degli attacchi
+  nemici.<br><br>Se hai dei piolini scudo blu, il primo punto danno di ogni attacco contro
+  di te rimuove un piolino scudo blu invece di un piolino Salute. I danni rimanenti si
+  subiscono normalmente.
+blue-armour-regen: >-
+  Aggiungi <strong>{0} piolino/i scudo blu</strong> alla plancia di combattimento
+  all'inizio di ogni missione.<br><br>In ogni round in cui spendi dei piolini Scudo, metti
+  il segnalino corrispondente sulla tua scheda Trader con il lato barrato verso l'alto.
+  Finché è in quella posizione, lo scudo non può essere ripristinato. In ogni round in cui
+  lo scudo non viene usato, il segnalino può essere girato. In ogni Fase di Valutazione
+  (Assessment Phase) in cui il segnalino mostra il lato non barrato, ripristina un piolino
+  scudo blu sulla plancia, fino al massimo.
+interrupt: >-
+  Una volta per round, un Trader con questo oggetto può <strong>interrompere il turno di
+  un nemico</strong>, prima o dopo un'azione, o a metà azione nel caso di un Movimento,
+  per <strong>compiere un attacco a distanza gratuito</strong> con quest'arma contro quel
+  nemico. Se si trova su un oggetto di utilità, usa l'azione gratuita concessa
+  dall'oggetto, che quindi non deve essere già stata usata in questo round.
+true-born: >-
+  Quando il True Born viene risvegliato, prendi a caso due <strong>segnalini
+  equipaggiamento True Born</strong>: uno piccolo e uno grande. Mettili negli spazi della
+  scheda del personaggio True Born. Il True Born non userà questi oggetti, ma i Trader
+  possono prenderli se viene sconfitto.
+joined: >-
+  Se le statistiche di un'arma sono unite da una linea, le due tracce munizioni sono
+  considerate un'<strong>unica fila da 10 munizioni</strong>.
+backpack-all: >-
+  <strong>Zaini:</strong> gli oggetti contenitore con questo simbolo possono contenere
+  <strong>qualsiasi oggetto</strong> che normalmente potrebbe essere trasportato nel tuo
+  vassoio equipaggiamento.<br><br>Gli oggetti al loro interno non possono essere usati:
+  prima devono essere tirati fuori. Gli altri effetti continuano ad applicarsi, per
+  esempio i Purge spiders che esplodono mentre sono nel tuo zaino!<br><br>I Trader possono
+  spendere un'azione per aggiungere, rimuovere o scambiare un numero qualsiasi di oggetti
+  tra il vassoio equipaggiamento e il contenitore.<br><br>Quando si Cerca, gli oggetti
+  possono essere liberamente aggiunti o rimossi dal contenitore come parte della stessa
+  azione, come di consueto.
+backpack-nano: >-
+  <strong>Bandoliere:</strong> gli oggetti contenitore con questo simbolo sono pensati per
+  accedere facilmente a oggetti come munizioni, granate e stim. Possono essere usati in
+  aggiunta ad altri oggetti di utilità, ma al loro interno si possono mettere solo piccoli
+  oggetti "nano".<br><br>I Trader possono spendere un'azione per aggiungere, rimuovere o
+  scambiare un numero qualsiasi di oggetti tra il vassoio equipaggiamento e il
+  contenitore.<br><br>Quando si Cerca, gli oggetti possono essere liberamente aggiunti o
+  rimossi dal contenitore come parte della stessa azione, come di consueto.
+belt: >-
+  Ogni Trader può avere solo una plancia di ciascun tipo. I piccoli contenitori hanno
+  questo simbolo: significa che <strong>non contano ai fini di questo limite</strong> e
+  possono essere usati insieme ad altro equipaggiamento di utilità.
+weapon-mount: >-
+  <strong>Supporto per armi:</strong> gli oggetti contenitore con questo simbolo
+  permettono di accedere rapidamente alle armi pesanti. Possono contenere un solo
+  segnalino equipaggiamento di qualsiasi dimensione.<br><br>I segnalini si spostano dentro
+  e fuori dal contenitore come per uno zaino e non possono essere usati finché si trovano
+  al suo interno.<br><br>I Trader con un supporto per armi possono però usare un'azione
+  senza sforzo per portare l'oggetto in posizione, potendolo così usare come se fosse nel
+  loro vassoio equipaggiamento per tutte le altre azioni compiute in quel turno.
+ammo-box: >-
+  <strong>Ammo box:</strong> questo oggetto contiene due scorte di munizioni. Al primo
+  utilizzo il segnalino viene girato, al secondo viene scartato. Se alla fine di una
+  missione questo oggetto non è ancora stato scartato, viene riempito automaticamente e
+  messo a faccia in su nella missione successiva.
+ammo-7: >-
+  <strong>Segnalino munizioni:</strong> si può ricaricare solo se il personaggio possiede
+  un segnalino munizioni e non è ingaggiato con un nemico.<br><br>Quando ricarichi,
+  aggiungi alla tua plancia il numero di piolini munizioni indicato sul segnalino, fino al
+  massimo.
+ammo-d6: >-
+  <strong>Munizioni sfuse:</strong> il termine "D6" indica un dado a sei facce.
+  <strong>Tira il dado Fortuna (Chance Die)</strong> per vedere quante munizioni recuperi
+  con questo segnalino.
+credits: >-
+  <strong>Data Credits:</strong> l'equipaggiamento non da combattimento non si usa durante
+  la missione, ma è molto utile per commerciare e per la manutenzione della tua nave a
+  missione conclusa.
+hack: >-
+  <strong>Hack:</strong> quando si usano le regole per le porte, permette a un personaggio
+  di usare un'azione per violare una porta entro la gittata e aprirla o chiuderla (la
+  linea di vista (LoS) non è necessaria).
+raw-blue: >-
+  <strong>Raw Blue:</strong> è la fonte di energia unica che alimenta i Purge. Normalmente
+  si disperde quando un Purge muore, ma può essere catturata in una Energy Flask da
+  vendere al mercato nero.<br><br>Il prezzo di vendita è indicato come "SP" (speciale).
+  Per determinarne il valore, tira il dado Fortuna (Chance
+  Die):<ul><li><strong>1-2</strong> Riesci a fare una vendita veloce e guadagni
+  2UA.</li><li><strong>3-5</strong> Trovi un acquirente affidabile e guadagni
+  5UA.</li><li><strong>6</strong> Trovi qualcuno che muore dalla voglia di averlo e
+  guadagni ben 9UA.</li></ul>Dopo aver tirato il dado non sei obbligato a vendere il Raw
+  Blue: puoi scegliere di tenerlo e cercare un affare migliore nella prossima Fase di
+  Commercio (Trade Phase). Ricorda solo che occuperà spazio prezioso nella tua stiva, e
+  che i soldi potrebbero servirti prima di quanto pensi!
+dangerous: >-
+  <strong>Pericolosa:</strong> dopo lo sparo, chi la usa subisce un attacco con un numero
+  di dadi combattimento pari al numero nel simbolo.
+ship-parts: >-
+  <strong>Pezzi della nave:</strong> i pezzi della nave possono essere spesi nella Fase di
+  Manutenzione (Maintenance Phase) per effettuare il numero di riparazioni indicato sul
+  segnalino, sullo stesso sistema o su sistemi diversi.
+tech-pack: >-
+  <strong>Tech pack:</strong> permette a un personaggio Tech o Macchina di aggiungere un
+  dado a un tiro di Riparazione.<br><br>Tutti gli oggetti riparabili richiedono di
+  spendere un certo numero di punti Riparazione. Per gli obiettivi di missione il numero è
+  specificato nel briefing; negli altri casi usa i seguenti
+  valori:<ul><li><strong>Segnalini equipaggiamento:</strong> 1 punto
+  Riparazione</li><li><strong>Console:</strong> 3 punti
+  Riparazione</li><li><strong>Personaggi Macchina sconfitti:</strong> 5 punti Riparazione
+  (una volta riparati, rimettili in piedi con 1 Salute)</li><li><strong>Personaggi
+  Macchina danneggiati:</strong> 1 punto Riparazione per ogni punto Salute</li></ul>Per
+  compiere un'azione Riparare, il personaggio deve essere a contatto con ciò che va
+  riparato e non a contatto con nemici. Per gli oggetti, il personaggio deve possederli o
+  essere a contatto con il personaggio che li possiede.<br><br>Tira un dado combattimento.
+  Ogni colpo ti permette di applicare 1 punto Riparazione. Se non basta a riparare
+  completamente l'equipaggiamento, mettici sopra un segnalino promemoria per tenere
+  traccia dei punti Riparazione.<br><br>Salvo diversa indicazione, un personaggio Macchina
+  non può compiere un'azione Riparare su sé stesso.
+scatter-core: >-
+  Quest'arma <strong>disperde il bersaglio</strong>, senza consentire attacchi di
+  opportunità. Non serve alcun tiro di dado. Il bersaglio può essere disperso attraverso
+  una parete o un elemento di scenario, ma non può terminare il movimento sopra di
+  esso.<br><br>Non può essere disperso fuori dal tabellone, ma può finire a mezz'aria se
+  si usa uno scenario a più livelli: in tal caso cade dall'altezza in cui si
+  trova.<br><br>Tira {0} dado/i come indicato per ogni personaggio entro una casella e {1}
+  dado/i per ogni personaggio entro due caselle. Qualsiasi colpo disperde anche loro. Nota
+  che può essere usato anche su un personaggio alleato.<br><br>Per disperdere un oggetto o
+  un personaggio, tira il <strong>dado Fortuna (Chance Die)</strong>. L'oggetto o il
+  personaggio si sposta dalla sua posizione attuale del numero di caselle e nella
+  direzione indicati sul dado.
+jam: >-
+  Tutti i personaggi entro gittata corta dal bersaglio, indipendentemente da linea di
+  vista (LoS), armatura o copertura, <strong>non possono compiere azioni Assalto a
+  Distanza in questo round</strong>. Non serve alcun tiro di dado.
+time-pulse: >-
+  Quest'arma <strong>congela il bersaglio</strong>, che salta il suo prossimo turno. Non
+  serve alcun tiro di dado. Tira i dadi indicati per i personaggi entro 1 e 2 caselle.
+  Qualsiasi colpo congela anche loro, indipendentemente da armatura o copertura.
+cannot-reload: >-
+  Quest'arma <strong>non può essere Ricaricata</strong> durante la partita: si Ricarica
+  solo tra una missione e l'altra.
+mothers-venom: >-
+  <strong>The Mother's Venom:</strong> la Mother ha due sezioni staccabili nella parte
+  superiore della scheda dei Gatherers, che rappresentano varie parti preziose del suo
+  corpo. Se la Mother viene sconfitta, queste vengono lasciate a terra dove è caduta (con
+  il lato rosso o giallo in vista a seconda che al momento della morte stesse usando o
+  meno le statistiche Charged).<br><br>I Trader possono raccoglierle e venderle nella Fase
+  di Commercio (Trade Phase).<br><br>In alternativa, se un Trader raccoglie entrambi gli
+  oggetti, può combinarli nel Mother's Venom, un'arma incredibilmente potente. Questo si
+  può fare solo presso la <strong>stazione commerciale Giger's Emporium</strong> e costa
+  20UA oltre alla consegna dei due oggetti.
+burst: >-
+  Puoi aggiungere un numero qualsiasi di dadi combattimento al tuo attacco,
+  <strong>spendendo un piolino munizioni in più</strong> per ciascuno.
+flash: >-
+  Questo oggetto si lancia come una granata. Tutti i personaggi entro 1 casella dal punto
+  di detonazione vengono <strong>messi a terra</strong> e perdono un'azione nel loro
+  prossimo turno (contrassegnali con un segnalino promemoria). I personaggi entro 2
+  caselle non vengono messi a terra, ma perdono comunque un'azione nel loro prossimo
+  turno.
+mission-key: >-
+  Un personaggio che trasporta questo oggetto può <strong>attraversare liberamente porte
+  chiuse e bloccate</strong>. Le porte attraversate restano chiuse e/o bloccate se lo
+  erano già. Questo oggetto funziona solo nella missione in cui viene trovato.
+rock: >-
+  Questo oggetto si usa per le ricompense delle missioni: puoi <strong>trasportare un
+  sacco di soldi in poco spazio!</strong>
+heal-2: >-
+  Quando viene attivato, questo oggetto aggiunge 2 piolini Salute. Un personaggio può così
+  superare la sua Salute iniziale, purché ci sia spazio sulla plancia.
+impervious-1: >-
+  Questo personaggio può usare l'abilità <strong>Impervious (fino al livello
+  1)</strong>.<ol><li><strong>Reazione:</strong> usala quando un'altra regola o abilità ti
+  fa perdere delle azioni o saltare il prossimo turno. Ignora l'effetto.</li></ol>
+purge-tokens: >-
+  I <strong>Rogue Purge</strong> hanno a disposizione una vasta gamma di equipaggiamento
+  nuovo di zecca ed esclusivo: i segnalini verde acqua. Questo equipaggiamento rappresenta
+  oggetti che hanno fabbricato unendo la tecnologia dei Purge a normali attrezzature da
+  combattimento, spesso innestandoli fisicamente sul proprio corpo.<br><br><strong>Questi
+  oggetti non possono essere trovati né acquistati.</strong> Nella Fase di Commercio
+  (Trade Phase) il giocatore visita invece la propria Officina, dove può combinare dei
+  segnalini per creare uno dei nuovi oggetti Purge. Gli <strong>ingredienti</strong> sono
+  indicati sul retro del segnalino.
+ammo-21: >-
+  <strong>Purge Ammo Module:</strong> questo oggetto contiene tre scorte di munizioni. Al
+  primo utilizzo il segnalino viene ruotato in modo che il 14 sia in alto. Al secondo
+  viene ruotato in modo che il 7 sia in alto, al terzo viene scartato. Se alla fine di una
+  missione della campagna questo oggetto non è ancora stato scartato, viene riempito
+  automaticamente e messo a faccia in su nella missione successiva.
+port: >-
+  <strong>Matter Tagger:</strong> questo oggetto teletrasporta il carico sulla tua nave.
+  Quando Cerchi in una cassa, prendi tutto il contenuto e mettilo direttamente nella stiva
+  della tua nave. Gli oggetti che non ci stanno vengono scartati.
+size: Dimensione del segnalino
+nano: Nano
+sm: Piccolo
+md: Medio
+lg: Grande
+xl: Molto grande
+umd: Zaini/cinture
+ulg: Equipaggiamento da combattimento pesante
+color: Colore del segnalino
+blue: Blu
+yellow: Giallo
+orange: Arancione
+purple: Porpora
+violet: Viola
+green: Verde
+lime: Lime
+brown: Marrone
+white: Bianco
+teal: Verde acqua
+grapple: >-
+  La <strong>Grapple Gun</strong> può sparare scartando un segnalino <strong>nano
+  rampino</strong>. Scegli un punto bersaglio in linea di vista (LoS) ed entro la gittata
+  indicata sull'arma. Metti il tuo Trader in quella posizione, ignorando gli attacchi di
+  opportunità, i cambi di altezza e gli elementi di scenario lungo il percorso.
+stim-vest: >-
+  <strong>Stim vest:</strong> quando questo oggetto viene girato, fornisce tutti i
+  benefici indicati sul retro. Il personaggio, però, perde automaticamente un punto Salute
+  in ogni successiva Fase di Valutazione (Assessment Phase) finché non viene sconfitto.
+  Finché l'armatura è attiva, non può usare stim di alcun tipo né oggetti che fanno
+  recuperare Salute. Se il personaggio viene poi rianimato, gli effetti non si applicano
+  più.
+cuffs: >-
+  Gli oggetti con questo simbolo possono essere usati per <strong>immobilizzare</strong>
+  un altro personaggio. Può far parte di un obiettivo di missione, oppure potresti voler
+  catturare un Trader nemico per chiedere un riscatto al suo Capitano!<br><br>Puoi tentare
+  di ammanettare un nemico a contatto di base con un'<strong>azione Persuadere</strong>. I
+  Trader nemici usano la propria statistica Abilità come valore di Persuasione per
+  contrastare il tentativo. I PNG senza una statistica di Persuasione non possono essere
+  ammanettati.<br><br>Se il tentativo riesce, metti questo segnalino sulla scheda del
+  bersaglio. Finché resta lì e un Trader dell'equipaggio di chi lo ha catturato è a
+  contatto con il prigioniero, questi non può compiere azioni né usare Abilità. Viene
+  spostato insieme a chi lo ha catturato. Quando si attiva può solo tentare di fuggire.
+  Tira un numero di dadi pari alla statistica Abilità o al valore di ASSALTO RAVVICINATO,
+  a seconda di quale sia più alto. Aggiungi al tiro eventuali valori MASSIVE. Se il
+  risultato supera il numero nel simbolo delle manette, scarta il segnalino. Il
+  personaggio può agire normalmente nel round successivo.<br><br>Se in qualsiasi momento
+  il prigioniero e chi lo ha catturato non sono a contatto, il prigioniero può compiere un
+  solo Movimento per turno oltre al tentativo di fuga.<br><br>I PNG prigionieri portati su
+  una nave in manette non si uniscono all'equipaggio di chi li ha catturati.
+flame-fuel: >-
+  Quest'arma può sparare fino a gittata corta. I suoi attacchi si risolvono come quelli di
+  un'arma esplosiva, ma puoi scegliere il punto bersaglio senza tirare. Gli attacchi
+  seguono le regole per il <strong>fuoco</strong>.<br><br>Per sparare con quest'arma
+  servono segnalini carburante. Uno di questi deve essere ruotato ogni volta che si spara.
+  Non usa piolini munizioni, ma se è il primo sparo del round bisogna comunque aggiungere
+  un piolino all'indicatore di Ostilità (Hostility Tracker).
+armour-re-roll: >-
+  Il personaggio può costringere un nemico a ritirare un solo dado di qualsiasi attacco
+  contro di lui, a meno che l'attacco non ignori l'armatura.
+stun: >-
+  Quando quest'arma dovrebbe infliggere danni, assegna invece altrettanti segnalini
+  stordimento. Purge, Rogue Purge, First Born, Macchine e personaggi che indossano
+  un'armatura a scudo non possono ricevere segnalini stordimento e <strong>l'arma non ha
+  effetto</strong> su di loro.<br><br>Un personaggio con più segnalini stordimento che
+  azioni viene messo a terra.<br><br>I personaggi possono spendere un'azione o un piolino
+  Abilità per rimuovere un segnalino stordimento. Non possono compiere altre azioni né
+  usare Abilità finché i segnalini non vengono rimossi.<br><br>All'inizio della loro
+  attivazione, i personaggi Massive rimuovono un numero di segnalini stordimento pari al
+  loro valore Massive.
+trading-posts: Stazioni commerciali
+welcome-trader: >-
+  Benvenuto Trader!<br><br>La galassia ospita un'enorme varietà di stazioni commerciali, e
+  non tutti i negozi vendono ogni oggetto che desideri. Dopo ogni partita dovrai scegliere
+  una (e una sola) stazione commerciale da visitare.<br><br>Quale negozio vuoi visitare
+  oggi?
+bs-mart: BS-Mart General Store
+bs-mart-info: >-
+  Qualunque stazione commerciale tu scelga, puoi <strong>sempre visitare anche</strong> il
+  General Store. Il General Store vende oggetti di ogni tipo con un costo fino a 4UA.
+ucp: Up Close & Personnel
+ucp-info: >-
+  Up Close & Personnel vende <strong>armi da assalto ravvicinato (Close Assault)</strong>
+  con un costo di <strong>5-9 UA</strong>. Ogni arma da assalto ravvicinato con un prezzo
+  di acquisto di 5-9UA che vendi mentre visiti Up Close & Personnel ti frutta un bonus di
+  1UA per oggetto.
+claw-store: Claw Store
+claw-store-info: >-
+  Claw Store vende <strong>armi da assalto a distanza (Ranged Assault)</strong> con un
+  costo di <strong>5-9 UA</strong>. Ogni arma da assalto a distanza con un prezzo di
+  acquisto di 5-9UA che vendi mentre visiti Claw Store ti frutta un bonus di 1UA per
+  oggetto.
+armourote: Armourote
+armourote-info: >-
+  Armourote vende <strong>armature</strong> con un costo di <strong>5-9 UA</strong>. Ogni
+  armatura con un prezzo di acquisto di 5-9UA che vendi mentre visiti Armourote ti frutta
+  un bonus di 1UA per oggetto.
+tech-noir: Tech Noir
+tech-noir-info: >-
+  Tech Noir vende <strong>oggetti speciali</strong> con un costo di <strong>5-9
+  UA</strong>. Ogni oggetto speciale con un prezzo di acquisto di 5-9UA che vendi mentre
+  visiti Tech Noir ti frutta un bonus di 1UA per oggetto.
+giger: Giger's Emporium
+giger-info: >-
+  Giger's Emporium vende <strong>oggetti di ogni tipo</strong> con un costo di <strong>10
+  UA o più</strong>. Ogni oggetto raro o con un prezzo di acquisto di 10UA o più che vendi
+  mentre visiti Giger's Emporium ti frutta un bonus di 1UA per oggetto.
+workshop: L'Officina
+workshop-info: >-
+  L'Officina è <strong>accessibile solo agli equipaggi Rogue Purge</strong> e permette
+  loro di fabbricare oggetti. Gli <em>ingredienti</em> necessari sono elencati sull'altro
+  lato. Tutti gli oggetti Purge possono essere venduti come se fossero Raw Blue.

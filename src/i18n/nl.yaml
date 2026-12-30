@@ -36,23 +36,25 @@ range: Bereik
 buy-me-a-coffee: Trakteer mij op een koffie
 copyright: "All designs &copy; Battle Systems &#8482; 2022."
 this-is-free: >-
-  Dit is een onofficiële Core Space App, het is volledige gratis en zal dat
-  altijd zijn.
+  Dit is een onofficiële Core Space App, het is volledig gratis en zal dat altijd zijn.
 lang: Taal
 en: English
 nl: Nederlands
 fr: Français
 de: Deutsch
+it: Italiano
+es: Español
 translated-by: Vertaald door
 about-me: >-
-  Hallo! Mijn naam is Nico en ik ben grote fan van Core Space. Sinds ik het voor het eerst zag op 
-  <a href=\"https://www.orderofgamers.com/games/core-space/\" target=\"_blank\">the Esoteric Order 
-  of Gamers</a>, was ik verkocht. Ik kocht de core game en alle beschikbare uitbreidingen. 
-  In 2020 backte ik de First Born kickstarter en ook daar ging ik \"all-in\" 😋.<br><br>In 
-  2022 bood ik me aan om First Born te demonstreren op Spiel in Essen, Duitsland en was ik bij de 
-  gelukkige die geselecteerd werden. Ik heb twee dagen demo gegeven en mocht samenwerken met Colin, 
-  Steward en Simon. Na Essen kreeg ik het idee om een Core Space App te maken waar spelers 
-  informatie kunnen opzoeken over de tokens die ze vonden in het spel.
+  Hallo! Mijn naam is Nico en ik ben grote fan van Core Space. Sinds ik het voor het eerst
+  zag op <a href="https://www.orderofgamers.com/games/core-space/" target="_blank">the
+  Esoteric Order of Gamers</a>, was ik verkocht. Ik kocht de core game en alle beschikbare
+  uitbreidingen. In 2020 backte ik de First Born kickstarter en ook daar ging ik "all-in"
+  😋.<br><br>In 2022 bood ik me aan om First Born te demonstreren op Spiel in Essen,
+  Duitsland en was ik bij de gelukkigen die geselecteerd werden. Ik heb twee dagen demo
+  gegeven en mocht samenwerken met Colin, Steward en Simon. Na Essen kreeg ik het idee om
+  een Core Space App te maken waar spelers informatie kunnen opzoeken over de tokens die
+  ze vinden in het spel, met een gedetailleerde uitleg over de symbolen.
 s: Kort
 m: Medium
 l: Lang
@@ -135,13 +137,12 @@ phase: >-
   waarbij ze door muren en andere terrein mogen bewegen, maar kunnen hun actie
   daar niet eindigen.
 re-roll: >-
-  Je mag een enkele <strong>een enkele dobbelsteen opnieuw rollen</strong> bij
-  iedere aanval met dit wapen. Als dit icoon niet op een wapen staat (bijv.
-  Target Laser) dan mag je dit toepassen op één (ranged) wapen van dit personage
-  - plaats beide fiches naast mekaar in het dashboard.
+  Je mag <strong>een enkele dobbelsteen opnieuw rollen</strong> bij iedere aanval met dit
+  wapen. Als dit icoon niet op een wapen staat (bijv. Target Laser) dan mag je dit
+  toepassen op één (ranged) wapen van dit personage - plaats beide fiches naast mekaar in
+  het dashboard.
 re-roll-ranged: >-
-  Je mag een enkele <strong>een enkele dobbelsteen opnieuw rollen</strong> bij
-  een afstandsaanval.
+  Je mag <strong>een enkele dobbelsteen opnieuw rollen</strong> bij een afstandsaanval.
 throw: >-
   Je kan dit item <strong>gooien</strong> als een <strong>moeiteloze</strong> actie. 
   Om een item te gooien heb je LoS nodig op je doelwit, en de meeste items kunnen 
@@ -155,37 +156,30 @@ throw: >-
   kunnen gaan</strong> als je 2 Misfire resultaten gooit. Draai het fiche in dat
   geval om.
 grenade: >-
-  <strong>Ontploffingswapens</strong> raken niet alleen het doelwit, maar ook
-  iedereen in de omliggende vakjes - je kan deze ook gewoon op de vloer gooien
-  ipv een personage.<br><br> Wanneer je een granaat gooit, bepaal dan eerst de
-  oorsprong van de ontploffing. Kies een doel-vak  of personage binnen bereik en
-  LoS zoals gewoonlijk en roll de blauwe dobbelsteen als volgt: <ul><li>Eén of
-  meer hits: Je raakt het doelwit.</li><li>Blanco/Geen hits: Je mist - de
-  oorsprong van de ontploffing is één vak verder van je doelwit, jij kiest in
-  welke richting.</li> <li>Misfire: Je hebt het verknoeit - de oorsprong van de
-  ontploffing zijn vakjes verder van je doelwit, jij kiest in welke
-  richting.</li></ul> Eenmaal de oorsprong bepaalt is, rol je met de aanval
-  dobbelstenen voor ieder doelwit geraakt door de ontploffing.
-  <br><br><strong>{0} dobbelste(e)n(en)</strong> op het doelwit.
-  <br><br><strong>{1} dobbelste(e)n(en)</strong> op personages in de acht vakjes
-  naast het  doelwit. <br><br><strong>{2} dobbelste(e)n(en)</strong> op
-  personages in de zestien vakjes twee  vakjes naast het doelwit.
+  <strong>Ontploffingswapens</strong> raken niet alleen het doelwit, maar ook iedereen in
+  de omliggende vakjes - je kan deze ook gewoon op de vloer gooien ipv een
+  personage.<br><br> Wanneer je een granaat gooit, bepaal dan eerst de oorsprong van de
+  ontploffing. Kies een doel-vak of personage binnen bereik en LoS zoals gewoonlijk en
+  roll de blauwe dobbelsteen als volgt: <ul><li>Eén of meer hits: Je raakt het
+  doelwit.</li><li>Blanco/Geen hits: Je mist - de oorsprong van de ontploffing is één vak
+  verder van je doelwit, jij kiest in welke richting.</li> <li>Misfire: Je hebt het
+  verknoeid - de oorsprong van de ontploffing is tot twee vakjes verder van je doelwit, de
+  speler van het doelwit kiest in welke richting (of de eerste speler als het doelwit een
+  NPC was).</li></ul> Eenmaal de oorsprong bepaald is, rol je met de aanval dobbelstenen
+  voor ieder doelwit geraakt door de ontploffing. <br><br><strong>{0}
+  dobbelste(e)n(en)</strong> op het doelwit. <br><br><strong>{1}
+  dobbelste(e)n(en)</strong> op personages in de acht vakjes naast het doelwit.
+  <br><br><strong>{2} dobbelste(e)n(en)</strong> op personages in de zestien vakjes twee
+  vakjes naast het doelwit.
 explode: >-
-  <strong>Ontploffingswapens</strong> raken niet alleen het doelwit, maar ook
-  iedereen in de omliggende vakjes - je kan deze ook gewoon op de vloer gooien
-  ipv een personage.<br><br> Wanneer je een granaat gooit, bepaal dan eerst de
-  oorsprong van de ontploffing. Kies een doel-vak  of personage binnen bereik en
-  LoS zoals gewoonlijk en roll de blauwe dobbelsteen als volgt: <ul><li>Eén of
-  meer hits: Je raakt het doelwit.</li><li>Blanco/Geen hits: Je mist - de
-  oorsprong van de ontploffing is één vak verder van je doelwit, jij kiest in
-  welke richting.</li> <li>Misfire: Je hebt het verknoeit - de oorsprong van de
-  ontploffing zijn vakjes verder van je doelwit, jij kiest in welke
-  richting.</li></ul> Eenmaal de oorsprong bepaalt is, rol je met de aanval
-  dobbelstenen voor ieder doelwit geraakt door de ontploffing.
-  <br><br><strong>{0} dobbelste(e)n(en)</strong> op het doelwit.
-  <br><br><strong>{1} dobbelste(e)n(en)</strong> op personages in de acht vakjes
-  naast het  doelwit. <br><br><strong>{2} dobbelste(e)n(en)</strong> op
-  personages in de zestien vakjes twee  vakjes naast het doelwit.
+  <strong>Ontploffingswapens</strong> raken niet alleen het doelwit, maar ook iedereen in
+  de omliggende vakjes.<br><br>Je hoeft ook geen personage als doelwit te kiezen - de
+  aanval wordt ook uitgevoerd als je een punt op de vloer raakt. Rol de
+  aanvalsdobbelstenen voor ieder personage dat geraakt wordt door de
+  ontploffing.<br><br><strong>{0} dobbelste(e)n(en)</strong> op het
+  doelwit.<br><br><strong>{1} dobbelste(e)n(en)</strong> op personages in de acht vakjes
+  naast het doelwit.<br><br><strong>{2} dobbelste(e)n(en)</strong> op personages in de
+  zestien vakjes op twee vakjes van het doelwit.
 burst-1: >-
   <strong>Burst fire +1:</strong> Je mag één extra dobbelsteen toevoegen aan je
   aanval,  maar je moet één extra kogel-pin verwijderen.
@@ -228,17 +222,17 @@ short: >-
   eerste afstandsaanval is van deze ronde,  voeg je kogel-pin dan toe aan de
   Hostility Tracker.
 medium: >-
-  <strong>Medium afstandsaanval:</strong> Rol {0} dobbelste(e)n(en) voor een
-  medium  afstandsaanval. Verwijder één kogel-pin.<br><br><strong>Wanneer je
-  naar geëngageerde doelwitten  schiet</strong>, nadat je voor hits gerold hebt,
-  rol je met de Kennis-dobbelsteen om het doelwit  te bepalen. Modification
-  zoals dekking en schild worden bepaalt adhv het doelwit.
+  <strong>Medium afstandsaanval:</strong> Rol {0} dobbelste(e)n(en) voor een medium
+  afstandsaanval. Verwijder één kogel-pin.<br><br><strong>Wanneer je naar geëngageerde
+  doelwitten schiet</strong>, nadat je voor hits gerold hebt, rol je met de
+  Kennis-dobbelsteen om het doelwit te bepalen. Modificatoren zoals dekking en schild
+  worden bepaald adhv het doelwit.
 long: >-
-  <strong>Lange afstandsaanval:</strong> Rol {0} dobbelste(e)n(en) voor een
-  lange  afstandsaanval. Verwijder één kogel-pin.<br><br><strong>Wanneer je naar
-  geëngageerde doelwitten  schiet</strong>, nadat je voor hits gerold hebt, rol
-  je met de Kennis-dobbelsteen om het doelwit  te bepalen. Modification zoals
-  dekking en schild worden bepaalt adhv het doelwit.
+  <strong>Lange afstandsaanval:</strong> Rol {0} dobbelste(e)n(en) voor een lange
+  afstandsaanval. Verwijder één kogel-pin.<br><br><strong>Wanneer je naar geëngageerde
+  doelwitten schiet</strong>, nadat je voor hits gerold hebt, rol je met de
+  Kennis-dobbelsteen om het doelwit te bepalen. Modificatoren zoals dekking en schild
+  worden bepaald adhv het doelwit.
 close: >-
   <strong>Dichte aanval:</strong> Wanneer je geëngageerd bent met een vijand,
   kan je een dichte aanval uitvoeren met een handwapen.<br><br><strong>Rol {0}
@@ -251,24 +245,23 @@ heavy: >-
   Misfires rolt, breekt je wapen: draai het fiche om. Als je de aanval
   ongewapend uitvoert of je wapen is betrouwbaar, dan worden Misfires genegeerd.
 dyson: >-
-  Dit item extract en <strong>slaat First Born energie op</strong>. De eerste
-  hit van iedere First Born afstandsaanval wordt genegeerd - plaats een Energie
-  counter op het fiche met dit icoon. <br><br>Dit item kan maximaal {0}
-  counter(s) bevatten. Als dit aantal wordt overschreden, dan is het vernietigd
-  en doet het schade aan de eigenaar. Verdraag een aanval met evenveel {0}
-  dobbelste(e)n(en).<br><br>Dit heeft geen effect als het personage een
-  Energieschild draagt.<br><br> <strong>Bij verkoop wordt de waarde
-  verhoogt</strong> met het aantal Energie counters.
+  Dit item onttrekt First Born energie en <strong>slaat die op</strong>. De eerste hit van
+  iedere First Born afstandsaanval wordt genegeerd - plaats een Energie counter op het
+  fiche met dit icoon. <br><br>Dit item kan maximaal {0} counter(s) bevatten. Als dit
+  aantal wordt overschreden, dan is het vernietigd en doet het schade aan de eigenaar.
+  Verdraag een aanval met evenveel {0} dobbelste(e)n(en).<br><br>Dit heeft geen effect als
+  het personage een Energieschild draagt.<br><br> <strong>Bij verkoop wordt de waarde
+  verhoogd</strong> met het aantal Energie counters.
 dyson-throw: >-
   Je kan dit item <strong>gooien</strong> naar een vijand. Het aantal
   dobbelstenen wordt bepaald door <strong>het aantal Energie counters</strong>
   op deze fiche. Zoals gewoonlijk, plaats je het fiche op de vloer naast je
   doelwit, zonder de Energie counter. Je kan het later nog oprapen.
 dyson-range: >-
-  Je kan dit item gebruiken als <strong>vuurwapen</strong> op medium afstand.
-  Het aantal dobbelstenen wordt bepaald door <strong>het aantal Energie
-  counters</strong> op deze fiche. Deze counters worden na de aanval verwijderd.
-  Je kiezen hoeveel Energie counter je gebruikt bij een aanval.
+  Je kan dit item gebruiken als <strong>vuurwapen</strong> op medium afstand. Het aantal
+  dobbelstenen wordt bepaald door <strong>het aantal Energie counters</strong> op deze
+  fiche. Deze counters worden na de aanval verwijderd. Je kiest hoeveel Energie counters
+  je gebruikt bij een aanval.
 boomerang: >-
   Als je dit item gooit en je <strong>minstens één hit scoort</strong>, keert
   dit wapen terug en wordt het niet verwijderd van je dashboard. Als je geen
@@ -308,18 +301,17 @@ deflect: >-
   items kan je een beperkt aantal keer gebruiken, draai het fiche na iedere
   aanval tot het omgedraaid of verwijderd is.
 fade-to-black-3: >-
-  Dit personage kan gebruik maken van de <strong>Fade to Black (tot level
-  3)</strong> skill éénmaal in een missie. In plaats van een Skill pin te
-  gebruiken, draai je het fiche om. <br><br><em>Fade to
-  Black</em><ol><li><strong>Reactie:</strong> Gebruik nadat je het doelwit bent
-  van een afstandsaanval waarbij je binnen 4 vakjes van dekking staat. Beweeg
-  zodat je in dekking staat.</li><li><strong>Reactie:</strong> Gebruik nadat je
-  het doelwit bent van een afstandsaanval waarbij je binnen 4 vakjes van dekking
-  staat. Beweeg zodat je in dekking staat en negeer all hits van deze
-  aanval.</li><li><strong>Reactie:</strong> Gebruik op elk moment. Beweeg zodat
-  je in dekking staat, negeer hierbij gelegenheidsaanvallen en doe een
-  afstandsaanval in een willekeurige volgorde. Je kan geen doelwit meer zijn
-  voor de rest van deze ronde.</li></ol>
+  Dit personage kan gebruik maken van de <strong>Fade to Black (tot level 3)</strong>
+  skill éénmaal in een missie. In plaats van een Skill pin te gebruiken, draai je het
+  fiche om. <br><br><em>Fade to Black</em><ol><li><strong>Reactie:</strong> Gebruik nadat
+  je het doelwit bent van een afstandsaanval waarbij je binnen 4 vakjes van dekking staat.
+  Beweeg zodat je in dekking staat.</li><li><strong>Reactie:</strong> Gebruik nadat je het
+  doelwit bent van een afstandsaanval waarbij je binnen 4 vakjes van dekking staat. Beweeg
+  zodat je in dekking staat en negeer alle hits van deze
+  aanval.</li><li><strong>Reactie:</strong> Gebruik op elk moment. Beweeg zodat je in
+  dekking staat, negeer hierbij gelegenheidsaanvallen en doe een afstandsaanval in een
+  willekeurige volgorde. Je kan geen doelwit meer zijn voor de rest van deze
+  ronde.</li></ol>
 blast-2: >-
   Dit personage kan gebruik maken van de <strong>Blast (tot level 2)</strong>
   skill éénmaal in een missie. In plaats van een Skill pin te gebruiken, draai
@@ -343,13 +335,11 @@ manipulate-3: >-
   stopt het en wordt er een aanval van 4  dobbelstenen tegen het doelwit
   gedaan.</li></ol>
 repair-2: >-
-  Dit personage kan gebruik maken van de <strong>Repair (tot level 2)</strong>
-  skill éénmaal in een missie. In plaats van een Skill pin te gebruiken, draai
-  je het fiche om.<br><br> <ol><li>Voer een Repair of Clear jam-actie uit op
-  jezelf of een ander personage of apparaat in basiscontact, met één
-  automatische treffer toegevoegd aan de rol.</li><li>Je kan drie
-  reparatiepunten toepassen op jezelf of op een item of machine in
-  basiscontact.</li></ol>
+  Dit personage kan gebruik maken van de <strong>Repair (tot level 2)</strong> skill door
+  één Skill pin te gebruiken.<ol><li>Voer een Repair of Clear jam-actie uit op jezelf of
+  een ander personage of apparaat in basiscontact, met één automatische hit toegevoegd aan
+  de rol.</li><li>Je kan drie reparatiepunten toepassen op jezelf of op een item of
+  machine in basiscontact.</li></ol>
 artifact: >-
   Items met dit icoon <strong>maken deel uit van een groter geheel</strong>, en
   zijn meer waard wanneer ze worden verkocht met de bijhorende onderdelen. De
@@ -363,22 +353,20 @@ infra-lens: >-
   met één van zijn wapens, tot het getoonde bereik. Je kan dan LoS door alle
   muren en ander terrein trekken.
 scramble: >-
-  <strong>Scramble:</strong> hiermee kan je over objecten en terrein
-  klimmen.<br><br>Het  bovenste getal ({0}) is de maximum hoogte of breedte in
-  vakjes die je kan overbruggen. Je mag er zonder straf overheen bewegen, maar
-  je mag er niet op eindigen.<br><br>The onderste getal ({1})  wordt gebruikt om
-  te Klimmen en te Springen.
+  <strong>Scramble:</strong> hiermee kan je over objecten en terrein klimmen.<br><br>Het
+  bovenste getal ({0}) is de maximum hoogte of breedte in vakjes die je kan overbruggen.
+  Je mag er zonder straf overheen bewegen, maar je mag er niet op eindigen.<br><br>Het
+  onderste getal ({1}) wordt gebruikt om te Klimmen en te Springen.
 move: >-
   Als je beweegt, mag je <strong>{0} extra vakje(s) bewegen</strong>. Je mag nog
   steeds een maximum 11 vakjes bewegen per beurt.
 mineral: >-
-  <strong>Mineralen</strong> worden niet gebruikt tijdens een missie, maar
-  kunnen achter wel verkocht worden in de Trader Fase of kunnen gebruikt worden
-  om nieuwe krachtige wapens me te maken. <br><br><strong>Belangrijk!</strong>
-  Alle mineralen-fiches moeten teruggeplaatst worden in de  algemene voorraad
-  tussen missies. Als je de mineralen wil bijhouden, noteer dan welke je
-  verzamelt hebt. Hetzelfde geldt als er meerdere mineralen afgebeeld staan op
-  een fiche en je er maar één van  gebruikt.
+  <strong>Mineralen</strong> worden niet gebruikt tijdens een missie, maar kunnen achteraf
+  wel verkocht worden in de Trader Fase of kunnen gebruikt worden om nieuwe krachtige
+  wapens mee te maken. <br><br><strong>Belangrijk!</strong> Alle mineralen-fiches moeten
+  teruggeplaatst worden in de algemene voorraad tussen missies. Als je de mineralen wil
+  bijhouden, noteer dan welke je verzameld hebt. Hetzelfde geldt als er meerdere mineralen
+  afgebeeld staan op een fiche en je er maar één van gebruikt.
 free-close: >-
   Wanneer je in contact komt met een vijand, mag je onmiddellijk <strong>een
   gratis dichte aanval uitvoeren</strong>.
@@ -402,10 +390,10 @@ buy-with-crystal: >-
   gebruiken. <br><br>Om <strong>{0}</strong> te maken, heb je
   <strong>{1}UA</strong> nodig en <strong>{2} minera(a)l(en):</strong>
 sell-with-crystal: >-
-  Dit item kan verkocht voor mineralen en UA. <br><br>Als je
-  <strong>{0}</strong> verkoopt, krijg je <strong>{1}UA</strong> en <strong>{2}
-  minera(a)l(en):</strong>
-effortless-reload: Je kan die wapen <strong>moeiteloos</strong> herladen.
+  Dit item kan verkocht worden voor mineralen en UA. <br><br>Als je <strong>{0}</strong>
+  verkoopt, krijg je <strong>{1}UA</strong> en <strong>{2} minera(a)l(en):</strong>
+effortless-reload: >-
+  Je kan dit wapen <strong>moeiteloos</strong> herladen.
 search: Met <strong>Sensor goggles</strong> kan je moeiteloos zoeken.
 stim-heal: >-
   <strong>Medi Stim:</strong> Genees {0} Gezondheidspunt(en) tot je maximum
@@ -422,19 +410,18 @@ stim-skill-plus: >-
 stim-combat: "<strong>Combat Stim:</strong> Neem {0} extra actie(s) deze beurt."
 action-2: "<strong>Combat Stim:</strong> Neem 2 extra acties deze beurt."
 dyson-rod: >-
-  <strong>Dyson Rods</strong> worden vooral as missie-gerelateerde items
-  gebruikt. Controleer je missiedoelen om the achterhalen wat je ermee kan doen
-  tijdens deze missie. Anders kan je ze na de missie verkopen.
+  <strong>Dyson Rods</strong> worden vooral as missie-gerelateerde items gebruikt.
+  Controleer je missiedoelen om te achterhalen wat je ermee kan doen tijdens deze missie.
+  Anders kan je ze na de missie verkopen.
 pairs: >-
   Items met dit icoon kunnen alleen in paren worden gebruikt, waarbij elk door
   een andere Trader wordt vastgehouden. Wanneer een Trader één van de items
   gebruikt, draai dit en het corresponderende item om en verwissel de posities
   van de twee Traders op het bord.
 key: >-
-  Als je First Bord terrein gebruikt, kan een personage dat dit item draagt
-  <strong>vrij door gesloten deuren gaan</strong>, evenals door verborgen
-  deuren. Deuren waar ze doorheen gaan, blijven gesloten en/of vergrendeld als
-  ze dat al waren.
+  Als je First Born terrein gebruikt, kan een personage dat dit item draagt <strong>vrij
+  door gesloten deuren gaan</strong>, evenals door verborgen deuren. Deuren waar ze
+  doorheen gaan, blijven gesloten en/of vergrendeld als ze dat al waren.
 freeze: >-
   Dit wapen <strong>bevriest het doelwit</strong> en ze missen hun volgende
   beurt. Er is geen dobbelsteenworp nodig. Gooi {0} dobbelstenen voor personages
@@ -523,17 +510,17 @@ bomb: >-
   gebruiken of een Skill-pin uit te geven</strong> buiten hun eigen beurt om de
   bom te laten ontploffen.
 toxic: >-
-  Nadat een aanval met dit wapen is opgelost, plaats
-  een<strong>gif-fiches</strong> gelijk aan het aantal hits (ongeacht de
-  veroorzaakte schade) naast het doelwit of hun dashboard. In elke
-  beoordelingsfase verwijdert het doelwit één gif-fiche en verliest het één
-  gezondheid. Een personage kan niet meer dan 3 gif-fiches hebben.<br><br>Purge
-  en Machines nemen geen gif-fiches. <br><br>Elk item dat de gezondheid
-  herstelt, kan in plaats daarvan worden gebruikt om gif-fiches te verwijderen.
+  Nadat een aanval met dit wapen is opgelost, plaats je <strong>gif-fiches</strong> gelijk
+  aan het aantal hits (ongeacht de veroorzaakte schade) naast het doelwit of hun
+  dashboard. In elke beoordelingsfase verwijdert het doelwit één gif-fiche en verliest het
+  één gezondheid. Een personage kan niet meer dan 3 gif-fiches hebben.<br><br>Purge en
+  Machines nemen geen gif-fiches. <br><br>Elk item dat de gezondheid herstelt, kan in
+  plaats daarvan worden gebruikt om gif-fiches te verwijderen.
 scythe: >-
   Dit wapen kan worden gebruikt om dichte aanvallen uit te voeren op personages
   in <strong>diagonaal aangrenzende vakjes</strong>, of binnen 1 inch als je
   meet.
+ff: ff
 data: >-
   Dit item kan <strong>data-fiches opslaan</strong> tot de weergegeven limiet.
   Missies zullen aangeven hoe en waar deze kunnen worden verzameld. Tenzij
@@ -556,29 +543,27 @@ triple-charge: >-
   vijand) in de gekozen rechte lijn van de schutter met behulp van de waarde
   voor het juiste bereik. Terrein blokkeert de aanval zoals normaal.
 symbiote: >-
-  Tekens met dit pictogram zijn <strong>symbiotisch gekoppeld</strong>. Wanneer
-  een personage met dit icoon een beschadigd inzetstuk verwisselt of wordt
-  verslagen, is hetzelfde effect van toepassing op alle andere personages die
-  met dit icoon spelen.
+  Personages met dit pictogram zijn <strong>symbiotisch gekoppeld</strong>. Wanneer een
+  personage met dit icoon een beschadigd inzetstuk verwisselt of wordt verslagen, is
+  hetzelfde effect van toepassing op alle andere personages in het spel met dit icoon.
 fear: >-
-  Als dit wapen raakt, krijgt het doelwit een <strong>Angst
-  Counter.</strong><br><br> Wanneer een personage gemarkeerd met een Angst
-  Counter wordt geactiveerd, zullen ze hun acties niet normaal uitvoeren. In
-  plaats daarvan moeten ze <strong>al hun acties</strong> besteden aan het zo
-  ver mogelijk weglopen van vijanden, waardoor gelegenheidsaanvallen
-  uitgelokt.<br><br> Traders kunnen een Skill-punt uitgeven wanneer ze worden
-  geactiveerd om een Angst Counter te verwijderen en hun beurt op de normale
-  manier uit te voeren.<br><br>Kapiteins zijn gehard in de strijd en kunnen hun
-  kameraden kalmeren. Een Kapitein kan een actie uitvoeren om een Angst Counter
-  van zichzelf of een ander lid te verwijderen binnen korte afstand en LoS.
+  Als dit wapen raakt, krijgt het doelwit een <strong>Angst Counter.</strong><br><br>
+  Wanneer een personage gemarkeerd met een Angst Counter wordt geactiveerd, zullen ze hun
+  acties niet normaal uitvoeren. In plaats daarvan moeten ze <strong>al hun
+  acties</strong> besteden aan het zo ver mogelijk weglopen van vijanden, waardoor ze
+  gelegenheidsaanvallen uitlokken als ze geëngageerd zijn.<br><br> Traders kunnen een
+  Skill-punt uitgeven wanneer ze worden geactiveerd om een Angst Counter te verwijderen en
+  hun beurt op de normale manier uit te voeren.<br><br>Kapiteins zijn gehard in de strijd
+  en kunnen hun kameraden kalmeren. Een Kapitein kan een actie uitvoeren om een Angst
+  Counter van zichzelf of een ander lid te verwijderen binnen korte afstand en LoS.
 ignore-knowledge: >-
   Personages die een item met dit icoon vasthouden, <strong>negeren de effecten
   van de Kennis-dobbelsteen</strong> toegepast door de First Born-aanvallen.
 effortless-armour: >-
-  Dit shield kan met een moeiteloze actie worden aangetrokken of verwijderd.
-  Indien verwijderd voor een aanval (bijv. wanneer Recoil Custom Headgear naar
-  de vijand wordt gegooid), kan het token direct terug in de schild-sleuf worden
-  teruggebracht zonder een afzonderlijke actie om het aan te trekken.
+  Dit schild kan met een moeiteloze actie worden aangetrokken of verwijderd. Indien
+  verwijderd voor een aanval (bijv. wanneer Recoil Custom Headgear naar de vijand wordt
+  gegooid), kan het token direct terug in de schild-sleuf worden teruggebracht zonder een
+  afzonderlijke actie om het aan te trekken.
 hover: >-
   Dit personage kan boven de grond zweven met de volgende voordelen:<ul><li>Ze
   kunnen bewegen alsof ze de Scramble-vaardigheid hebben.</li><li>Ze negeren de
@@ -596,11 +581,11 @@ supply-drop: >-
   vanaf dat punt het uiteindelijke landingspunt te bepalen. Alle personages in
   dat vak worden opzij geschoven en op de grond gegooid.
 blue-armour: >-
-  Voeg aan het begin van elke missie <strong>{0} blauwe pinnen</strong> toe aan
-  het je dashboard. Deze vertegenwoordigen energieschilden die de kracht van
-  vijandelijke aanvallen dempen. <br><br>Als je blauwe schild-pinnen hebt,
-  verwijdert het eerste schadepunt van een aanval op jou een blauwe schild-pin
-  in plaats van een Gezondheids-punt. Resterende schade wordt gewoon toegepast.
+  Voeg aan het begin van elke missie <strong>{0} blauwe pinnen</strong> toe aan je
+  dashboard. Deze vertegenwoordigen energieschilden die de kracht van vijandelijke
+  aanvallen dempen. <br><br>Als je blauwe schild-pinnen hebt, verwijdert het eerste
+  schadepunt van een aanval op jou een blauwe schild-pin in plaats van een
+  Gezondheids-punt. Resterende schade wordt gewoon toegepast.
 blue-armour-regen: >-
   Voeg aan het begin van elke missie <strong>{0} blauwe schild-pinnen</strong>
   toe aan je dashboard.<br><br>In elke ronde waarin je schild-pinnen uitgeeft,
@@ -721,25 +706,21 @@ tech-pack: >-
   houden.<br><br>Tenzij anders vermeld, kan een Machine-personage geen
   reparatieactie op zichzelf uitvoeren.
 scatter-core: >-
-  Dit wapen <strong>verspreidt het doelwit</strong>, waarbij geen enkele
-  gelegenheidsaanval is toegestaan. Er is geen dobbelsteenworp nodig. Het
-  doelwit kan door een muur of terreinstuk worden verspreid, maar kan zijn
-  beweging er niet bovenop beëåindigen.<br><br> Ze kunnen niet van het bord
-  worden verspreid, maar kunnen in de lucht worden verspreid als je terrein met
-  meerdere niveaus gebruikt, in welk geval ze van hun huidige hoogte zullen
-  vallen.<br><br>Gooi {0} dobbelste(e)n(en) zoals weergegeven voor elk karakter
-  binnen één vierkant en {1} dobbelste(e)n(en) voor elk personage binnen twee
-  vierkanten. Elke treffer zal ze ook verstrooien. Houd er rekening mee dat dit
-  ook kan worden gebruikt voor een vriendelijk personage.<br><br>Als je een item
-  of personage wilt verspreiden, gooi je de <strong>Kans-dobbelsteen</strong>.
-  Het item of personage wordt een aantal vakjes verplaatst van zijn huidige
-  positie met behulp van het nummer en de richting die op de dobbelsteen worden
-  weergegeven.
+  Dit wapen <strong>verdrijft het doelwit</strong>, waarbij geen gelegenheidsaanvallen
+  zijn toegestaan. Er is geen dobbelsteenworp nodig. Het doelwit kan doorheen een muur of
+  terreinstuk verdreven worden, maar kan zijn beweging daar niet bovenop
+  eindigen.<br><br>Je kan niet van het bord verdreven worden, maar wel in de lucht als je
+  terrein met meerdere niveaus gebruikt. In dat geval val je naar beneden vanaf je huidige
+  hoogte.<br><br>Gooi {0} dobbelste(e)n(en) zoals weergegeven voor elk personage binnen
+  één vakje en {1} dobbelste(e)n(en) voor elk personage binnen twee vakjes. Elke hit zal
+  hen ook verdrijven. Merk op dat dit ook gebruikt kan worden op een bevriend
+  personage.<br><br>Om een item of personage te verdrijven, gooi je de
+  <strong>Kans-dobbelsteen</strong>. Het item of personage wordt vanaf zijn huidige
+  positie verplaatst volgens het aantal vakjes en de richting die op de dobbelsteen staan.
 jam: >-
-  All personages binnen korte afstand van het doelwit, ongeacht LoS, schild of
-  dekking, mag deze ronde <strong>geen Ranged vuuractie uitvoeren</strong> deze
-  ronde. Hiervoor is geen dobbelworp nodig. All characters within short range of
-  the target, regardless of LoS, armour or
+  Alle personages binnen korte afstand van het doelwit, ongeacht LoS, schild of dekking,
+  <strong>mogen deze ronde geen afstandsaanvallen uitvoeren</strong>. Hiervoor is geen
+  dobbelsteenworp nodig.
 time-pulse: >-
   Dit wapen <strong>bevriest het doelwit</strong> waardoor zij hun volgende
   beurt overslaan. Hiervoor is geen dobbelworp nodig. Je rolt wel dobbelstenen
@@ -749,16 +730,15 @@ cannot-reload: >-
   Dit wapen <strong>kan niet herladen worden</strong> tijdens een missie - het
   kan enkel tussen twee missies herladen worden.
 mothers-venom: >-
-  <strong>Mother's Venom:</strong> De Moeder heeft twee uitrukgedeeltes bovenaan
-  het Verzamel bord, die verschillende waardevolle delen van haar lichaam
-  vertegenwoordigen. Als de  Moeder is verslagen, worden deze achtergelaten op
-  de vloer waar ze is gevallen (rood of geel open,  afhankelijk van of ze de
-  Charged-statistieken gebruikte of niet toen ze dood ging).<br><br> Ze kunnen
-  opgepakt worden door Traders en verkocht worden in de Trader fase.<br><br>Als
-  een Trader beide items verzamelt, kunnen zo ook gecombineerd worden tot
-  Mother's Venom - een ongelooflijk krachtig wapen. Dit kan alleen bij
-  <strong>Giger's Emporium Trading Post</strong>, en kost 20UA  bovenop het
-  inruilen van beide items.
+  <strong>Mother's Venom:</strong> De Moeder heeft twee uitrukgedeeltes bovenaan het
+  Verzamel bord, die verschillende waardevolle delen van haar lichaam vertegenwoordigen.
+  Als de Moeder is verslagen, worden deze achtergelaten op de vloer waar ze is gevallen
+  (rood of geel open, afhankelijk van of ze de Charged-statistieken gebruikte of niet toen
+  ze dood ging).<br><br> Ze kunnen opgepakt worden door Traders en verkocht worden in de
+  Trader fase.<br><br>Als een Trader beide items verzamelt, kunnen ze ook gecombineerd
+  worden tot Mother's Venom - een ongelooflijk krachtig wapen. Dit kan alleen bij
+  <strong>Giger's Emporium Trading Post</strong>, en kost 20UA bovenop het inruilen van
+  beide items.
 burst: >-
   Voeg zoveel dobbelstenen aan je aanval toe als je wil, zolang <strong>je één
   extra kogel-pin </strong> verwijdert per extra dobbelsteen.
@@ -784,14 +764,13 @@ impervious-1: >-
   actie of je volledige beurt dreigt te verliezen door een andere regel of
   skill. Negeer het effect.</li></ol>
 purge-tokens: >-
-  <strong>Rogue Purge</strong> have a wide range of brand-new equipment
-  exclusive to them - the teal tokens. This equipment represents items they have
-  crafted by splicing Purge technology with regular combat gear, often
-  physically grafting the items onto their bodies.<br><br><strong>These items
-  cannot be found or purchased.</strong> Instead in the Trader Phase the player
-  will visit their Workshop. While there the player can combine tokens to create
-  one of the new Purge items. The <strong>ingredients</strong> can be found on
-  the back of the token.
+  <strong>Rogue Purge</strong> hebben een ruim aanbod aan gloednieuwe uitrusting die
+  exclusief voor hen is - de groenblauwe fiches. Deze uitrusting stelt items voor die ze
+  gemaakt hebben door Purge-technologie te combineren met gewone gevechtsuitrusting, die
+  ze vaak letterlijk op hun lichaam enten.<br><br><strong>Deze items kunnen niet gevonden
+  of gekocht worden.</strong> In plaats daarvan bezoekt de speler in de Trader Fase zijn
+  Werkplaats. Daar kan de speler fiches combineren om één van de nieuwe Purge-items te
+  maken. De <strong>ingrediënten</strong> staan op de achterkant van het fiche.
 ammo-21: >-
   <strong>Purge Ammo Module:</strong> Dit item bevat drie batches ammo. Bij het
   eerste gebruik, draai het fiche zodat 14 rechtop staat. Bij een tweede
@@ -800,9 +779,9 @@ ammo-21: >-
   missie, wordt het automatisch volledig herladen en kan het opnieuw gebruikt
   worden in de volgende missie.
 port: >-
-  <strong>Matter Tagger:</strong> Dit item teleporteert teleports cargo terug
-  naar je schip. Wanneer je een kist doorzoekt, verwijder dan alle fiches en
-  plaats ze in jouw scheepsruim. Alle items die niet passen, worden weggegooid.
+  <strong>Matter Tagger:</strong> Dit item teleporteert cargo terug naar je schip. Wanneer
+  je een kist doorzoekt, verwijder dan alle fiches en plaats ze in jouw scheepsruim. Alle
+  items die niet passen, worden weggegooid.
 size: Fiche grootte
 nano: Nano
 sm: Klein
@@ -823,10 +802,10 @@ brown: Bruin
 white: Wit
 teal: Groenblauw
 grapple: >-
-  <strong>Grapple Gun:</strong> dit wapen kan worden afgevuurd door een <strong>nano 
-  grijphaak</strong> fiche af te leggen. Kies een punt binnen LoS en het bereik dat op het wapen 
-  wordt weergegeven. Plaats je Trader in die positie en negeer elke gelegenheidsaanval en ongeacht 
-  eventuele hoogteveranderingen of tussenliggend terrein.
+  <strong>Grapple Gun:</strong> dit wapen kan worden afgevuurd door een <strong>nano
+  grijphaak</strong> fiche af te leggen. Kies een punt binnen LoS en het bereik dat op het
+  wapen wordt weergegeven. Plaats je Trader in die positie en negeer elke
+  gelegenheidsaanval, ongeacht eventuele hoogteveranderingen of tussenliggend terrein.
 stim-vest: >-
   <strong>Stim-vest:</strong> wanneer dit item wordt omgedraaid, biedt het alle voordelen die op de 
   achterkant worden weergegeven. Het personage verliest echter automatisch één gezondheid in elke 
@@ -868,3 +847,44 @@ stun: >-
   vaardigheidspunt uitgeven om één stun-fiche te verwijderen. Personages kunnen geen andere acties 
   uitvoeren of vaardigheden gebruiken totdat de tokens zijn verwijderd.<br><br>Gigantische personages
   verwijderen een aantal stun tokens aan het begin van hun activering gelijk aan hun Gigantische waarde.
+trading-posts: Handelsposten
+welcome-trader: >-
+  Welkom Trader!<br><br>De melkweg telt een enorme verscheidenheid aan handelsposten, en
+  niet elke winkel verkoopt elk item dat je zoekt. Na elke missie moet je één (en slechts
+  één) handelspost kiezen om te bezoeken.<br><br>Welke winkel wil je vandaag bezoeken?
+bs-mart: BS-Mart General Store
+bs-mart-info: >-
+  Welke handelspost je ook kiest, je kan <strong>altijd ook</strong> de General Store
+  bezoeken. De General Store verkoopt alle soorten items met een kostprijs tot en met 4UA.
+ucp: Up Close & Personnel
+ucp-info: >-
+  Up Close & Personnel verkoopt <strong>handwapens</strong> (Close Assault) met een
+  kostprijs van <strong>5-9 UA</strong>. Elk handwapen met een aankoopprijs van 5-9UA dat
+  je verkoopt tijdens een bezoek aan Up Close & Personnel levert je een bonus van 1UA per
+  item op.
+claw-store: Claw Store
+claw-store-info: >-
+  Claw Store verkoopt <strong>afstandswapens</strong> (Ranged Assault) met een kostprijs
+  van <strong>5-9 UA</strong>. Elk afstandswapen met een aankoopprijs van 5-9UA dat je
+  verkoopt tijdens een bezoek aan Claw Store levert je een bonus van 1UA per item op.
+armourote: Armourote
+armourote-info: >-
+  Armourote verkoopt <strong>schilden en harnassen</strong> met een kostprijs van
+  <strong>5-9 UA</strong>. Elk schild of harnas met een aankoopprijs van 5-9UA dat je
+  verkoopt tijdens een bezoek aan Armourote levert je een bonus van 1UA per item op.
+tech-noir: Tech Noir
+tech-noir-info: >-
+  Tech Noir verkoopt <strong>speciale items</strong> met een kostprijs van <strong>5-9
+  UA</strong>. Elk speciaal item met een aankoopprijs van 5-9UA dat je verkoopt tijdens
+  een bezoek aan Tech Noir levert je een bonus van 1UA per item op.
+giger: Giger's Emporium
+giger-info: >-
+  Giger's Emporium verkoopt <strong>alle soorten items</strong> met een kostprijs van
+  <strong>10 UA of meer</strong>. Elk zeldzaam item of item met een aankoopprijs van 10UA
+  of meer dat je verkoopt tijdens een bezoek aan Giger's Emporium levert je een bonus van
+  1UA per item op.
+workshop: De Werkplaats
+workshop-info: >-
+  De Werkplaats is <strong>enkel toegankelijk voor Rogue Purge</strong> crews en laat hen
+  toe om items te maken. De vereiste <em>ingrediënten</em> staan op de andere kant. Alle
+  Purge-items kunnen verkocht worden alsof het Raw Blue is.
