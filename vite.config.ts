@@ -3,7 +3,6 @@ import { resolve } from 'path'
 import vue from '@vitejs/plugin-vue'
 import { VitePWA } from 'vite-plugin-pwa'
 import fs from 'fs'
-import { createHtmlPlugin } from 'vite-plugin-html'
 
 // The certificate is not in git: without it, use plain http, which
 // Laravel Herd can proxy as https://core-space.test
@@ -48,29 +47,18 @@ export default defineConfig({
     },
     plugins: [
         vue(),
-        createHtmlPlugin({
-            minify: false,
-            pages: [
-                {
-                    filename: 'index.html',
-                    template: 'index.html',
-                    injectOptions: {
-                        data: {
-                            version: process.env.npm_package_version,
-                        },
-                    },
-                },
-                {
-                    filename: '404.html',
-                    template: '404.html',
-                    injectOptions: {
-                        data: {
-                            version: process.env.npm_package_version,
-                        },
-                    },
-                },
-            ],
-        }),
+        {
+            // Fills in <%- version %> in index.html and 404.html
+            name: 'html-version',
+            transformIndexHtml: {
+                order: 'pre',
+                handler: (html) =>
+                    html.replace(
+                        /<%-\s*version\s*-?%>/g,
+                        process.env.npm_package_version ?? '',
+                    ),
+            },
+        },
         VitePWA({
             registerType: 'autoUpdate',
             includeAssets: ['favicon.ico', 'apple-touch-icon.png', 'logo.svg'],

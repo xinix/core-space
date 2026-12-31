@@ -47,7 +47,6 @@
     "stylelint-scss": "^7.6.1",
     "typescript": "~6.0.3",
     "vite": "^8.4.6",
-    "vite-plugin-html": "^3.2.2",
     "vite-plugin-pwa": "^2.0.0",
     "vue-tsc": "^3.4.5",
     "yaml": "^2.9.1"
@@ -84,5 +83,11 @@
     "> 1%",
     "last 2 versions",
     "not dead"
-  ]
+  ],
+  "overrides": {
+    "request": "npm:@cypress/request@^4.0.1",
+    "workbox-build": {
+      "glob": "^15.0.14"
+    }
+  }
 }
